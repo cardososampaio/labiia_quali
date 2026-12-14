@@ -232,6 +232,14 @@ footer .nome-rodape{
   .botao,nav.principal a,.lista-links a,.pular{transition:none}
   .botao:active{transform:none}
 }
+
+.capitulos-manual{margin:36px 0 0;padding:0;list-style:none;columns:2;column-gap:48px}
+.capitulos-manual li{break-inside:avoid;border-top:1px solid var(--linha)}
+.capitulos-manual a{display:block;padding:13px 2px;color:var(--tinta);text-decoration:none;font-weight:550;
+  transition:padding-left var(--duration-fast) var(--ease-smooth-out)}
+.capitulos-manual a:hover{padding-left:10px}
+@media (max-width:680px){.capitulos-manual{columns:1}}
+@media (prefers-reduced-motion:reduce){.capitulos-manual a{transition:none}}
 </style>
 </head>
 <body>
@@ -241,7 +249,7 @@ footer .nome-rodape{
     <a class="nome" href="./" translate="no">labiia<span class="sublinhado">_</span>quali</a>
     <nav class="principal" aria-label="Navegação principal">
       <a href="#baixar">Baixar</a>
-      <a href="https://cardososampaio.github.io/labiia_quali_magnolia/">Manual</a>
+      <a href="manual/index.html">Manual</a>
       <a href="https://github.com/cardososampaio/labiia_quali_magnolia">Código-fonte</a>
     </nav>
   </div>
@@ -358,6 +366,33 @@ footer .nome-rodape{
     </div>
   </section>
 
+
+  <section id="manual">
+    <div class="wrap cols">
+      <div>
+        <h2>Manual do programa</h2>
+        <p>O manual inteiro mora aqui no site, da instalação às análises com inteligência artificial. Comece pelo <a href="manual/index.html">início do manual</a> ou pule direto para o assunto de que precisa.</p>
+        <ul class="capitulos-manual">
+          <li><a href="manual/instalacao.html">Instalação e R</a></li>
+          <li><a href="manual/interface.html">Conhecendo a tela</a></li>
+          <li><a href="manual/projetos.html">Projetos</a></li>
+          <li><a href="manual/fontes.html">Documentos e fontes</a></li>
+          <li><a href="manual/codificacao.html">Codificação</a></li>
+          <li><a href="manual/livro-de-codigos.html">Livro de códigos</a></li>
+          <li><a href="manual/analises.html">Consultas, análises e relatórios</a></li>
+          <li><a href="manual/analises-lexicas.html">Análises léxicas</a></li>
+          <li><a href="manual/analises-ia.html">Análises com IA</a></li>
+          <li><a href="manual/problemas.html">Problemas comuns</a></li>
+          <li><a href="manual/glossario.html">Glossário</a></li>
+          <li><a href="manual/sobre.html">Sobre e créditos</a></li>
+        </ul>
+      </div>
+      <div class="margem" aria-hidden="true">
+        <p class="codigo azul">manual</p>
+      </div>
+    </div>
+  </section>
+
   <section id="baixar">
     <div class="wrap cols">
       <div>
@@ -369,7 +404,7 @@ footer .nome-rodape{
         </div>
         <p>A versão para Mac é de teste, para computadores com chip Apple Silicon e macOS 13 ou mais novo. Como ela não tem a assinatura paga da Apple, a primeira abertura pede uma liberação manual em Ajustes do Sistema, na parte de Privacidade e Segurança.</p>
         <ul class="lista-links">
-          <li><a href="https://cardososampaio.github.io/labiia_quali_magnolia/">Manual do programa <span class="seta" aria-hidden="true">→</span></a></li>
+          <li><a href="manual/index.html">Manual do programa <span class="seta" aria-hidden="true">→</span></a></li>
           <li><a href="https://github.com/cardososampaio/labiia_quali_magnolia/releases">Todas as versões <span class="seta" aria-hidden="true">→</span></a></li>
           <li><a href="https://github.com/cardososampaio/labiia_quali_magnolia">Código-fonte <span class="seta" aria-hidden="true">→</span></a></li>
           <li><a href="https://doi.org/10.5281/zenodo.24987273">Registro no Zenodo, DOI 10.5281/zenodo.24987273 <span class="seta" aria-hidden="true">→</span></a></li>

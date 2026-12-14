@@ -52,6 +52,7 @@
         <nav class="nesta-pagina" aria-label="Seções desta página">
           <ul>
           <li><a href="#o-que-e-o-labiia-quali">O que é o labiia_quali</a></li>
+          <li><a href="#o-que-mudou-na-versao-0-4-1">O que mudou na versão 0.4.1</a></li>
           <li><a href="#novidades">O que mudou na versão 0.4.0</a></li>
           <li><a href="#o-que-mudou-na-versao-0-3-2">O que mudou na versão 0.3.2</a></li>
           <li><a href="#o-que-mudou-na-versao-0-3-1">O que mudou na versão 0.3.1</a></li>
@@ -75,6 +76,14 @@
       <p>O labiia_quali é um programa para <strong>análise de dados qualitativos assistida por computador</strong>. Ele não analisa o material no seu lugar. Ele ajuda você a reunir os documentos da pesquisa, marcar trechos com <strong>códigos</strong> (palavras ou rótulos que dizem do que trata cada trecho), buscar esses trechos e comparar o que aparece em cada grupo de documentos.</p>
       <p>Além disso, o programa traz <strong>análises léxicas</strong>, que olham para as palavras do texto como dados: nuvens de palavras, classificações de segmentos, redes de coocorrência, tópicos e análises de emoções. Essas análises foram trazidas do labiia_lex, programa de análise lexical de texto.</p>
       <p>O labiia_quali é baseado no Magnolia, programa de Cale Davis. A versão em português, com as análises léxicas, foi desenvolvida por Rafael Sampaio, na UFPE. Os créditos completos estão na página <a href="sobre.html">Sobre e créditos</a>.</p>
+
+      <h2 id="o-que-mudou-na-versao-0-4-1">O que mudou na versão 0.4.1</h2>
+      <p>O labiia_quali 0.4.1 corrige saltos na seleção de falas e facilita identificar por que um assistente de IA não consegue se conectar ao programa.</p>
+      <ul>
+        <li><strong>Seleção de falas.</strong> Em PDFs e documentos convertidos do Word, ODT e RTF, passar pela entrelinha ou pela margem durante o arrasto deixa de incluir parágrafos distantes. Você pode continuar a seleção até a próxima fala ou página. Ao voltar a uma aba e começar uma seleção com o mouse, a marcação anterior deixa de interferir no novo gesto. Ao selecionar entre páginas, o destaque acompanha os trechos de texto em cada folha. Não é preciso importar os documentos novamente. A correção não altera os códigos já aplicados.</li>
+        <li><strong>Conexões de IA.</strong> Em <strong>Preferências</strong>, <strong>Assistência de IA</strong>, confira a conexão local por etapas e corrija o caminho do programa no Claude Desktop se ele apontar para um arquivo que deixou de existir. A autorização de acesso do assistente vale enquanto o projeto estiver aberto. Ao reabrir o projeto, autorize novamente o acesso se quiser usá-lo. O programa recusa redirecionamentos nas requisições aos serviços de IA para evitar o envio de dados a outro endereço. O aviso de cancelamento lembra que o serviço pode cobrar por uma solicitação já enviada.</li>
+        <li><strong>Instaladores.</strong> O instalador para Windows de 64 bits já está disponível. O instalador para Mac com chip Apple será anexado a esta versão após a conclusão dos testes no GitHub.</li>
+      </ul>
 
       <h2 id="novidades">O que mudou na versão 0.4.0</h2>
       <p>O labiia_quali ganhou as análises com IA e passou para a base do Magnolia atual (2.3.1 e as correções publicadas depois dela). Tudo o que já era do labiia_quali continua igual, e as análises léxicas dão os mesmos resultados.</p>
@@ -307,7 +316,7 @@
 <footer>
   <div class="wrap">
     <p class="nome-rodape" translate="no">labiia_quali</p>
-    <p>Manual da versão 0.4.0. <a href="../">Página inicial</a> · <a href="../#baixar">Baixar o programa</a> · <a href="sobre.html">Sobre e créditos</a></p>
+    <p>Manual da versão 0.4.1. <a href="../">Página inicial</a> · <a href="../#baixar">Baixar o programa</a> · <a href="sobre.html">Sobre e créditos</a></p>
     <p>Projeto de Rafael Cardoso Sampaio no <a href="https://labiialab.com.br">Labiia Lab</a>. É um fork do Magnolia, criado por Cale Davis.</p>
   </div>
 </footer>

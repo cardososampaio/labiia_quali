@@ -53,6 +53,7 @@
           <ul>
           <li><a href="#veja-o-programa-em-uso">Veja o programa em uso</a></li>
           <li><a href="#o-que-e-o-labiia-quali">O que é o labiia_quali</a></li>
+          <li><a href="#o-que-mudou-na-versao-0-4-2">O que mudou na versão 0.4.2</a></li>
           <li><a href="#o-que-mudou-na-versao-0-4-1">O que mudou na versão 0.4.1</a></li>
           <li><a href="#novidades">O que mudou na versão 0.4.0</a></li>
           <li><a href="#o-que-mudou-na-versao-0-3-2">O que mudou na versão 0.3.2</a></li>
@@ -107,6 +108,16 @@
       <p>O labiia_quali é um programa para <strong>análise de dados qualitativos assistida por computador</strong>. Ele não analisa o material no seu lugar. Ele ajuda você a reunir os documentos da pesquisa, marcar trechos com <strong>códigos</strong> (palavras ou rótulos que dizem do que trata cada trecho), buscar esses trechos e comparar o que aparece em cada grupo de documentos.</p>
       <p>Além disso, o programa traz <strong>análises léxicas</strong>, que olham para as palavras do texto como dados: nuvens de palavras, classificações de segmentos, redes de coocorrência, tópicos e análises de emoções. Essas análises foram trazidas do labiia_lex, programa de análise lexical de texto.</p>
       <p>O labiia_quali é baseado no Magnolia, programa de Cale Davis. A versão em português, com as análises léxicas, foi desenvolvida por Rafael Sampaio, na UFPE. Os créditos completos estão na página <a href="sobre.html">Sobre e créditos</a>.</p>
+
+      <h2 id="o-que-mudou-na-versao-0-4-2">O que mudou na versão 0.4.2</h2>
+      <p>O labiia_quali 0.4.2 corrige a aplicação indevida de novos códigos ao último trecho selecionado e melhora a precisão dos filtros de documentos nas análises. A atualização preserva os códigos e as aplicações existentes. Se você suspeita que um código foi aplicado por engano, confira os trechos associados a ele.</p>
+      <ul>
+        <li><strong>Mac Intel e Apple Silicon.</strong> Há um instalador para cada tipo de Mac, com macOS 13.5 ou posterior. A Rede textual passa a usar desenho em 2D quando o Mac não consegue iniciar o WebGL, para que você possa explorar a rede e usar o zoom. Nos testes com o mesmo corpus, as 13 análises léxicas produziram resultados equivalentes nos dois Macs e no Windows. A disposição dos gráficos pode variar.</li>
+        <li><strong>Criação de códigos.</strong> Ao clicar em <strong>+</strong> no painel <strong>Códigos</strong> sem texto selecionado, você cria o código com zero aplicações. Se houver uma seleção ativa, o novo código é aplicado apenas àquele trecho. Clicar no espaço em branco abaixo do texto ou fechar a aba descarta a seleção anterior. Ao selecionar um trecho, use a seta ao lado dele para abrir o menu de codificação. O botão duplicado <strong>Aplicar código</strong>, que se sobrepunha ao menu, foi removido.</li>
+        <li><strong>Análises e consultas.</strong> Quando nenhum documento atende ao filtro da análise, o resultado fica vazio. Antes, a análise podia incluir documentos fora do filtro ou até o projeto inteiro. Se um resultado anterior pareceu amplo demais, execute a análise novamente com o mesmo filtro. Ao clicar em um número de uma análise aberta em janela separada, a consulta prossegue mesmo quando a janela principal está coberta. Os textos dos gráficos preservam a distinção entre maiúsculas e minúsculas. A seleção com o mouse também evita capturar por engano títulos e botões da interface.</li>
+        <li><strong>Abertura de projetos e Claude Desktop.</strong> No Windows, foi corrigido um travamento que podia ocorrer ao abrir um arquivo <code>.qdpx</code> com dois cliques enquanto o programa estava na tela de boas-vindas. Ao refazer ou remover a conexão com o Claude Desktop, o programa preserva a primeira cópia de segurança das configurações, para que seja possível recuperar o arquivo original.</li>
+        <li><strong>Instaladores.</strong> Windows de 64 bits e Mac com chip Apple ou processador Intel. No Mac, abra o menu Apple, entre em <strong>Sobre Este Mac</strong> e baixe o arquivo compatível com o chip ou o processador indicado. Não é preciso importar os documentos novamente.</li>
+      </ul>
 
       <h2 id="o-que-mudou-na-versao-0-4-1">O que mudou na versão 0.4.1</h2>
       <p>O labiia_quali 0.4.1 corrige saltos na seleção de falas e facilita identificar por que um assistente de IA não consegue se conectar ao programa.</p>
@@ -347,7 +358,7 @@
 <footer>
   <div class="wrap">
     <p class="nome-rodape" translate="no">labiia_quali</p>
-    <p>Manual da versão 0.4.1. <a href="../">Página inicial</a> · <a href="../#baixar">Baixar o programa</a> · <a href="sobre.html">Sobre e créditos</a></p>
+    <p>Manual da versão 0.4.2. <a href="../">Página inicial</a> · <a href="../#baixar">Baixar o programa</a> · <a href="sobre.html">Sobre e créditos</a></p>
     <p>Projeto de Rafael Cardoso Sampaio no <a href="https://labiialab.com.br">Labiia Lab</a>. É um fork do Magnolia, criado por Cale Davis.</p>
   </div>
 </footer>

@@ -4,8 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Livro de códigos — Manual do labiia_quali</title>
-<meta name="description" content="Manual do labiia_quali, programa livre de análise qualitativa em português. Livro de códigos.">
+<meta name="description" content="Manual do labiia_quali, programa livre de análise qualitativa em português, espanhol e inglês. Livro de códigos.">
 <meta name="theme-color" content="#fbfaf7">
+<link rel="canonical" href="https://cardososampaio.github.io/labiia_quali/manual/livro-de-codigos.html">
+<link rel="alternate" hreflang="pt-BR" href="https://cardososampaio.github.io/labiia_quali/manual/livro-de-codigos.html">
+<link rel="alternate" hreflang="es" href="https://cardososampaio.github.io/labiia_quali/manual/es/livro-de-codigos.html">
+<link rel="alternate" hreflang="en" href="https://cardososampaio.github.io/labiia_quali/manual/en/livro-de-codigos.html">
+<link rel="alternate" hreflang="x-default" href="https://cardososampaio.github.io/labiia_quali/manual/en/livro-de-codigos.html">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23fbfaf7'/%3E%3Crect x='10' y='14' width='38' height='9' fill='%23ffe873'/%3E%3Crect x='10' y='28' width='30' height='9' fill='%23bfe3c0'/%3E%3Crect x='10' y='42' width='34' height='9' fill='%23c3dcf7'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="manual.css">
 </head>
@@ -14,11 +19,17 @@
 <header class="topo">
   <div class="wrap topo-linha">
     <a class="nome" href="../" translate="no">labiia<span class="sublinhado">_</span>quali</a>
-    <nav class="principal" aria-label="Navegação principal">
-      <a href="../#baixar">Baixar</a>
-      <a href="index.html" class="atual" aria-current="true">Manual</a>
-      <a href="https://github.com/cardososampaio/labiia_quali_magnolia">Código-fonte</a>
-    </nav>
+    <div class="topo-menus">
+      <nav class="principal" aria-label="Navegação principal">
+        <a href="../#baixar">Baixar</a>
+        <a href="index.html" class="atual" aria-current="true">Manual</a>
+        <a href="https://github.com/cardososampaio/labiia_quali_magnolia">Código-fonte</a>
+      </nav>
+      <nav class="idiomas" aria-label="Idioma do manual">
+        <a href="en/livro-de-codigos.html" lang="en" hreflang="en">English</a>
+        <a href="es/livro-de-codigos.html" lang="es" hreflang="es">Español</a>
+      </nav>
+    </div>
   </div>
 </header>
 <div class="grade">
@@ -27,7 +38,7 @@
       <summary>Sumário do manual</summary>
       <div class="busca">
         <label for="busca-manual">Buscar no manual</label>
-        <input id="busca-manual" type="search" placeholder="Ex.: codificar, Zotero, CHD" autocomplete="off">
+        <input id="busca-manual" type="search" placeholder="Ex.: codificar, Zotero, CHD" autocomplete="off" data-nada="Nada encontrado com esse termo.">
         <ul id="resultados-busca" aria-live="polite"></ul>
       </div>
       <p class="rotulo">manual</p>
@@ -39,18 +50,22 @@
           <li><a href="projetos.html">Projetos</a></li>
           <li><a href="fontes.html">Documentos e fontes</a></li>
           <li><a href="codificacao.html">Codificação</a></li>
+          <li><a href="casos.html">Casos e falantes</a></li>
+          <li><a href="fichas.html">Fichas</a></li>
           <li><a href="livro-de-codigos.html" class="atual" aria-current="page">Livro de códigos</a></li>
           <li><a href="analises.html">Consultas, análises e relatórios</a></li>
           <li><a href="analises-lexicas.html">Análises léxicas</a></li>
           <li><a href="analises-ia.html">Análises com IA</a></li>
+          <li><a href="equipe.html">Equipe e processo</a></li>
+          <li><a href="protecao.html">Proteção de dados e transparência</a></li>
           <li><a href="problemas.html">Problemas comuns</a></li>
           <li><a href="glossario.html">Glossário</a></li>
           <li><a href="sobre.html">Sobre e créditos</a></li>
         </ul>
       </nav>
-        <p class="rotulo" style="color:var(--codigo-azul)">nesta página</p>
-        <nav class="nesta-pagina" aria-label="Seções desta página">
-          <ul>
+      <p class="rotulo" style="color:var(--codigo-azul)">nesta página</p>
+      <nav class="nesta-pagina" aria-label="Seções desta página">
+        <ul>
           <li><a href="#o-que-e-o-livro-de-codigos">O que é o livro de códigos</a></li>
           <li><a href="#a-janela-livro-de-codigos">A janela Livro de códigos</a></li>
           <li><a href="#exportar-o-livro-de-codigos">Exportar o livro de códigos</a></li>
@@ -58,12 +73,13 @@
           <li><a href="#importar-de-um-documento-de-texto">Importar de um documento de texto</a></li>
           <li><a href="#dicas-para-preparar-o-documento">Dicas para preparar o documento</a></li>
           <li><a href="#nomes-repetidos">Nomes repetidos</a></li>
-          </ul>
-        </nav>
+        </ul>
+      </nav>
     </details>
   </aside>
   <main class="artigo" id="conteudo">
-<h1>Livro de códigos</h1>
+      <p class="aviso-versao">Este manual descreve a versão 0.5.2, ainda não lançada. Na 0.4.2, a que está para baixar, algumas telas e funções são diferentes.</p>
+      <h1>Livro de códigos</h1>
       <p class="lead">O livro de códigos é a lista completa dos códigos do projeto, com nome, cor, descrição e atalho. Esta página mostra como consultá-lo, como trocar códigos com outros programas e como montar o livro a partir de um documento de texto que você já tenha escrito.</p>
 
       <h2 id="o-que-e-o-livro-de-codigos">O que é o livro de códigos</h2>
@@ -75,7 +91,7 @@
       </ul>
 
       <h2 id="a-janela-livro-de-codigos">A janela Livro de códigos</h2>
-      <p>Para abrir, use o botão <span class="botao-ui f-codificacao">Livro de códigos</span> no grupo Codificação da barra, ou o menu Códigos &gt; Livro de códigos. A janela abre separada da janela principal.</p>
+      <p>Para abrir, use o botão <span class="botao-ui f-codificacao">Livro de códigos</span> no grupo Codificação da aba Início. A janela abre separada da janela principal.</p>
       <p>Ela tem duas partes. À esquerda, a lista de todos os códigos, com a hierarquia. À direita, os detalhes do código selecionado. No topo, aparecem o título, a quantidade de códigos e os botões de importar e exportar.</p>
 
       <h3 id="editar-um-codigo">Editar um código</h3>
@@ -126,11 +142,11 @@
 
       <div class="cuidado">
         <strong>A janela só edita</strong>
-        <p>Pela janela Livro de códigos você altera nome, cor, descrição e atalho. Para criar, excluir, mover ou mesclar códigos, use o painel Códigos. Se você fez mudanças no painel enquanto a janela estava aberta, feche e abra a janela de novo para vê-las.</p>
+        <p>Pela janela Livro de códigos você altera nome, cor, descrição e atalho. Para criar, excluir, mover ou mesclar códigos, use o painel Códigos. Se você fez mudanças no painel enquanto a janela estava aberta, feche e abra a janela de novo para vê-las. Quando o código tem um <a href="codificacao.html#memo-do-codigo">memo</a>, ele aparece abaixo da descrição.</p>
       </div>
 
       <h2 id="exportar-o-livro-de-codigos">Exportar o livro de códigos</h2>
-      <p>O livro pode sair do projeto de três formas:</p>
+      <p>O livro pode sair do projeto de duas formas:</p>
       <div class="tabela">
         <table>
           <caption>Formas de exportar</caption>
@@ -144,7 +160,7 @@
           <tbody>
             <tr>
               <td><span class="botao-ui f-codificacao">Exportar QDC</span></td>
-              <td>Janela Livro de códigos, ou menu Códigos &gt; Exportar livro de códigos (.qdc)…</td>
+              <td>Janela Livro de códigos</td>
               <td>Um arquivo <code>.qdc</code> (REFI-QDA), com a hierarquia, os nomes, as cores e as descrições.</td>
             </tr>
             <tr>
@@ -161,12 +177,14 @@
         <p>O atalho de teclado (0 a 9) de cada código não é gravado no arquivo <code>.qdc</code>. Se você importar o arquivo em outro lugar, precisará definir os atalhos de novo.</p>
       </div>
 
+      <p>Quando há um <a href="protecao.html#codigo-sensivel">código sensível</a> ou termos marcados, o programa pergunta, ao exportar o livro, se deve mascará-los; a caixa já vem marcada.</p>
+
       <h2 id="importar-um-arquivo-qdc">Importar um arquivo .qdc</h2>
       <p>Um arquivo <code>.qdc</code> pode ter sido exportado deste programa ou de outro que siga o padrão REFI-QDA.</p>
       <ol class="passos">
         <li>
           <strong>Clique em Importar livro de códigos</strong>
-          <p>Está na janela Livro de códigos, ou em Códigos &gt; Importar livro de códigos (.qdc)… no menu.</p>
+          <p>Está na janela Livro de códigos ou, no Mac, no menu Códigos &gt; Importar livro de códigos (.qdc)…</p>
         </li>
         <li>
           <strong>Escolha o arquivo .qdc</strong>
@@ -190,7 +208,7 @@
       </ul>
       <div class="dica">
         <strong>Sobre o formato .doc</strong>
-        <p>O formato antigo do Word é convertido antes da leitura, usando o próprio Word ou o LibreOffice, se algum deles estiver instalado. Se nenhum estiver, abra o arquivo no Word ou no LibreOffice, salve como <code>.docx</code> e importe esse arquivo.</p>
+        <p>O formato antigo do Word é convertido antes da leitura, usando o próprio Word ou o LibreOffice, se algum deles estiver instalado. Se nenhum estiver, abra o arquivo num computador que tenha um dos dois, salve como <code>.docx</code> e importe esse arquivo.</p>
       </div>
 
       <h3 id="passo-a-passo">Passo a passo</h3>
@@ -444,12 +462,8 @@
         <strong>O que fazer</strong>
         <p>Antes de importar, procure no painel Códigos usando o filtro da lupa. Se a importação criou duplicatas, mescle uma no outra (arraste um código sobre o outro e solte na pílula Mesclar). Se o código duplicado não tiver codificações, pode excluí-lo. Veja a página <a href="codificacao.html">Codificação</a> para as diferenças entre mesclar e excluir.</p>
       </div>
-      <div class="dica">
-        <strong>Diferença importante</strong>
-        <p>Só a barra de codificação rápida reaproveita um código de mesmo nome no mesmo nível. Na importação, isso não acontece.</p>
-      </div>
     <nav class="anterior-proxima" aria-label="Navegação entre páginas">
-      <a href="codificacao.html" rel="prev"><small>Anterior</small><span>Codificação</span></a>
+      <a class="anterior" href="fichas.html" rel="prev"><small>Anterior</small><span>Fichas</span></a>
       <a class="proxima" href="analises.html" rel="next"><small>Próxima</small><span>Consultas, análises e relatórios</span></a>
     </nav>
   </main>
@@ -457,10 +471,11 @@
 <footer>
   <div class="wrap">
     <p class="nome-rodape" translate="no">labiia_quali</p>
-    <p>Manual da versão 0.4.2. <a href="../">Página inicial</a> · <a href="../#baixar">Baixar o programa</a> · <a href="sobre.html">Sobre e créditos</a></p>
+    <p>Manual da versão 0.5.2. <a href="../">Página inicial</a> · <a href="../#baixar">Baixar o programa</a> · <a href="sobre.html">Sobre e créditos</a></p>
     <p>Projeto de Rafael Cardoso Sampaio no <a href="https://labiialab.com.br">Labiia Lab</a>. É um fork do Magnolia, criado por Cale Davis.</p>
   </div>
 </footer>
+<script src="indice.js"></script>
 <script src="busca.js"></script>
 </body>
 </html>

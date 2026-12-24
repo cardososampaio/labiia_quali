@@ -4,8 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Documentos e fontes — Manual do labiia_quali</title>
-<meta name="description" content="Manual do labiia_quali, programa livre de análise qualitativa em português. Documentos e fontes.">
+<meta name="description" content="Manual do labiia_quali, programa livre de análise qualitativa em português, espanhol e inglês. Documentos e fontes.">
 <meta name="theme-color" content="#fbfaf7">
+<link rel="canonical" href="https://cardososampaio.github.io/labiia_quali/manual/fontes.html">
+<link rel="alternate" hreflang="pt-BR" href="https://cardososampaio.github.io/labiia_quali/manual/fontes.html">
+<link rel="alternate" hreflang="es" href="https://cardososampaio.github.io/labiia_quali/manual/es/fontes.html">
+<link rel="alternate" hreflang="en" href="https://cardososampaio.github.io/labiia_quali/manual/en/fontes.html">
+<link rel="alternate" hreflang="x-default" href="https://cardososampaio.github.io/labiia_quali/manual/en/fontes.html">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23fbfaf7'/%3E%3Crect x='10' y='14' width='38' height='9' fill='%23ffe873'/%3E%3Crect x='10' y='28' width='30' height='9' fill='%23bfe3c0'/%3E%3Crect x='10' y='42' width='34' height='9' fill='%23c3dcf7'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="manual.css">
 </head>
@@ -14,11 +19,17 @@
 <header class="topo">
   <div class="wrap topo-linha">
     <a class="nome" href="../" translate="no">labiia<span class="sublinhado">_</span>quali</a>
-    <nav class="principal" aria-label="Navegação principal">
-      <a href="../#baixar">Baixar</a>
-      <a href="index.html" class="atual" aria-current="true">Manual</a>
-      <a href="https://github.com/cardososampaio/labiia_quali_magnolia">Código-fonte</a>
-    </nav>
+    <div class="topo-menus">
+      <nav class="principal" aria-label="Navegação principal">
+        <a href="../#baixar">Baixar</a>
+        <a href="index.html" class="atual" aria-current="true">Manual</a>
+        <a href="https://github.com/cardososampaio/labiia_quali_magnolia">Código-fonte</a>
+      </nav>
+      <nav class="idiomas" aria-label="Idioma do manual">
+        <a href="en/fontes.html" lang="en" hreflang="en">English</a>
+        <a href="es/fontes.html" lang="es" hreflang="es">Español</a>
+      </nav>
+    </div>
   </div>
 </header>
 <div class="grade">
@@ -27,7 +38,7 @@
       <summary>Sumário do manual</summary>
       <div class="busca">
         <label for="busca-manual">Buscar no manual</label>
-        <input id="busca-manual" type="search" placeholder="Ex.: codificar, Zotero, CHD" autocomplete="off">
+        <input id="busca-manual" type="search" placeholder="Ex.: codificar, Zotero, CHD" autocomplete="off" data-nada="Nada encontrado com esse termo.">
         <ul id="resultados-busca" aria-live="polite"></ul>
       </div>
       <p class="rotulo">manual</p>
@@ -39,34 +50,40 @@
           <li><a href="projetos.html">Projetos</a></li>
           <li><a href="fontes.html" class="atual" aria-current="page">Documentos e fontes</a></li>
           <li><a href="codificacao.html">Codificação</a></li>
+          <li><a href="casos.html">Casos e falantes</a></li>
+          <li><a href="fichas.html">Fichas</a></li>
           <li><a href="livro-de-codigos.html">Livro de códigos</a></li>
           <li><a href="analises.html">Consultas, análises e relatórios</a></li>
           <li><a href="analises-lexicas.html">Análises léxicas</a></li>
           <li><a href="analises-ia.html">Análises com IA</a></li>
+          <li><a href="equipe.html">Equipe e processo</a></li>
+          <li><a href="protecao.html">Proteção de dados e transparência</a></li>
           <li><a href="problemas.html">Problemas comuns</a></li>
           <li><a href="glossario.html">Glossário</a></li>
           <li><a href="sobre.html">Sobre e créditos</a></li>
         </ul>
       </nav>
-        <p class="rotulo" style="color:var(--codigo-azul)">nesta página</p>
-        <nav class="nesta-pagina" aria-label="Seções desta página">
-          <ul>
+      <p class="rotulo" style="color:var(--codigo-azul)">nesta página</p>
+      <nav class="nesta-pagina" aria-label="Seções desta página">
+        <ul>
           <li><a href="#o-que-e-uma-fonte">O que é uma fonte</a></li>
           <li><a href="#tipos-de-arquivo-aceitos">Tipos de arquivo aceitos</a></li>
           <li><a href="#importar-fontes">Importar fontes</a></li>
           <li><a href="#organizar-no-painel-documentos">Organizar no painel Documentos</a></li>
           <li><a href="#ler-cada-tipo">Ler cada tipo</a></li>
+          <li><a href="#reconhecer-texto">Reconhecer texto em páginas digitalizadas</a></li>
           <li><a href="#transcricao">Transcrever áudio e vídeo</a></li>
-          <li><a href="#questionarios-csv-e-xlsx">Questionários (CSV e XLSX)</a></li>
+          <li><a href="#planilhas">Planilhas e questionários</a></li>
           <li><a href="#atributos-e-caracteristicas">Atributos e características</a></li>
           <li><a href="#notas">Notas e memos</a></li>
           <li><a href="#se-o-antivirus-bloquear-os-arquivos">Se o antivírus bloquear os arquivos</a></li>
-          </ul>
-        </nav>
+        </ul>
+      </nav>
     </details>
   </aside>
   <main class="artigo" id="conteudo">
-<h1>Documentos e fontes</h1>
+      <p class="aviso-versao">Este manual descreve a versão 0.5.2, ainda não lançada. Na 0.4.2, a que está para baixar, algumas telas e funções são diferentes.</p>
+      <h1>Documentos e fontes</h1>
       <p class="lead">Fonte é qualquer material que você traz para a pesquisa: um texto de entrevista, um PDF, uma foto, um áudio, um vídeo ou uma planilha de questionário. Esta página explica quais arquivos entram, como importá-los, como organizá-los no painel <strong>Documentos</strong> e como ler cada tipo.</p>
 
       <h2 id="o-que-e-uma-fonte">O que é uma fonte</h2>
@@ -118,9 +135,14 @@
               <td>Montado como PDF pelo próprio programa na importação, com títulos, listas, tabelas e imagens, e lido como PDF.</td>
             </tr>
             <tr>
-              <td>Questionário</td>
-              <td><code>.csv</code>, <code>.xlsx</code></td>
-              <td>Vira um questionário, com respondentes e perguntas. Em <code>.xlsx</code>, só a primeira planilha é lida.</td>
+              <td>Planilha</td>
+              <td><code>.csv</code>, <code>.tsv</code>, <code>.xlsx</code>, <code>.xls</code>, <code>.ods</code></td>
+              <td>Passa pelo <a href="#planilhas">assistente de importação</a> e vira uma tabela, como um questionário, ou um documento por linha.</td>
+            </tr>
+            <tr>
+              <td>Corpus do IRaMuTeQ</td>
+              <td><code>.txt</code> que começa com <code>****</code></td>
+              <td>Passa pelo mesmo assistente. Veja <a href="#iramuteq">Corpus do IRaMuTeQ</a>.</td>
             </tr>
             <tr>
               <td>Imagem</td>
@@ -148,20 +170,20 @@
 
       <div class="cuidado">
         <strong>Word antigo (.doc) não entra</strong>
-        <p>Arquivos <code>.doc</code> do Word antigo não entram. O programa avisa que não conseguiu abrir o arquivo e pede para salvá-lo como <code>.docx</code>. Abra o arquivo no Word ou no LibreOffice, use <strong>Salvar como</strong> e escolha o formato <code>.docx</code>. Depois importe a versão nova.</p>
+        <p>Arquivos <code>.doc</code> do Word antigo não entram. O programa avisa que o formato não é compatível e pede para salvá-lo como <code>.docx</code>. Abra o arquivo no Word ou no LibreOffice, use <strong>Salvar como</strong> e escolha o formato <code>.docx</code>. Depois importe a versão nova.</p>
       </div>
 
       <div class="dica">
         <strong>Pastas e arquivos sem extensão</strong>
-        <p>Você não pode importar uma pasta inteira. Abra a pasta e arraste os arquivos de dentro dela. Arquivos sem extensão também são recusados. Se o tipo não for aceito, o programa avisa com a frase <em>O labiia_quali não importa arquivos .ext</em>, trocando <em>ext</em> pela extensão do arquivo.</p>
+        <p>Você não pode importar uma pasta inteira. Abra a pasta e arraste os arquivos de dentro dela. Arquivos sem extensão também são recusados. Se o tipo não for aceito, o programa avisa com a frase <em>O labiia_quali não pode importar arquivos .ext</em>, trocando <em>ext</em> pela extensão do arquivo.</p>
       </div>
 
       <h2 id="importar-fontes">Importar fontes</h2>
       <p>Você pode importar quantos arquivos quiser de uma vez. Há três caminhos, todos com o mesmo resultado:</p>
       <ul>
-        <li>Botão <span class="botao-ui f-fontes">+</span> no cabeçalho do painel <strong>Documentos</strong> (a dica do botão mostra <em>Importar fontes</em>).</li>
+        <li>Botão <span class="botao-ui f-fontes">+</span> no cabeçalho do painel <strong>Documentos</strong> (a dica do botão mostra <em>Importar documentos</em>).</li>
         <li>Aba <strong>Início</strong> e botão <span class="botao-ui f-fontes">Importar</span>.</li>
-        <li>Menu <strong>Iniciar</strong> e opção <strong>Importar fontes…</strong>. Também existe <strong>Arquivo</strong> &gt; <strong>Importar documento…</strong>.</li>
+        <li>Menu <strong>Iniciar</strong> e opção <strong>Importar fontes…</strong>.</li>
       </ul>
 
       <ol class="passos">
@@ -179,9 +201,14 @@
         </li>
         <li>
           <strong>Confira a lista</strong>
-          <p>Enquanto importa, uma janela mostra cada documento e o que está acontecendo com ele (na fila, lendo, convertendo para PDF, lendo o texto). Ela fecha sozinha quando tudo entra. Se algum arquivo não entrar, a janela fica aberta e explica o motivo, com o que tentar. Os arquivos importados aparecem no painel <strong>Documentos</strong>, cada um com a cor do seu tipo.</p>
+          <p>Enquanto importa, uma janela mostra cada documento e o que está acontecendo com ele (aguardando, lendo, convertendo para PDF, lendo o texto). Ela fecha sozinha quando tudo entra. Se algum arquivo não entrar, a janela fica aberta e explica o motivo, com o que tentar. Os arquivos importados aparecem no painel <strong>Documentos</strong>, cada um com a cor do seu tipo.</p>
         </li>
       </ol>
+
+      <div class="dica">
+        <strong>Entrevistas e grupos focais</strong>
+        <p>Quando o texto é uma conversa com o nome de quem fala, o programa oferece reconhecer os falantes logo depois da importação. Veja <a href="casos.html">Casos e falantes</a>.</p>
+      </div>
 
       <h3 id="zotero">Importar do Zotero</h3>
       <p>Se você organiza a bibliografia no Zotero (versão 7 ou mais nova), dá para trazer os arquivos direto da sua biblioteca.</p>
@@ -222,8 +249,8 @@
 
       <h3 id="pastas-e-cadernos">Pastas e cadernos</h3>
       <ul>
-        <li><span class="botao-ui f-fontes">Criar nova pasta</span> (ícone de pasta com +) cria uma pasta. Use o menu da pasta para criar uma subpasta.</li>
-        <li><span class="botao-ui f-fontes">Criar caderno</span> (ícone de caderno com lápis) cria um caderno. O caderno guarda apenas <strong>notas</strong> escritas no programa. Veja <a href="#notas">Notas e memos</a>.</li>
+        <li><span class="botao-ui f-fontes">Criar uma pasta</span> (ícone de pasta com +) cria uma pasta. Use o menu da pasta para criar uma subpasta.</li>
+        <li><span class="botao-ui f-fontes">Criar um caderno</span> (ícone de caderno com lápis) cria um caderno. O caderno guarda apenas <strong>notas</strong> escritas no programa. Veja <a href="#notas">Notas e memos</a>.</li>
         <li>Clique numa pasta para abrir ou fechar. A seta à esquerda mostra se ela está aberta.</li>
       </ul>
 
@@ -238,7 +265,7 @@
         </li>
         <li>
           <strong>Mover para uma pasta</strong>
-          <p>Arraste o documento sobre a pasta de destino. Também é possível clicar com o botão direito e escolher <strong>Mover para pasta</strong>. Para levar algo de volta à raiz, use <strong>Mover para a raiz</strong>.</p>
+          <p>Arraste o documento sobre a pasta de destino. Também é possível clicar com o botão direito e escolher <strong>Mover para a pasta</strong>. Para levar algo de volta à raiz, use <strong>Mover para a raiz</strong>.</p>
         </li>
         <li>
           <strong>Mover várias fontes de uma vez</strong>
@@ -255,13 +282,23 @@
 
       <div class="atencao">
         <strong>Remover documento não pede confirmação</strong>
-        <p>Ao escolher <strong>Remover documento</strong>, o documento sai do projeto na hora, sem janela de confirmação. Os memos e as citações ligados a ele também são apagados. Não há desfazer nesta ação. Antes de remover, confira a seleção. Se estiver em dúvida, copie o arquivo original para outro lugar antes.</p>
+        <p>Ao escolher <strong>Remover documento</strong>, o documento sai do projeto na hora, sem janela de confirmação. Se foi sem querer, pressione <kbd>Ctrl</kbd> + <kbd>Z</kbd> logo em seguida: o documento volta com o texto, as codificações e as citações. Os <strong>memos</strong> ligados a ele não voltam. Antes de remover um documento com memos, confira a seleção.</p>
       </div>
 
       <div class="dica">
         <strong>Excluir pasta não apaga os documentos</strong>
         <p>Quando você exclui uma pasta, os documentos que estavam dentro dela voltam para a raiz. Só a pasta some. Pastas com notas (cadernos) pedem confirmação antes de apagar as notas.</p>
       </div>
+
+      <h3 id="informar-de-onde-vem-um-documento">Informar de onde vem um documento</h3>
+      <p>Clique com o botão direito no documento e escolha <strong>Editar localização…</strong>. Busque um endereço ou lugar, ou clique no mapa. Depois, você pode escolher documentos pelo lugar na <a href="analises.html">Consulta</a> e ver os resultados num mapa. O mapa e a busca de lugares precisam de internet. O lugar buscado ou clicado é consultado no OpenStreetMap, um serviço externo.</p>
+
+      <h3 id="leitura">Marcar o que você já leu</h3>
+      <ul>
+        <li>Clique com o botão direito no documento e escolha <strong>Marcar como lido</strong>. Com vários documentos selecionados, a marca vale para todos. <strong>Desmarcar como lido</strong> tira a marca.</li>
+        <li>No cabeçalho do painel, o botão <span class="botao-ui f-fontes">Leitura</span> (ícone de livro aberto) mostra quantos documentos você já leu e tem a opção <strong>Abrir um documento não lido ao acaso</strong>. Se todos já foram lidos, o programa avisa.</li>
+        <li>A marca é o atributo <em>Leitura</em>, com o valor <em>Lido</em>, criado na primeira vez que você marca um documento. Ele aparece em Características e serve para filtrar e agrupar; você pode mudar o nome. As notas dos cadernos não entram.</li>
+      </ul>
 
       <h3 id="icones-coloridos-por-tipo">Ícones coloridos por tipo</h3>
       <p>Cada item tem uma cor que mostra o tipo. Assim você vê o tipo sem abrir o documento.</p>
@@ -291,22 +328,30 @@
       <p>Um documento com características mostra um pequeno chip com o número delas. Passe o mouse sobre o chip para ver os nomes. Clique nele para abrir o menu de características do documento.</p>
 
       <h2 id="ler-cada-tipo">Ler cada tipo</h2>
-      <p>Para abrir um documento, dê <strong>duplo clique</strong> nele. Ele abre numa aba na área principal. Você também pode clicar com o botão direito e escolher <strong>Exibir</strong>. Abas podem ser fechadas com o X.</p>
+      <p>Para abrir um documento, dê <strong>duplo clique</strong> nele. Ele abre numa aba na área principal. Você também pode clicar com o botão direito e escolher <strong>Ver</strong>. Abas podem ser fechadas com o X.</p>
 
-      <h3 id="texto-markdown-word-rtf-e-opendocument">Texto, Markdown, Word, RTF e OpenDocument</h3>
-      <p>O texto aparece para leitura. Para marcar um trecho, selecione-o com o mouse. Use a seta ao lado da seleção para abrir o menu de codificação. Você também pode clicar com o botão direito na seleção para adicionar um memo ou uma citação.</p>
-      <div class="cuidado">
-        <strong>O texto importado não se edita</strong>
-        <p>O texto de uma fonte importada é só para leitura. Se precisar corrigir o arquivo, faça a correção no arquivo original, remova a fonte e importe a versão corrigida. As notas, que você escreve no programa, podem ser editadas normalmente.</p>
-      </div>
+      <h3 id="texto-e-markdown">Texto e Markdown</h3>
+      <p>O texto aparece para leitura. Para marcar um trecho, selecione-o com o mouse. No fim da seleção aparece uma seta azul: ela abre o menu para aplicar um código, guardar uma citação ou escrever um memo. Clicar com o botão direito na seleção abre o mesmo menu.</p>
 
-      <h3 id="pdf">PDF</h3>
-      <p>O PDF mostra as páginas, com rolagem. Na barra no topo, há dois modos de seleção:</p>
+      <h3 id="editar-texto">Corrigir o texto</h3>
+      <p>Para corrigir um erro num documento de texto ou Markdown, clique em <strong>Editar texto</strong>, na barra do documento, faça a correção e clique em <strong>Concluir</strong> (ou <kbd>Ctrl</kbd> + <kbd>S</kbd>, que conclui e salva). Enquanto você edita, a codificação fica suspensa, e o que já está codificado acompanha as mudanças.</p>
+      <p>Quando a correção mexe em algo que você já marcou, o programa mostra antes o que será apagado ou alterado (trechos por código, falas de casos, fichas, relações, citações e memos) e oferece <strong>Voltar a editar</strong>, <strong>Cancelar edição</strong> ou <strong>Concluir assim</strong>. Você pode anotar o motivo da mudança, que fica no <a href="equipe.html#historico">histórico</a>. Um <kbd>Ctrl</kbd> + <kbd>Z</kbd> desfaz a edição inteira, e, se trechos codificados forem apagados, o programa cria antes um <a href="equipe.html#pontos-de-restauracao">ponto de restauração</a>.</p>
+      <figure class="tela">
+        <img src="imagens/editar-texto.png" alt="Documento em edição, com os botões Concluir e Cancelar e o aviso de que a codificação está suspensa." loading="lazy">
+        <figcaption>Durante a edição, o texto aceita digitação.</figcaption>
+      </figure>
+      <ul>
+        <li>PDFs e arquivos convertidos para PDF (Word, RTF, ODT), imagens, áudio, vídeo, transcrições e questionários não se editam aqui. Corrija o arquivo original e importe de novo. As notas, que você escreve no programa, editam-se como sempre.</li>
+        <li>Só um documento é editado por vez. Não dá para editar enquanto uma análise com IA está rodando.</li>
+      </ul>
+
+      <h3 id="pdf-word-rtf-e-opendocument">PDF, Word, RTF e OpenDocument</h3>
+      <p>As páginas do documento aparecem com rolagem. Arquivos de Word, RTF e OpenDocument abrem do mesmo jeito, porque o programa os converte para PDF ao importar. Na barra no topo, há dois modos de seleção:</p>
       <ul>
         <li><strong>Seleção de texto</strong> (padrão): você seleciona palavras e frases com o mouse, como num texto comum.</li>
-        <li><strong>Seleção de área</strong>: você desenha um retângulo sobre a página. Use quando o trecho é uma tabela, uma figura ou uma área do desenho da página.</li>
+        <li><strong>Seleção de caixa</strong>: você desenha um retângulo sobre a página. Use quando o trecho é uma tabela, uma figura ou uma área do desenho da página.</li>
       </ul>
-      <p>Para ampliar ou reduzir, use os botões <strong>Aumentar zoom</strong>, <strong>Diminuir zoom</strong>, <strong>Voltar para 100%</strong> e <strong>Ajustar à tela</strong>. Enquanto o arquivo carrega, aparece a mensagem <em>Carregando PDF...</em>. Se o arquivo original tiver sumido do projeto, aparece <em>Arquivo PDF indisponível</em>.</p>
+      <p>Para ampliar ou reduzir, use os botões <strong>Aumentar zoom</strong>, <strong>Diminuir zoom</strong>, <strong>Redefinir para 100%</strong> e <strong>Ajustar à janela</strong>. Enquanto o arquivo carrega, aparece a mensagem <em>Carregando o PDF...</em>. Se o arquivo original tiver sumido do projeto, aparece <em>Arquivo PDF indisponível</em>.</p>
 
       <h3 id="imagens">Imagens</h3>
       <p>A imagem abre com o mesmo zoom do PDF. Para marcar uma parte, clique e arraste o mouse para desenhar um retângulo sobre ela. Esse retângulo é a região selecionada, e pode receber códigos e memos. Se o arquivo tiver sumido, aparece <em>Arquivo de imagem indisponível</em>.</p>
@@ -315,10 +360,31 @@
       <p>O áudio mostra uma forma de onda e um player com estes controles:</p>
       <ul>
         <li><strong>Reproduzir</strong> e <strong>Pausar</strong>.</li>
-        <li><strong>Voltar</strong> e <strong>Avançar</strong>. Segure o botão para repetir o movimento.</li>
-        <li>Controle de volume e botão de <strong>mudo</strong>.</li>
+        <li><strong>Retroceder</strong> e <strong>Avançar</strong>. Segure o botão para repetir o movimento.</li>
+        <li>Controle de volume e botão <strong>Silenciar</strong>.</li>
       </ul>
       <p>O vídeo tem os mesmos controles, com a imagem acima da área de texto da transcrição. Se um vídeo <code>.mov</code> ou <code>.avi</code> não tocar, converta-o para <code>.mp4</code> e importe de novo.</p>
+
+      <h2 id="reconhecer-texto">Reconhecer texto em páginas digitalizadas</h2>
+      <p>Um PDF feito por scanner e uma foto de um documento são imagens: não dá para selecionar nem buscar o texto. <strong>Reconhecer texto…</strong> lê as páginas e cria um documento de texto. O comando fica no botão direito do PDF ou da imagem, num botão acima deles, e no aviso ao lado dos PDFs com pouco ou nenhum texto legível.</p>
+      <ol class="passos">
+        <li>
+          <strong>Diga o que ler</strong>
+          <p>Escolha até dois idiomas (português, espanhol ou inglês) e o que ler: a imagem inteira, todas as páginas, só as páginas sem texto, um intervalo como <em>1-3, 5</em> ou uma área desenhada na página. Para letra pequena, marque <strong>Letra miúda (300 dpi, mais lento)</strong>.</p>
+        </li>
+        <li>
+          <strong>Baixe os dados na primeira vez</strong>
+          <p>Cada idioma precisa de um arquivo de dados (de 2 a 4 MB), baixado do GitHub na primeira vez que você o usa; o botão diz <strong>Baixar e reconhecer</strong>. A leitura é feita neste computador: <strong>nenhuma página é enviada a ninguém</strong>.</p>
+        </li>
+        <li>
+          <strong>Confira com a imagem</strong>
+          <p>A imagem da página e o texto aparecem lado a lado, e você pode corrigir. <strong>Próxima palavra duvidosa</strong> leva aos pontos em que o reconhecimento teve pouca certeza. Marque <strong>Conferi esta página com a imagem</strong> em cada página revista. Podem faltar trechos mesmo quando tudo parece certo.</p>
+        </li>
+        <li>
+          <strong>Crie o documento</strong>
+          <p><strong>Criar documento de texto</strong> faz um documento novo, com <em>(texto reconhecido)</em> no nome, na mesma pasta. Cada página começa com <em>[Página N]</em>, e as não conferidas são identificadas. O original não muda, e as <a href="protecao.html#codigo-sensivel">marcas de conteúdo sensível</a> dele não passam para o novo.</p>
+        </li>
+      </ol>
 
       <h2 id="transcricao">Transcrever áudio e vídeo</h2>
 
@@ -345,7 +411,7 @@
         </li>
         <li>
           <strong>Volte e ouça de novo</strong>
-          <p>Use <strong>Voltar</strong>, <strong>Avançar</strong> e <strong>Reproduzir</strong> para ouvir de novo um trecho difícil.</p>
+          <p>Use <strong>Retroceder</strong>, <strong>Avançar</strong> e <strong>Reproduzir</strong> para ouvir de novo um trecho difícil.</p>
         </li>
         <li>
           <strong>Passe para a codificação</strong>
@@ -355,11 +421,11 @@
 
       <div class="cuidado">
         <strong>No modo de transcrição, a codificação fica bloqueada</strong>
-        <p>Enquanto você está transcrevendo, a mensagem <em>Digite para transcrever. A codificação fica bloqueada.</em> aparece. Para codificar, mude para o <strong>Modo de codificação</strong>.</p>
+        <p>Enquanto você está transcrevendo, a mensagem <em>Digite para transcrever. A codificação está bloqueada.</em> aparece. Para codificar, mude para o <strong>Modo de codificação</strong>.</p>
       </div>
 
       <h3 id="importar-uma-transcricao-pronta">Importar uma transcrição pronta</h3>
-      <p>Se você já tem a transcrição em arquivo, pode importá-la no modo de transcrição, pelo botão de importar (ou em <strong>Arquivo</strong> &gt; <strong>Importar transcrição</strong>). Formatos aceitos:</p>
+      <p>Se você já tem a transcrição em arquivo, pode importá-la no modo de transcrição, pelo botão <strong>Importar</strong>. Formatos aceitos:</p>
 
       <div class="tabela">
         <table>
@@ -391,93 +457,118 @@
         </table>
       </div>
 
-      <p>Ao importar, o programa pode perguntar se você quer codificar automaticamente as falas de cada pessoa. Aceite só se a transcrição indicar quem está falando com clareza.</p>
+      <p>Se a transcrição diz quem fala, a janela <strong>Quem fala neste texto</strong> se abre depois da importação, e cada falante pode virar um caso. Os falantes não viram códigos. Veja <a href="casos.html">Casos e falantes</a>.</p>
 
       <h3 id="exportar-a-transcricao">Exportar a transcrição</h3>
-      <p>Para levar o texto para outro programa, use <strong>Exportar transcrição</strong> e escolha <strong>Exportar como TXT</strong>, <strong>Exportar como Markdown</strong> ou <strong>Exportar como PDF</strong>.</p>
+      <p>Para levar o texto para outro programa, use o botão <strong>Exportar</strong> e escolha <strong>Exportar como TXT</strong>, <strong>Exportar como Markdown</strong> ou <strong>Exportar como PDF</strong>.</p>
 
-      <h2 id="questionarios-csv-e-xlsx">Questionários (CSV e XLSX)</h2>
-      <p>Um questionário é uma planilha em que cada pessoa que respondeu ocupa uma linha. Ao importar, o programa separa as pessoas e as perguntas, para você analisar cada resposta.</p>
+      <h2 id="planilhas">Planilhas e questionários</h2>
+      <p>Uma planilha entra por um assistente de quatro passos. Nele você decide o que cada linha vira: um registro numa tabela, como num questionário, ou um documento.</p>
 
-      <h3 id="importar">Importar</h3>
+      <h3 id="importar-uma-planilha">Importar uma planilha</h3>
       <ol class="passos">
         <li>
           <strong>Escolha o arquivo</strong>
-          <p>Use o mesmo botão <span class="botao-ui f-fontes">+</span> ou arraste o arquivo <code>.csv</code> ou <code>.xlsx</code> para o painel.</p>
+          <p>Use o botão <span class="botao-ui f-fontes">+</span> do painel Documentos ou arraste o arquivo para o painel. Com vários arquivos, o assistente abre um de cada vez.</p>
         </li>
         <li>
-          <strong>Confira o formato</strong>
-          <p>A janela <strong>Importar questionário</strong> reconhece sozinha três formatos: <strong>SurveyMonkey</strong>, <strong>Microsoft Forms</strong> e <strong>Genérico</strong> (uma linha de cabeçalho). Se a detecção não tiver certeza, a janela pede que você confirme. Você também pode trocar o formato ali.</p>
+          <strong>Passo Arquivo</strong>
+          <p>Confira a amostra. Se ela não estiver certa, ajuste a <strong>Aba</strong> do Excel, o <strong>Separador de colunas</strong> (vírgula, ponto e vírgula, tabulação ou barra vertical), a <strong>Codificação de caracteres</strong>, o <strong>Tipo de arquivo</strong> (planilha ou base de dados, questionário de outro programa, SurveyMonkey ou Microsoft Forms) e as <strong>Linhas de cabeçalho</strong>.</p>
         </li>
         <li>
-          <strong>Ajuste os tipos de pergunta</strong>
-          <p>Cada coluna de resposta vira uma pergunta com um tipo. Clique no tipo para trocá-lo antes de importar.</p>
+          <strong>Passo Linhas</strong>
+          <p>Responda <strong>O que é cada linha?</strong> Com <strong>Um registro numa tabela</strong>, cada linha é um respondente, e as colunas de texto podem ser codificadas. Com <strong>Um documento</strong>, cada linha vira um documento, numa pasta com o nome do arquivo. Acima de 2.000 linhas, use a tabela: o programa fica mais rápido. Se o projeto já tem uma tabela, você pode acrescentar as linhas a ela.</p>
         </li>
         <li>
-          <strong>Importe</strong>
-          <p>Se você escolheu vários arquivos, cada questionário abre numa janela, um depois do outro.</p>
+          <strong>Passo Colunas</strong>
+          <p>Para cada coluna, o programa já sugere <strong>O que é</strong>. Troque o que precisar (veja a tabela abaixo).</p>
+        </li>
+        <li>
+          <strong>Passo Conferência</strong>
+          <p>Leia o que vai entrar: quantos registros ou documentos, as células vazias, os valores que não são data nem número e os atributos que serão criados ou reaproveitados. Clique em <strong>Importar</strong>. A importação inteira pode ser desfeita com um <kbd>Ctrl</kbd> + <kbd>Z</kbd>.</p>
         </li>
       </ol>
 
-      <h3 id="como-as-colunas-viram-dados">Como as colunas viram dados</h3>
-      <ul>
-        <li><strong>Cada linha</strong> da planilha é um <strong>respondente</strong>. Se houver colunas de nome, o programa usa o primeiro e o último nome. Se não houver, cria o nome <em>Respondente N</em>.</li>
-        <li><strong>Colunas de identificação</strong> (como ID, data de início, e-mail e nome) identificam quem respondeu. Elas não viram perguntas.</li>
-        <li><strong>Cada coluna de resposta</strong> vira uma <strong>pergunta</strong>.</li>
-      </ul>
-
-      <h3 id="tipos-de-pergunta">Tipos de pergunta</h3>
       <div class="tabela">
         <table>
-          <caption>Tipos de pergunta e como são reconhecidos</caption>
+          <caption>O que uma coluna pode ser</caption>
           <thead>
             <tr>
-              <th scope="col">Tipo</th>
               <th scope="col">O que é</th>
-              <th scope="col">Pode receber códigos?</th>
+              <th scope="col">O que acontece com a coluna</th>
             </tr>
           </thead>
           <tbody>
             <tr>
-              <td>Aberta</td>
-              <td>Texto livre. Respostas longas ou com muitos valores diferentes caem aqui.</td>
-              <td>Sim</td>
+              <td><strong>Identificador</strong></td>
+              <td>Distingue as linhas, como um número de protocolo. Serve para achar linhas repetidas. Nos documentos, vira o atributo <em>ID</em>.</td>
             </tr>
             <tr>
-              <td>Escolha única</td>
-              <td>Uma opção entre várias. Respostas curtas e repetidas caem aqui.</td>
-              <td>Não</td>
+              <td><strong>Nome</strong></td>
+              <td>O nome do respondente ou do documento.</td>
             </tr>
             <tr>
-              <td>Múltipla escolha</td>
-              <td>Várias colunas que formam uma só pergunta, em que a pessoa marca mais de uma opção.</td>
-              <td>Não</td>
+              <td><strong>Texto para analisar</strong></td>
+              <td>Na tabela, vira uma pergunta aberta, que pode receber códigos. No documento, é o texto dele. Com várias colunas de texto, cada uma entra sob o seu título. Para importar documentos, escolha ao menos uma; linhas sem texto ficam de fora.</td>
             </tr>
             <tr>
-              <td>Numérica</td>
-              <td>Números, como idade ou renda.</td>
-              <td>Não</td>
+              <td><strong>Característica</strong></td>
+              <td>Vira um atributo do respondente ou do documento. Escolha o nome e o tipo: <strong>Texto</strong>, <strong>Lista</strong>, <strong>Número</strong>, <strong>Data</strong> ou <strong>Sim ou não</strong>. Se uma célula traz mais de um valor, separados por <code>;</code>, marque <strong>Vários valores, separados por “;”</strong>.</td>
+            </tr>
+            <tr>
+              <td><strong>Pergunta fechada</strong></td>
+              <td>Só na tabela: uma pergunta de escolha única ou numérica do questionário.</td>
+            </tr>
+            <tr>
+              <td><strong>Só dado do registro</strong></td>
+              <td>Só na tabela: guardado com o respondente, sem virar característica.</td>
+            </tr>
+            <tr>
+              <td><strong>Ignorar</strong></td>
+              <td>Não entra no projeto.</td>
             </tr>
           </tbody>
         </table>
       </div>
 
       <div class="dica">
+        <strong>Datas, vírgula decimal e colunas com um valor por linha</strong>
+        <p>Se as datas puderem ser lidas como dia/mês ou mês/dia, escolha a <strong>Ordem da data</strong> para continuar. Em números, confira o <strong>Separador decimal</strong>: <em>3,14</em> precisa entrar como três vírgula catorze. Quando quase toda linha tem um valor diferente (um horário, um e-mail), o programa avisa: prefira <strong>Identificador</strong> ou <strong>Ignorar</strong> a criar milhares de características.</p>
+      </div>
+
+      <figure class="tela">
+        <img src="imagens/importar-planilha-colunas.png" alt="Passo Colunas do assistente: cada coluna da planilha recebe um papel, como identificador, característica ou texto para analisar." loading="lazy">
+        <figcaption>O passo <strong>Colunas</strong>: o programa sugere o que é cada coluna, e você confere.</figcaption>
+      </figure>
+
+      <h3 id="a-pergunta-sobre-as-analises-lexicas">A pergunta sobre as análises léxicas</h3>
+      <p>Ao importar uma tabela com texto, o passo Conferência pergunta como as análises léxicas devem lê-la: <strong>cada linha é um texto</strong> ou <strong>a planilha inteira é um texto</strong>. Nenhuma opção vem marcada, e a importação só continua depois da escolha. Com cada linha como um texto, as variáveis de cada respondente acompanham o texto dele. Quando cada linha vira um documento, a pergunta não aparece.</p>
+
+      <h3 id="acrescentar-linhas-a-uma-tabela">Acrescentar linhas a uma tabela</h3>
+      <p>No passo <strong>Linhas</strong>, em <strong>Onde entram as linhas</strong>, escolha a tabela. As colunas são reconhecidas pelo título. Se um identificador já existe, escolha <strong>Pular</strong>, <strong>Substituir</strong> ou <strong>Acrescentar</strong>. Uma linha com trechos codificados não é substituída, e o programa diz quantas ficaram como estavam.</p>
+
+      <h3 id="iramuteq">Corpus do IRaMuTeQ</h3>
+      <p>Um arquivo <code>.txt</code> que começa com uma linha <code>****</code> abre o mesmo assistente. Cada texto do corpus é uma linha, e cada variável (<code>*nome_valor</code>) é uma coluna, que pode virar característica. As linhas temáticas (<code>-*tema</code>) separam o texto e geram uma coluna com o tema. Se preferir manter o arquivo como está, clique em <strong>Importar como um único documento</strong>.</p>
+
+      <h3 id="pergunta-em-atributo">Transformar uma pergunta fechada em atributo</h3>
+      <p>Num questionário já importado, clique com o botão direito na pergunta, no painel Documentos, e escolha <strong>Transformar em atributo</strong>. A resposta de cada respondente vira uma característica dele, que serve para filtrar e agrupar. A pergunta continua no questionário, e um <kbd>Ctrl</kbd> + <kbd>Z</kbd> desfaz.</p>
+
+      <div class="dica">
         <strong>Só respostas abertas recebem códigos</strong>
-        <p>A codificação é feita nas respostas abertas. Respostas de escolha, respostas numéricas e os dados de identificação não recebem códigos. Para ver o resultado das escolhas, use o <strong>Resumo do questionário</strong>, que é explicado abaixo.</p>
+        <p>A codificação é feita nas respostas abertas. Respostas de escolha, respostas numéricas e os dados de identificação não recebem códigos. Para ver o resultado das escolhas, use o <strong>Resumo da pesquisa</strong>, que é explicado abaixo.</p>
       </div>
 
       <h3 id="navegar-pelo-questionario">Navegar pelo questionário</h3>
       <ul>
         <li>Na árvore, o questionário tem ícone violeta e dois grupos: <strong>Respondentes (N)</strong> e <strong>Perguntas (M)</strong>.</li>
-        <li><strong>Clique no questionário</strong> para abrir o <strong>Resumo do questionário</strong>. Ele mostra a distribuição das respostas e, para perguntas numéricas, valores como a mediana. O botão <strong>Exportar PDF</strong> gera um arquivo do resumo.</li>
+        <li><strong>Clique no questionário</strong> para abrir o <strong>Resumo da pesquisa</strong>. Ele mostra a distribuição das respostas e, para perguntas numéricas, valores como a mediana. O botão <strong>Exportar PDF</strong> gera um arquivo do resumo.</li>
         <li><strong>Clique em um respondente</strong> para ver as respostas dele. Clique em <strong>Mostrar respostas →</strong> para abrir a lista completa.</li>
         <li><strong>Clique em uma pergunta</strong> para ver a distribuição das respostas dela.</li>
         <li>Para escolher vários respondentes ou perguntas, use <kbd>Ctrl</kbd> + clique. Assim você aplica uma característica a todos de uma vez.</li>
       </ul>
 
       <h2 id="atributos-e-caracteristicas">Atributos e características</h2>
-      <p>Atributos e características são formas de classificar as fontes e as pessoas do questionário. Eles não mudam o texto. Servem para você separar e comparar grupos depois.</p>
+      <p>Atributos e características são formas de classificar as fontes, as pessoas do questionário e os <a href="casos.html">casos</a>. Eles não mudam o texto. Servem para você separar e comparar grupos depois.</p>
 
       <ul>
         <li><strong>Atributo</strong> é o tipo de informação que você quer registrar, a pergunta de classificação. Exemplos: Gênero, País, Cidade.</li>
@@ -489,10 +580,10 @@
       <ol class="passos">
         <li>
           <strong>Crie o atributo <em>Gênero</em></strong>
-          <p>Escolha o tipo <strong>Lista</strong>, que mostra opções fixas. Em <strong>Editar opções da lista</strong>, digite as opções separadas por vírgula, por exemplo <em>Feminino, Masculino</em>.</p>
+          <p>Na aba Início, clique em <strong>Características</strong> e depois em <strong>Adicionar atributo</strong>. Digite o nome, escolha o tipo <strong>Lista</strong>, que oferece opções fixas, e digite as opções separadas por vírgula, por exemplo <em>Feminino, Masculino</em>. Clique em <strong>Adicionar</strong>.</p>
         </li>
         <li>
-          <strong>Crie as características dentro do atributo</strong>
+          <strong>Confira as características do atributo</strong>
           <p>As características <em>Feminino</em> e <em>Masculino</em> ficam dentro do atributo <em>Gênero</em>. Assim você tem a característica <strong>Gênero: Feminino</strong>.</p>
         </li>
         <li>
@@ -501,7 +592,7 @@
         </li>
       </ol>
 
-      <p>Para criar e organizar atributos e características, use <strong>Documentos</strong> &gt; <strong>Gerenciar características dos documentos</strong>. Ali, o botão <strong>Adicionar atributo</strong> cria um atributo novo.</p>
+      <p>Para criar e organizar atributos e características, use o botão <strong>Características</strong>, na aba Início. Ali, o botão <strong>Adicionar atributo</strong> cria um atributo novo.</p>
 
       <h3 id="tipos-de-atributo">Tipos de atributo</h3>
       <div class="tabela">
@@ -516,7 +607,7 @@
           <tbody>
             <tr><td>Texto</td><td>Qualquer texto curto, como o nome de uma cidade.</td></tr>
             <tr><td>Data</td><td>Datas, usadas para linhas do tempo na análise. Formatos aceitos: dd/mm/aaaa, mm/aaaa e aaaa.</td></tr>
-            <tr><td>Numérica</td><td>Números, como idade.</td></tr>
+            <tr><td>Numérico</td><td>Números, como idade.</td></tr>
             <tr><td>Lista</td><td>Opções fixas, como Feminino e Masculino.</td></tr>
           </tbody>
         </table>
@@ -524,8 +615,42 @@
 
       <div class="dica">
         <strong>Característica sem atributo</strong>
-        <p>Você pode criar uma característica sem colocá-la em nenhum atributo, como <em>Entrevistado</em>. Ela aparece como <em>Sem atributo</em>.</p>
+        <p>Você pode criar uma característica sem colocá-la em nenhum atributo, como <em>Entrevistado</em>. Ela aparece no grupo <em>Geral</em>, com a indicação <em>sem atributo</em>.</p>
       </div>
+
+      <h3 id="grade-de-atributos">Grade de atributos</h3>
+      <p>Para preencher muitos atributos de uma vez, abra a <strong>Grade de atributos</strong>: o botão fica na aba Início, no grupo Codificação, e no cabeçalho do painel Documentos. Cada linha é um documento, um respondente (em <strong>Respondentes</strong>) ou um <a href="casos.html">caso</a> (em <strong>Casos</strong>), e cada coluna é um atributo.</p>
+      <ul>
+        <li><strong>Criar ou mudar um atributo:</strong> use <strong>Novo atributo…</strong>. Para mudar um que já existe, clique na seta no título da coluna e escolha <strong>Propriedades do atributo…</strong>. O ícone no título mostra o tipo. Os tipos são <strong>Texto</strong>, <strong>Lista fechada</strong>, <strong>Número</strong>, <strong>Data</strong> e <strong>Sim ou não</strong>. Você define quantos valores cada item pode ter e escreve uma descrição de como preencher.</li>
+        <li><strong>Preencher:</strong> digite na célula ou cole um bloco copiado de uma planilha. Para dar o mesmo valor a várias linhas, selecione-as pelo número da linha. Os campos aparecem embaixo: escolha o atributo e o valor e clique em <strong>Preencher selecionados</strong>.</li>
+        <li><strong>O que não couber no tipo</strong> não entra, e o programa diz qual célula foi. Numa lista fechada, um valor novo só entra se você confirmar em <strong>Adicionar à lista e aplicar</strong>.</li>
+        <li><strong>Não informado</strong> e <strong>Não se aplica</strong> podem ser escritos em qualquer atributo, para não confundir com uma célula que falta preencher.</li>
+        <li><strong>Organizar as colunas:</strong> a seta no título (ou o botão direito) também ordena, filtra e oculta a coluna. O nome fica à vista quando você rola a grade para o lado, e cada valor de uma lista fechada tem sempre a mesma cor.</li>
+        <li><strong>Exportar:</strong> o botão <strong>Exportar</strong> grava a grade em Excel, Word ou CSV.</li>
+        <li><strong>Preencher com IA…:</strong> a IA lê o texto e propõe valores para as linhas escolhidas (ou para as que estão à mostra). Nada muda antes de você aprovar. Veja <a href="fichas.html#preencher-com-ia">Preencher com IA</a>.</li>
+      </ul>
+      <p>Cada preenchimento, mesmo de várias células, se desfaz com um <kbd>Ctrl</kbd> + <kbd>Z</kbd>.</p>
+
+      <figure class="tela">
+        <img src="imagens/grade-de-atributos.png" alt="Grade de atributos: uma linha por respondente e uma coluna por atributo, com o campo para preencher vários de uma vez embaixo." loading="lazy">
+        <figcaption>A <strong>Grade de atributos</strong> com os respondentes de uma planilha.</figcaption>
+      </figure>
+
+      <h3 id="atualizar-por-planilha">Atualizar os atributos com uma planilha</h3>
+      <ol class="passos">
+        <li>
+          <strong>Exporte a grade</strong>
+          <p>Exporte para Excel e preencha fora do programa. Não mexa na coluna <code>labiia_id</code>: é ela que diz de quem é cada linha. Outra planilha, com uma linha por item, também serve.</p>
+        </li>
+        <li>
+          <strong>Escolha o arquivo</strong>
+          <p>Na grade, clique em <strong>Atualizar com uma planilha…</strong> e em <strong>Escolher arquivo…</strong>. Confira a <strong>Coluna que identifica a linha</strong>, a opção de <strong>Relacionar por</strong> e as <strong>Colunas a atualizar</strong>. Uma coluna desconhecida pode virar um atributo novo.</p>
+        </li>
+        <li>
+          <strong>Confira as diferenças e aplique</strong>
+          <p>O programa mostra o <strong>Valor atual</strong> e o <strong>Valor novo</strong> de cada mudança, além das linhas sem correspondência e dos valores inválidos. Nada muda antes de você clicar no botão <strong>Aplicar</strong>. Células vazias só apagam um valor se você marcar <strong>Células vazias apagam o valor</strong>.</p>
+        </li>
+      </ol>
 
       <p>Para saber como usar características ao codificar trechos, veja <a href="codificacao.html">Codificação</a>.</p>
 
@@ -533,7 +658,7 @@
       <p>Além das fontes importadas, o painel aceita dois tipos de texto escrito por você:</p>
       <ul>
         <li><strong>Notas</strong> são textos que você escreve no programa. Ficam em um <strong>caderno</strong>. Clique no <span class="botao-ui f-fontes">+</span> do caderno (ou clique com o botão direito e escolha <strong>Nova nota</strong>) para criar uma. A nota tem título e pode ser editada. Ao renomear, o prefixo com data e hora continua no nome.</li>
-        <li><strong>Memos</strong> são anotações que você liga a uma fonte ou a um trecho. Para o documento inteiro, use o botão <strong>Adicionar memo</strong> no cabeçalho do documento. Para um trecho, selecione o texto, clique com o botão direito e escolha <strong>Adicionar memo à seleção</strong>. Os memos aparecem no painel <strong>Memos</strong>.</li>
+        <li><strong>Memos</strong> são anotações que você liga a uma fonte ou a um trecho. Para o documento inteiro, use o botão <strong>Adicionar memo</strong> no cabeçalho do documento. Para um trecho, selecione o texto, clique com o botão direito e escolha <strong>Adicionar memo da seleção</strong>. Os memos aparecem no painel <strong>Memos</strong>.</li>
       </ul>
       <div class="cuidado">
         <strong>Documentos não ficam dentro de cadernos</strong>
@@ -552,7 +677,7 @@
         </ol>
       </div>
     <nav class="anterior-proxima" aria-label="Navegação entre páginas">
-      <a href="projetos.html" rel="prev"><small>Anterior</small><span>Projetos</span></a>
+      <a class="anterior" href="projetos.html" rel="prev"><small>Anterior</small><span>Projetos</span></a>
       <a class="proxima" href="codificacao.html" rel="next"><small>Próxima</small><span>Codificação</span></a>
     </nav>
   </main>
@@ -560,10 +685,11 @@
 <footer>
   <div class="wrap">
     <p class="nome-rodape" translate="no">labiia_quali</p>
-    <p>Manual da versão 0.4.2. <a href="../">Página inicial</a> · <a href="../#baixar">Baixar o programa</a> · <a href="sobre.html">Sobre e créditos</a></p>
+    <p>Manual da versão 0.5.2. <a href="../">Página inicial</a> · <a href="../#baixar">Baixar o programa</a> · <a href="sobre.html">Sobre e créditos</a></p>
     <p>Projeto de Rafael Cardoso Sampaio no <a href="https://labiialab.com.br">Labiia Lab</a>. É um fork do Magnolia, criado por Cale Davis.</p>
   </div>
 </footer>
+<script src="indice.js"></script>
 <script src="busca.js"></script>
 </body>
 </html>

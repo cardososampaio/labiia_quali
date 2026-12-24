@@ -4,8 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Instalação e R — Manual do labiia_quali</title>
-<meta name="description" content="Manual do labiia_quali, programa livre de análise qualitativa em português. Instalação e R.">
+<meta name="description" content="Manual do labiia_quali, programa livre de análise qualitativa em português, espanhol e inglês. Instalação e R.">
 <meta name="theme-color" content="#fbfaf7">
+<link rel="canonical" href="https://cardososampaio.github.io/labiia_quali/manual/instalacao.html">
+<link rel="alternate" hreflang="pt-BR" href="https://cardososampaio.github.io/labiia_quali/manual/instalacao.html">
+<link rel="alternate" hreflang="es" href="https://cardososampaio.github.io/labiia_quali/manual/es/instalacao.html">
+<link rel="alternate" hreflang="en" href="https://cardososampaio.github.io/labiia_quali/manual/en/instalacao.html">
+<link rel="alternate" hreflang="x-default" href="https://cardososampaio.github.io/labiia_quali/manual/en/instalacao.html">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23fbfaf7'/%3E%3Crect x='10' y='14' width='38' height='9' fill='%23ffe873'/%3E%3Crect x='10' y='28' width='30' height='9' fill='%23bfe3c0'/%3E%3Crect x='10' y='42' width='34' height='9' fill='%23c3dcf7'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="manual.css">
 </head>
@@ -14,11 +19,17 @@
 <header class="topo">
   <div class="wrap topo-linha">
     <a class="nome" href="../" translate="no">labiia<span class="sublinhado">_</span>quali</a>
-    <nav class="principal" aria-label="Navegação principal">
-      <a href="../#baixar">Baixar</a>
-      <a href="index.html" class="atual" aria-current="true">Manual</a>
-      <a href="https://github.com/cardososampaio/labiia_quali_magnolia">Código-fonte</a>
-    </nav>
+    <div class="topo-menus">
+      <nav class="principal" aria-label="Navegação principal">
+        <a href="../#baixar">Baixar</a>
+        <a href="index.html" class="atual" aria-current="true">Manual</a>
+        <a href="https://github.com/cardososampaio/labiia_quali_magnolia">Código-fonte</a>
+      </nav>
+      <nav class="idiomas" aria-label="Idioma do manual">
+        <a href="en/instalacao.html" lang="en" hreflang="en">English</a>
+        <a href="es/instalacao.html" lang="es" hreflang="es">Español</a>
+      </nav>
+    </div>
   </div>
 </header>
 <div class="grade">
@@ -27,7 +38,7 @@
       <summary>Sumário do manual</summary>
       <div class="busca">
         <label for="busca-manual">Buscar no manual</label>
-        <input id="busca-manual" type="search" placeholder="Ex.: codificar, Zotero, CHD" autocomplete="off">
+        <input id="busca-manual" type="search" placeholder="Ex.: codificar, Zotero, CHD" autocomplete="off" data-nada="Nada encontrado com esse termo.">
         <ul id="resultados-busca" aria-live="polite"></ul>
       </div>
       <p class="rotulo">manual</p>
@@ -39,18 +50,22 @@
           <li><a href="projetos.html">Projetos</a></li>
           <li><a href="fontes.html">Documentos e fontes</a></li>
           <li><a href="codificacao.html">Codificação</a></li>
+          <li><a href="casos.html">Casos e falantes</a></li>
+          <li><a href="fichas.html">Fichas</a></li>
           <li><a href="livro-de-codigos.html">Livro de códigos</a></li>
           <li><a href="analises.html">Consultas, análises e relatórios</a></li>
           <li><a href="analises-lexicas.html">Análises léxicas</a></li>
           <li><a href="analises-ia.html">Análises com IA</a></li>
+          <li><a href="equipe.html">Equipe e processo</a></li>
+          <li><a href="protecao.html">Proteção de dados e transparência</a></li>
           <li><a href="problemas.html">Problemas comuns</a></li>
           <li><a href="glossario.html">Glossário</a></li>
           <li><a href="sobre.html">Sobre e créditos</a></li>
         </ul>
       </nav>
-        <p class="rotulo" style="color:var(--codigo-azul)">nesta página</p>
-        <nav class="nesta-pagina" aria-label="Seções desta página">
-          <ul>
+      <p class="rotulo" style="color:var(--codigo-azul)">nesta página</p>
+      <nav class="nesta-pagina" aria-label="Seções desta página">
+        <ul>
           <li><a href="#requisitos">Requisitos</a></li>
           <li><a href="#instalar-o-programa">Instalar o programa</a></li>
           <li><a href="#o-que-o-instalador-faz">O que o instalador faz</a></li>
@@ -59,17 +74,18 @@
           <li><a href="#mac">No Mac</a></li>
           <li><a href="#primeira-abertura">Primeira abertura</a></li>
           <li><a href="#desinstalar">Desinstalar</a></li>
-          </ul>
-        </nav>
+        </ul>
+      </nav>
     </details>
   </aside>
   <main class="artigo" id="conteudo">
-<h1>Instalação e R</h1>
+      <p class="aviso-versao">Este manual descreve a versão 0.5.2, ainda não lançada. Na 0.4.2, a que está para baixar, algumas telas e funções são diferentes.</p>
+      <h1>Instalação e R</h1>
       <p class="lead">Esta página mostra o que o labiia_quali precisa para rodar, como instalar o programa, por que ele pede o R durante a instalação e o que fazer se o R faltar depois.</p>
 
       <h2 id="requisitos">Requisitos</h2>
       <ul>
-        <li><strong>Sistema:</strong> Windows 10 ou Windows 11, ou Mac com chip Apple ou processador Intel e macOS 13.5 ou posterior (veja <a href="#mac">No Mac</a>).</li>
+        <li><strong>Sistema:</strong> Windows 10 ou Windows 11. Há também uma versão para Mac, com chip Apple ou processador Intel (veja <a href="#mac">No Mac</a>).</li>
         <li><strong>Para o programa em si:</strong> nada além do Windows. A maior parte das funções funciona sem o R.</li>
         <li><strong>Para as análises léxicas que usam o R:</strong> o R, versão 4.0 ou mais recente, e os <em>pacotes</em> dele (extensões que trazem funções prontas para as análises). Os pacotes são instalados numa pasta própria do labiia_quali.</li>
         <li><strong>Internet:</strong> necessária para baixar o R, caso você precise dele, e os pacotes.</li>
@@ -81,7 +97,7 @@
       </div>
 
       <h2 id="instalar-o-programa">Instalar o programa</h2>
-      <p>Você terá o arquivo de instalação do labiia_quali. Há duas versões:</p>
+      <p>O instalador fica na <a href="https://github.com/cardososampaio/labiia_quali_magnolia/releases">página de lançamentos</a>. O número no nome do arquivo é o da versão:</p>
 
       <div class="tabela">
         <table>
@@ -95,7 +111,7 @@
           </thead>
           <tbody>
             <tr>
-              <td><code>labiia_quali_0.2.1_x64-setup.exe</code></td>
+              <td><code>labiia_quali_0.5.2_x64-setup.exe</code></td>
               <td>Instalador. Faz a instalação completa, com atalhos e a etapa do R.</td>
               <td>Sempre. A partir da versão 0.2.0 não há versão portátil.</td>
             </tr>
@@ -106,15 +122,15 @@
       <ol class="passos">
         <li>
           <strong>Abra o instalador</strong>
-          <p>Dê dois cliques no arquivo <code>labiia_quali_0.2.1_x64-setup.exe</code>.</p>
+          <p>Dê dois cliques no arquivo <code>labiia_quali_0.5.2_x64-setup.exe</code>.</p>
         </li>
         <li>
           <strong>Confirme o aviso do Windows, se ele aparecer</strong>
           <p>O instalador não tem assinatura digital, então o Windows pode mostrar "O Windows protegeu o computador". Clique em <span class="botao-ui">Mais informações</span> e depois em <span class="botao-ui">Executar assim mesmo</span>.</p>
         </li>
         <li>
-          <strong>Siga as telas em português</strong>
-          <p>Na tela de pasta, você pode trocar o lugar de instalação. O padrão é a pasta do seu usuário, sem pedir senha de administrador.</p>
+          <strong>Siga as telas</strong>
+          <p>O instalador aparece em português, espanhol ou inglês, conforme o idioma do Windows. Na tela de pasta, você pode trocar o lugar de instalação. O padrão é a pasta do seu usuário, sem pedir senha de administrador.</p>
         </li>
         <li>
           <strong>Responda à pergunta sobre o R</strong>
@@ -128,7 +144,7 @@
 
       <h2 id="o-que-o-instalador-faz">O que o instalador faz</h2>
       <ul>
-        <li>Instala o programa só para o seu usuário, sem senha de administrador. A pasta padrão é <code>AppData\Local\Programs\labiia_quali</code>, dentro da pasta do seu usuário, e você pode escolher outra.</li>
+        <li>Instala o programa só para o seu usuário, sem senha de administrador. A pasta padrão é <code>AppData\Local\labiia_quali</code>, dentro da pasta do seu usuário, e você pode escolher outra.</li>
         <li>Cria um atalho na Área de Trabalho e outro no menu Iniciar.</li>
         <li>Associa os arquivos <code>.qdpx</code> (projetos) e <code>.qdc</code> (livros de códigos) ao labiia_quali. Com isso, dar um duplo clique num projeto abre o programa.</li>
         <li>Procura o R instalado no computador e, se preciso, oferece instalá-lo, junto com os pacotes das análises.</li>
@@ -182,11 +198,11 @@
 
       <div class="dica">
         <strong>Para quem instala em vários computadores</strong>
-        <p>A instalação pode rodar sem telas, com <code>labiia_quali_0.2.1_x64-setup.exe /S /R=packages</code>. Use <code>/R=install-r</code> para instalar também o R, ou <code>/R=skip</code> para pular a etapa do R.</p>
+        <p>A instalação pode rodar sem telas, com <code>labiia_quali_0.5.2_x64-setup.exe /S /R=packages</code>. Use <code>/R=install-r</code> para instalar também o R, ou <code>/R=skip</code> para pular a etapa do R.</p>
       </div>
 
       <h2 id="se-o-r-faltar">Se o R faltar depois da instalação</h2>
-      <p>Se você recusou a etapa do R, o R foi desinstalado ou o programa não o encontra, o ajuste é feito em Preferências, na categoria <strong>R</strong>. Para abrir, clique em <span class="botao-ui">Preferências</span> na aba Ajuda da faixa de opções.</p>
+      <p>Se você recusou a etapa do R, o R foi desinstalado ou o programa não o encontra, o ajuste é feito em Preferências, na categoria <strong>R (análises léxicas)</strong>. Para abrir, clique em <span class="botao-ui">Preferências</span> na aba Ajuda da faixa de opções.</p>
 
       <p>No painel <strong>R para as análises léxicas</strong> você vê qual R está em uso, se ele foi "Encontrado automaticamente" ou "Escolhido por você", a pasta dos pacotes e a lista de <strong>Pacotes</strong>. Os botões do painel são:</p>
 
@@ -214,7 +230,7 @@
             </tr>
             <tr>
               <td><span class="botao-ui">Indicar onde está o R…</span></td>
-              <td>Quando o programa não acha o R em lugar nenhum. Você aponta a pasta onde ele está instalado.</td>
+              <td>Aparece na aba da análise quando o programa não acha o R. Leva a estas Preferências, onde você aponta o arquivo <code>Rscript.exe</code> com <strong>Escolher o Rscript…</strong>.</td>
             </tr>
             <tr>
               <td><span class="botao-ui">Instalar pacotes que faltam</span></td>
@@ -222,7 +238,7 @@
             </tr>
             <tr>
               <td><span class="botao-ui">Baixar o R</span></td>
-              <td>Quando não há R no computador. Baixa e instala a versão indicada pelo programa.</td>
+              <td>Quando não há R no computador. Abre no navegador o site oficial do R. Instale o R e depois clique em <strong>Procurar de novo</strong>.</td>
             </tr>
           </tbody>
         </table>
@@ -234,12 +250,12 @@
           <p>Na faixa de opções, aba <span class="botao-ui">Ajuda</span>, clique em <span class="botao-ui">Preferências</span>.</p>
         </li>
         <li>
-          <strong>Vá até a categoria R</strong>
+          <strong>Vá até a categoria R (análises léxicas)</strong>
           <p>Confira a linha <strong>R em uso</strong>. Se estiver vazia ou errada, clique em <span class="botao-ui">Encontrar automaticamente</span>.</p>
         </li>
         <li>
           <strong>Complete o que falta</strong>
-          <p>Se não houver R, clique em <span class="botao-ui">Baixar o R</span>. Se houver R mas faltarem pacotes, clique em <span class="botao-ui">Instalar pacotes que faltam</span>.</p>
+          <p>Se não houver R, clique em <span class="botao-ui">Baixar o R</span>, instale-o pelo site que se abre e clique em <span class="botao-ui">Procurar de novo</span>. Se houver R mas faltarem pacotes, clique em <span class="botao-ui">Instalar pacotes que faltam</span>.</p>
         </li>
         <li>
           <strong>Confira a lista de pacotes</strong>
@@ -257,8 +273,8 @@
       <h2 id="mac">No Mac</h2>
       <p>Há um instalador para cada tipo de Mac. Se algo não funcionar, o próprio programa ajuda a descobrir o motivo (veja <a href="problemas.html#diagnostico">Diagnóstico do programa</a>).</p>
       <ul>
-        <li><strong>Qual Mac serve:</strong> os que têm chip Apple (M1, M2 ou posterior) ou processador Intel, com macOS 13.5 ou posterior. Para conferir, abra o menu Apple → <strong>Sobre Este Mac</strong>.</li>
-        <li><strong>Arquivo:</strong> se aparecer <strong>Chip Apple M1, M2 ou posterior</strong>, baixe <code>labiia_quali_&lt;versão&gt;_aarch64.dmg</code>. Se aparecer <strong>Processador Intel</strong>, baixe <code>labiia_quali_&lt;versão&gt;_x64.dmg</code>. Os dois ficam na página de lançamentos do GitHub.</li>
+        <li><strong>Qual Mac serve:</strong> os que têm macOS 13.5 ou mais recente, com chip Apple (M1 ou mais novo) ou processador Intel. Cada tipo tem o seu arquivo. Para conferir o seu, abra o menu da maçã → <strong>Sobre Este Mac</strong> e veja a linha <strong>Chip</strong> ou <strong>Processador</strong>.</li>
+        <li><strong>Arquivo:</strong> <code>labiia_quali_&lt;versão&gt;_aarch64.dmg</code> para chip Apple e <code>labiia_quali_&lt;versão&gt;_x64.dmg</code> para processador Intel, na página de lançamentos do GitHub.</li>
       </ul>
 
       <ol class="passos">
@@ -272,11 +288,11 @@
         </li>
         <li>
           <strong>Libere o programa na primeira vez</strong>
-          <p>A assinatura é local, sem notarização pela Apple, então o macOS pode bloquear o programa na primeira abertura, com um aviso de que não pôde verificar o programa. Clique em <span class="botao-ui">Concluído</span> (ou <span class="botao-ui">OK</span>). Depois abra <strong>Ajustes do Sistema → Privacidade e Segurança</strong>, role até o fim e clique em <span class="botao-ui">Abrir Mesmo Assim</span> ao lado do nome labiia_quali. Confirme com a senha do Mac. Isso só é preciso uma vez.</p>
+          <p>O programa não tem a assinatura paga da Apple, então o macOS o bloqueia na primeira abertura, com um aviso de que não pôde verificar o programa. Clique em <span class="botao-ui">Concluído</span> (ou <span class="botao-ui">OK</span>). Depois abra <strong>Ajustes do Sistema → Privacidade e Segurança</strong>, role até o fim e clique em <span class="botao-ui">Abrir Mesmo Assim</span> ao lado do nome labiia_quali. Confirme com a senha do Mac. Isso só é preciso uma vez.</p>
         </li>
         <li>
           <strong>Instale o R, se for usar as análises que dependem dele</strong>
-          <p>No Mac não há etapa do R durante a instalação. Abra uma análise léxica que use o R, como a Nuvem de palavras: se o R faltar, o painel do R mostra o botão <span class="botao-ui">Baixar o R para Mac</span>, que abre o site oficial do R. Escolha a versão do R compatível com o processador do Mac e com o macOS instalado, instale e volte ao labiia_quali. Clique em <span class="botao-ui">Procurar de novo</span>.</p>
+          <p>No Mac não há etapa do R durante a instalação. Abra uma análise léxica que use o R, como a Nuvem de palavras: se o R faltar, o painel do R mostra o botão <span class="botao-ui">Baixar o R para Mac</span>, que abre o site oficial do R. Baixe o instalador para <strong>Apple silicon (arm64)</strong> ou para <strong>Intel (x86_64)</strong>, conforme o seu Mac, instale e volte ao labiia_quali. Clique em <span class="botao-ui">Procurar de novo</span>.</p>
         </li>
         <li>
           <strong>Instale os pacotes do R pelo programa</strong>
@@ -320,7 +336,7 @@
         <p>Só apague a pasta <code>AppData\Local\labiia_quali</code> se quiser remover também os pacotes do R e os registros do programa. Antes disso, confira que todos os seus projetos estão salvos em outro lugar.</p>
       </div>
     <nav class="anterior-proxima" aria-label="Navegação entre páginas">
-      <a href="index.html" rel="prev"><small>Anterior</small><span>Início</span></a>
+      <a class="anterior" href="index.html" rel="prev"><small>Anterior</small><span>Início</span></a>
       <a class="proxima" href="interface.html" rel="next"><small>Próxima</small><span>Conhecendo a tela</span></a>
     </nav>
   </main>
@@ -328,10 +344,11 @@
 <footer>
   <div class="wrap">
     <p class="nome-rodape" translate="no">labiia_quali</p>
-    <p>Manual da versão 0.4.2. <a href="../">Página inicial</a> · <a href="../#baixar">Baixar o programa</a> · <a href="sobre.html">Sobre e créditos</a></p>
+    <p>Manual da versão 0.5.2. <a href="../">Página inicial</a> · <a href="../#baixar">Baixar o programa</a> · <a href="sobre.html">Sobre e créditos</a></p>
     <p>Projeto de Rafael Cardoso Sampaio no <a href="https://labiialab.com.br">Labiia Lab</a>. É um fork do Magnolia, criado por Cale Davis.</p>
   </div>
 </footer>
+<script src="indice.js"></script>
 <script src="busca.js"></script>
 </body>
 </html>

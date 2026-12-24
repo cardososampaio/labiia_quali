@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Proyectos — Manual de labiia_quali</title>
+<meta name="description" content="Manual de labiia_quali, programa libre de análisis cualitativo en español, portugués e inglés. Proyectos.">
+<meta name="theme-color" content="#fbfaf7">
+<link rel="canonical" href="https://cardososampaio.github.io/labiia_quali/manual/es/projetos.html">
+<link rel="alternate" hreflang="pt-BR" href="https://cardososampaio.github.io/labiia_quali/manual/projetos.html">
+<link rel="alternate" hreflang="es" href="https://cardososampaio.github.io/labiia_quali/manual/es/projetos.html">
+<link rel="alternate" hreflang="en" href="https://cardososampaio.github.io/labiia_quali/manual/en/projetos.html">
+<link rel="alternate" hreflang="x-default" href="https://cardososampaio.github.io/labiia_quali/manual/en/projetos.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23fbfaf7'/%3E%3Crect x='10' y='14' width='38' height='9' fill='%23ffe873'/%3E%3Crect x='10' y='28' width='30' height='9' fill='%23bfe3c0'/%3E%3Crect x='10' y='42' width='34' height='9' fill='%23c3dcf7'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../manual.css">
+</head>
+<body>
+<a class="pular" href="#conteudo">Ir al contenido</a>
+<header class="topo">
+  <div class="wrap topo-linha">
+    <a class="nome" href="../../es/" translate="no">labiia<span class="sublinhado">_</span>quali</a>
+    <div class="topo-menus">
+      <nav class="principal" aria-label="Navegación principal">
+        <a href="../../es/#baixar">Descargar</a>
+        <a href="index.html" class="atual" aria-current="true">Manual</a>
+        <a href="https://github.com/cardososampaio/labiia_quali_magnolia">Código fuente</a>
+      </nav>
+      <nav class="idiomas" aria-label="Idioma del manual">
+        <a href="../projetos.html" lang="pt-BR" hreflang="pt-BR">Português</a>
+        <a href="../en/projetos.html" lang="en" hreflang="en">English</a>
+      </nav>
+    </div>
+  </div>
+</header>
+<div class="grade">
+  <aside class="sumario">
+    <details open>
+      <summary>Índice del manual</summary>
+      <div class="busca">
+        <label for="busca-manual">Buscar en el manual</label>
+        <input id="busca-manual" type="search" placeholder="Ej.: codificar, Zotero, CHD" autocomplete="off" data-nada="No hay resultados para esa búsqueda.">
+        <ul id="resultados-busca" aria-live="polite"></ul>
+      </div>
+      <p class="rotulo">manual</p>
+      <nav aria-label="Páginas del manual">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="instalacao.html">Instalación y R</a></li>
+          <li><a href="interface.html">Conocer la pantalla</a></li>
+          <li><a href="projetos.html" class="atual" aria-current="page">Proyectos</a></li>
+          <li><a href="fontes.html">Documentos y fuentes</a></li>
+          <li><a href="codificacao.html">Codificación</a></li>
+          <li><a href="casos.html">Casos y hablantes</a></li>
+          <li><a href="fichas.html">Fichas</a></li>
+          <li><a href="livro-de-codigos.html">Libro de códigos</a></li>
+          <li><a href="analises.html">Consultas, análisis e informes</a></li>
+          <li><a href="analises-lexicas.html">Análisis léxicos</a></li>
+          <li><a href="analises-ia.html">Análisis con IA</a></li>
+          <li><a href="equipe.html">Equipo y proceso</a></li>
+          <li><a href="protecao.html">Protección de datos y transparencia</a></li>
+          <li><a href="problemas.html">Problemas comunes</a></li>
+          <li><a href="glossario.html">Glosario</a></li>
+          <li><a href="sobre.html">Acerca del programa y créditos</a></li>
+        </ul>
+      </nav>
+      <p class="rotulo" style="color:var(--codigo-azul)">en esta página</p>
+      <nav class="nesta-pagina" aria-label="Secciones de esta página">
+        <ul>
+          <li><a href="#el-archivo-del-proyecto">El archivo del proyecto</a></li>
+          <li><a href="#crear-un-proyecto">Crear un proyecto</a></li>
+          <li><a href="#abrir-un-proyecto">Abrir un proyecto</a></li>
+          <li><a href="#guardar">Guardar</a></li>
+          <li><a href="#fechar">Cerrar el programa</a></li>
+          <li><a href="#outros-programas">Intercambiar proyectos con otros programas</a></li>
+          <li><a href="#equipe">Trabajo en equipo</a></li>
+          <li><a href="#mesclar">Combinar proyectos</a></li>
+        </ul>
+      </nav>
+    </details>
+  </aside>
+  <main class="artigo" id="conteudo">
+      <p class="aviso-versao">Este manual describe la versión 0.5.2, que aún no se ha publicado. En la 0.4.2, la que se puede descargar, algunas pantallas y funciones son distintas, y la pantalla no está en español.</p>
+      <h1>Proyectos</h1>
+      <p class="lead">Un proyecto es el archivo donde labiia_quali guarda todo lo que haces en una investigación: documentos, códigos, codificaciones, memos, consultas y análisis guardados. Esta página muestra cómo crear, abrir, guardar y cerrar ese archivo, cómo intercambiar proyectos con otros programas y cómo trabajar en equipo.</p>
+
+      <h2 id="el-archivo-del-proyecto">El archivo del proyecto</h2>
+      <p>Cada proyecto es un único archivo con la extensión <code>.qdpx</code>. Contiene los documentos importados (textos, PDF, audios, videos e imágenes), la lista de códigos, las codificaciones, los memos, las citas, las consultas y los análisis guardados.</p>
+      <p>El formato <code>.qdpx</code> sigue el estándar <strong>REFI-QDA</strong> de intercambio de proyectos de análisis cualitativo, que aceptan programas como NVivo, ATLAS.ti y MAXQDA. Consulta la sección <a href="#outros-programas">Intercambiar proyectos con otros programas</a>.</p>
+
+      <div class="dica">
+        <strong>Consejo</strong>
+        <p>El archivo es el proyecto: si se pierde, se pierde el trabajo. Guarda copias de seguridad en otro lugar, como otro disco o una carpeta sincronizada en la nube.</p>
+      </div>
+
+      <p>También puedes importar un libro de códigos desde un archivo <code>.qdc</code>, el estándar REFI-QDA para libros de códigos. Es útil para usar los mismos códigos en otro proyecto. Consulta <a href="livro-de-codigos.html">Libro de códigos</a>.</p>
+
+      <h2 id="crear-un-proyecto">Crear un proyecto</h2>
+      <p>Un proyecto nuevo empieza vacío. Tú eliges dónde se guarda y cómo se llama el archivo.</p>
+
+      <ol class="passos">
+        <li>
+          <strong>Haz clic en <span class="botao-ui f-fontes">Nuevo</span></strong>
+          <p>Está en la pestaña Inicio, en el grupo Proyecto. También puedes usar <span class="botao-ui f-fontes">Nuevo proyecto</span>, en el menú Iniciar, o el botón <span class="botao-ui f-fontes">Nuevo</span> de la pantalla de bienvenida.</p>
+        </li>
+        <li>
+          <strong>Elige el lugar y el nombre del archivo</strong>
+          <p>En la ventana <em>Crear proyecto nuevo</em>, elige la carpeta y escribe el nombre. El programa sugiere uno para que lo cambies.</p>
+        </li>
+        <li>
+          <strong>Confirma</strong>
+          <p>El archivo <code>.qdpx</code> vacío se crea en el disco de inmediato. El nombre del proyecto aparece en la barra de título, con el estado <em>Guardado</em>.</p>
+        </li>
+      </ol>
+
+      <div class="cuidado">
+        <strong>Cuidado</strong>
+        <p>Si tenías otro proyecto abierto con cambios, el programa lo guarda antes de pasar al nuevo.</p>
+      </div>
+
+      <h2 id="abrir-un-proyecto">Abrir un proyecto</h2>
+      <p>Hay cuatro maneras de abrir un proyecto que ya existe:</p>
+
+      <ul>
+        <li>presiona <kbd>Ctrl</kbd> + <kbd>O</kbd>;</li>
+        <li>haz clic en <span class="botao-ui f-fontes">Abrir</span> en la pestaña Inicio, en el grupo Proyecto;</li>
+        <li>en el menú Iniciar, elige <span class="botao-ui f-fontes">Abrir proyecto…</span>;</li>
+        <li>en la pantalla de bienvenida, haz clic en uno de los <strong>proyectos recientes</strong> o en <span class="botao-ui f-fontes">Abrir…</span>.</li>
+      </ul>
+
+      <h3 id="los-proyectos-recientes">Los proyectos recientes</h3>
+      <p>El programa recuerda los últimos proyectos que abriste, con el nombre y la ruta del archivo. Puedes verlos en tres lugares:</p>
+
+      <div class="tabela">
+        <table>
+          <caption>Dónde aparecen los proyectos recientes</caption>
+          <thead>
+            <tr>
+              <th scope="col">Dónde</th>
+              <th scope="col">Cuántos aparecen</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Pantalla de bienvenida</td>
+              <td>Todos los que recuerda el programa (hasta 10). El botón <span class="botao-ui">Borrar</span> vacía la lista.</td>
+            </tr>
+            <tr>
+              <td>Flecha ▾ del botón <span class="botao-ui f-fontes">Abrir</span></td>
+              <td>Hasta 10, con la opción <em>Buscar otro proyecto…</em> al final.</td>
+            </tr>
+            <tr>
+              <td>Menú Iniciar</td>
+              <td>Hasta 8.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p>Si un archivo se borró o se movió, desaparece solo de la lista. Si cambiaste un proyecto de carpeta, ábrelo de nuevo con <em>Buscar otro proyecto…</em> para que vuelva a aparecer entre los recientes.</p>
+
+      <p>Al abrir un proyecto, el programa comprueba si otra persona lo tiene bloqueado. Si es así, lee la sección <a href="#equipe">Trabajo en equipo</a>.</p>
+
+      <h2 id="guardar">Guardar</h2>
+      <p>labiia_quali guarda tu trabajo de tres formas: manual, automática y como copia.</p>
+
+      <h3 id="guardar-manualmente">Guardar manualmente</h3>
+      <p>Presiona <kbd>Ctrl</kbd> + <kbd>S</kbd> o haz clic en el botón <strong>Guardar</strong> (ícono de disquete) de la barra de título. El proyecto se guarda en el mismo archivo, y el aviso <strong>Proyecto guardado</strong> aparece unos segundos y desaparece solo. Cuando el programa guarda automáticamente, ese aviso no aparece.</p>
+      <p>Si el proyecto todavía no tiene archivo, se abre la ventana <em>Guardar proyecto QDPX</em> para que elijas dónde guardarlo.</p>
+
+      <h3 id="guardado-automatico">Guardado automático</h3>
+      <p>Después de cada cambio, el programa guarda por su cuenta al cabo de unos <strong>2 segundos</strong>. En la barra de título, el estado pasa de <em>Editado</em> a <em>Guardado</em>. Este guardado protege contra cortes de luz y cierres inesperados. No cuenta como la última vez que guardaste tú, que es el punto al que vuelve el proyecto cuando <a href="#fechar">cierras sin guardar</a>.</p>
+
+      <div class="cuidado">
+        <strong>Cuidado</strong>
+        <p>El guardado automático no funciona en dos casos: cuando el proyecto todavía no tiene archivo (usa <kbd>Ctrl</kbd> + <kbd>S</kbd> para elegir el lugar) y cuando otra persona tiene el proyecto bloqueado.</p>
+      </div>
+
+      <h3 id="guardar-como">Guardar como…</h3>
+      <p>Usa <kbd>Ctrl</kbd> + <kbd>Mayús</kbd> + <kbd>S</kbd> o la opción <span class="botao-ui f-fontes">Guardar como…</span> del menú Iniciar para guardar una <strong>copia</strong> con otro nombre. A partir de ahí trabajas en la copia, y el archivo original queda como estaba.</p>
+
+      <div class="dica">
+        <strong>Consejo</strong>
+        <p>Antes de un cambio grande, como una nueva ronda de codificación o la combinación de dos proyectos, usa Guardar como… e incluye la fecha en el nombre. Así tendrás un punto al que volver.</p>
+      </div>
+
+      <h3 id="protecciones-del-programa">Protecciones del programa</h3>
+      <ul>
+        <li><strong>Otra persona tomó el control del proyecto:</strong> si alguien lo tomó después de que lo abriste, el programa se niega a guardar y muestra el aviso de bloqueo. Así no sobrescribes el trabajo de esa persona sin darte cuenta.</li>
+        <li><strong>Proyecto vacío:</strong> el programa no guarda un proyecto vacío encima de un archivo que ya tenía datos.</li>
+        <li><strong>Puntos de restauración:</strong> antes de cambiar muchas cosas de una vez, el programa crea una copia del proyecto, y tú también puedes crear una cuando quieras. Consulta <a href="equipe.html#pontos-de-restauracao">Puntos de restauración</a>.</li>
+      </ul>
+
+      <h2 id="fechar">Cerrar el programa</h2>
+      <p>Si cambiaste algo, el programa pregunta al cerrar la ventana (con la X, con <kbd>Alt</kbd> + <kbd>F4</kbd> o con el botón Salir de la pantalla de bienvenida):</p>
+
+      <p><strong>¿Guardar los cambios de nombre del proyecto antes de cerrar?</strong></p>
+
+      <ul>
+        <li><span class="botao-ui">Sí</span>: guarda y cierra.</li>
+        <li><span class="botao-ui">No</span>: cierra sin guardar. El proyecto vuelve a como estaba la última vez que lo guardaste tú (con <kbd>Ctrl</kbd> + <kbd>S</kbd>, con el botón Guardar o con Guardar como…). Si no lo guardaste ninguna vez, el proyecto vuelve a como estaba cuando lo abriste.</li>
+        <li><span class="botao-ui">Cancelar</span>: sigues en el programa.</li>
+      </ul>
+
+      <div class="atencao">
+        <strong>Atención</strong>
+        <p>Con <strong>No</strong>, se pierde todo lo que hiciste después de guardar por última vez, incluido lo que el programa había guardado automáticamente y los análisis con IA hechos en ese intervalo.</p>
+      </div>
+
+      <p>Si no cambió nada, la pregunta es solo <strong>¿Cerrar labiia_quali?</strong>, con <span class="botao-ui">Sí</span>, <span class="botao-ui">No</span> y <span class="botao-ui">Cancelar</span>. Solo Sí cierra. Si hay un análisis con IA en curso, la pregunta avisa que quedará en pausa.</p>
+
+      <p>El programa no pregunta cuando Windows se está apagando o reiniciando, ni cuando se cierra para instalar una versión nueva.</p>
+
+      <h2 id="outros-programas">Intercambiar proyectos con otros programas</h2>
+      <p>Como el formato <code>.qdpx</code> sigue el estándar REFI-QDA, puedes intercambiar proyectos con los programas de análisis cualitativo que lo aceptan, como NVivo, ATLAS.ti y MAXQDA. El resultado depende de cada programa, así que revisa siempre lo que llegó.</p>
+
+      <p>Para llevar un proyecto de labiia_quali a otro programa, usa <span class="botao-ui f-fontes">Guardar como…</span> para guardar una copia <code>.qdpx</code> y abre esa copia en el otro programa.</p>
+
+      <h3 id="traer-un-proyecto-de-otro-programa">Traer un proyecto de otro programa</h3>
+      <ol class="passos">
+        <li>
+          <strong>Exporta el proyecto en el otro programa</strong>
+          <p>Usa la opción de exportar en formato REFI-QDA (<code>.qdpx</code>) del programa de origen. Consulta su manual para ver cómo se hace.</p>
+        </li>
+        <li>
+          <strong>Abre aquí el archivo <code>.qdpx</code></strong>
+          <p>Usa <kbd>Ctrl</kbd> + <kbd>O</kbd> o el botón <span class="botao-ui f-fontes">Abrir</span>.</p>
+        </li>
+        <li>
+          <strong>Revisa el proyecto</strong>
+          <p>Antes de seguir trabajando, comprueba que los documentos, los códigos y las codificaciones llegaron como esperabas.</p>
+        </li>
+      </ol>
+
+      <div class="atencao">
+        <strong>Atención</strong>
+        <p>El archivo propio de NVivo (<code>.nvp</code>) no se abre directamente en labiia_quali. Exporta el proyecto desde NVivo en formato REFI-QDA (<code>.qdpx</code>) y abre ese archivo.</p>
+      </div>
+
+      <div class="cuidado">
+        <strong>Cuidado</strong>
+        <p>No hay garantía de que todos los detalles pasen de un programa a otro. Por eso, revisa el resultado y conserva el proyecto original, sin cambios, como copia de seguridad.</p>
+      </div>
+
+      <p>Un proyecto con casos, fichas, relaciones, códigos sensibles o descripciones de atributos se abre <strong>solo para lectura</strong> en labiia_quali 0.4.0 a 0.5.0 y en Magnolia 2.3. Las versiones 0.3.x y anteriores no tienen esa protección y <strong>perderían esos datos al guardar</strong>.</p>
+
+      <h2 id="equipe">Trabajo en equipo</h2>
+      <p>Cuando varias personas trabajan en el mismo proyecto, cada una tiene una copia del archivo. labiia_quali controla quién tiene el proyecto. No hay un botón para «tomarlo» o «devolverlo»: el control es automático.</p>
+
+      <h3 id="como-funciona">Cómo funciona</h3>
+      <ul>
+        <li><strong>Tu nombre:</strong> el programa te lo pide la primera vez que lo abres. Tus colegas lo ven, y queda guardado en el proyecto cuando eres la última persona que lo editó. Puedes cambiarlo en Preferencias, en la categoría General.</li>
+        <li><strong>Reserva automática:</strong> cuando empiezas a modificar un proyecto guardado, el programa lo marca como tuyo. Es lo que se conoce como <em>check-out</em>: una persona «toma» el proyecto para editarlo.</li>
+        <li><strong>Proyecto en uso:</strong> si otra persona tiene el proyecto, aparece el botón rojo <span class="botao-ui">Bloqueado</span> en la barra de título.</li>
+      </ul>
+
+      <h3 id="que-aparece-cuando-el-proyecto-esta-bloqueado">Qué aparece cuando el proyecto está bloqueado</h3>
+      <p>Haz clic en <span class="botao-ui">Bloqueado</span> para ver quién tiene el proyecto y desde cuándo. Se abre la ventana <strong>Este proyecto está en uso</strong>, con estas opciones:</p>
+
+      <div class="tabela">
+        <table>
+          <caption>Opciones cuando otra persona está usando el proyecto</caption>
+          <thead>
+            <tr>
+              <th scope="col">Botón</th>
+              <th scope="col">Qué ocurre</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><span class="botao-ui">Cancelar</span></td>
+              <td>Quedas en modo de solo lectura. Puedes ver el proyecto, pero no modificar nada.</td>
+            </tr>
+            <tr>
+              <td><span class="botao-ui">Crear una copia</span></td>
+              <td>Trabajas en una copia aparte. Después puedes combinarla con el proyecto principal para traer tus cambios.</td>
+            </tr>
+            <tr>
+              <td><span class="botao-ui">Tomar el control de todos modos</span></td>
+              <td>El proyecto pasa a ser tuyo. Úsalo solo cuando la otra persona ya dejó de trabajar: si todavía está editando, los cambios de una pueden sobrescribir los de la otra.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="atencao">
+        <strong>Atención</strong>
+        <p>Si las dos personas guardan al mismo tiempo, una puede sobrescribir el trabajo de la otra. Ponte de acuerdo con el equipo antes de tomar el control.</p>
+      </div>
+
+      <p>Mientras el proyecto está bloqueado, las acciones que lo modifican (importar, crear un código, crear una carpeta, aplicar un código) no están disponibles. Si intentas alguna, el programa explica el motivo.</p>
+
+      <h2 id="mesclar">Combinar proyectos</h2>
+      <p>Combinar es traer a tu proyecto las diferencias de otra copia del mismo proyecto. Úsalo cuando un colega trabajó en una copia mientras tú trabajabas en la tuya. El programa compara las dos y muestra cada diferencia para que elijas qué se incorpora.</p>
+
+      <p>Puedes empezar desde dos lugares, con el mismo resultado: el botón <span class="botao-ui f-fontes">Combinar</span>, en la pestaña Inicio, grupo Proyecto, y la opción <span class="botao-ui f-fontes">Combinar proyectos…</span>, en el menú Iniciar.</p>
+
+      <ol class="passos">
+        <li>
+          <strong>Haz clic en Combinar</strong>
+          <p>Está en la pestaña Inicio, en el grupo Proyecto. Si prefieres el menú Iniciar, ábrelo con el ícono del programa, en la esquina de la barra de título, o con <kbd>Alt</kbd> + <kbd>Home</kbd>.</p>
+        </li>
+        <li>
+          <strong>Elige el otro archivo</strong>
+          <p>Selecciona el archivo <code>.qdpx</code> de la otra copia, la que tiene el trabajo de tu colega.</p>
+        </li>
+        <li>
+          <strong>Espera la comparación</strong>
+          <p>Se abre la pestaña <em>Combinar proyecto</em>, con el título <em>Comparando con</em> y el nombre del archivo. Mientras compara, el programa muestra <em>Comparando proyectos…</em>. Si la otra copia tiene registrada una última edición, aparece el nombre de quien la hizo.</p>
+        </li>
+        <li>
+          <strong>Lee las secciones de la lista lateral</strong>
+          <p>Las diferencias están separadas por tema: <strong>Documentos</strong>, <strong>Cuadernos</strong>, <strong>Texto de los documentos</strong>, <strong>Codificaciones</strong>, <strong>Códigos</strong>, <strong>Características</strong>, <strong>Atributos</strong>, <strong>Memos</strong>, <strong>Citas</strong>, <strong>Bitácora</strong>, <strong>Consultas guardadas</strong>, <strong>Carpetas</strong> y <strong>Análisis guardados</strong>. Haz clic en cada una para ver las diferencias. La sección <strong>Cuadernos</strong> reúne los cuadernos, las notas y las codificaciones de las notas. Cuando hay diferencias en los <a href="casos.html">casos</a>, aparece también la sección <strong>Casos</strong>. Lo mismo pasa con las <a href="fichas.html">fichas</a> (sección <strong>Fichas</strong>) y las <a href="codificacao.html#relacoes">relaciones</a> (sección <strong>Relaciones</strong>).</p>
+        </li>
+        <li>
+          <strong>Elige qué se incorpora</strong>
+          <p>Dentro de cada sección, las diferencias aparecen en grupos: <strong>Solo en el mío</strong> (o <strong>Tus cambios sin guardar</strong>, si el proyecto estaba bloqueado), <strong>Solo en el de</strong> seguido del nombre de la otra persona (por ejemplo, <strong>Solo en el de Ana</strong>) y <strong>Distinto</strong>. Un cambio de nombre aparece como <strong>Nombre cambiado</strong>. Marca la casilla de cada diferencia que quieras aceptar. Para ir más rápido, usa <span class="botao-ui">Seleccionar todo</span> o <span class="botao-ui">Deseleccionar todo</span>, que valen solo para la sección abierta. Un documento que tu colega cambió de carpeta o de cuaderno aparece como un cambio de nombre, y lo que viene del otro proyecto entra en la misma carpeta en la que estaba allí.</p>
+        </li>
+        <li>
+          <strong>Aplica los cambios</strong>
+          <p>Haz clic en <span class="botao-ui">Continuar</span> (o en <em>Aplicar N cambios aprobados</em>). Para salir sin cambiar nada, haz clic en <span class="botao-ui">Cancelar</span>.</p>
+        </li>
+        <li>
+          <strong>Guarda</strong>
+          <p>Aparece <strong>Combinación aplicada</strong>, con la cantidad de cambios hechos. Los cambios ya están en el proyecto, pero todavía no en el archivo. Haz clic en <span class="botao-ui f-fontes">Guardar</span> para escribirlos en él.</p>
+        </li>
+      </ol>
+
+      <div class="dica">
+        <strong>Consejo</strong>
+        <p>Si tomaste el control de un proyecto que estaba bloqueado, la combinación se abre sola para que concilies los cambios.</p>
+      </div>
+
+      <div class="cuidado">
+        <strong>Cuidado</strong>
+        <p>Antes de combinar, usa <span class="botao-ui f-fontes">Guardar como…</span> para conservar una copia de tu proyecto. Si el resultado no es el que querías, la copia te permite volver atrás.</p>
+      </div>
+    <nav class="anterior-proxima" aria-label="Navegación entre páginas">
+      <a class="anterior" href="interface.html" rel="prev"><small>Anterior</small><span>Conocer la pantalla</span></a>
+      <a class="proxima" href="fontes.html" rel="next"><small>Siguiente</small><span>Documentos y fuentes</span></a>
+    </nav>
+  </main>
+</div>
+<footer>
+  <div class="wrap">
+    <p class="nome-rodape" translate="no">labiia_quali</p>
+    <p>Manual de la versión 0.5.2. <a href="../../es/">Página de inicio</a> · <a href="../../es/#baixar">Descargar el programa</a> · <a href="sobre.html">Acerca del programa y créditos</a></p>
+    <p>Proyecto de Rafael Cardoso Sampaio en el <a href="https://labiialab.com.br">Labiia Lab</a>. Es un fork de Magnolia, creado por Cale Davis.</p>
+  </div>
+</footer>
+<script src="indice.js"></script>
+<script src="../busca.js"></script>
+</body>
+</html>

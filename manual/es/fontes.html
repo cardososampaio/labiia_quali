@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Documentos y fuentes — Manual de labiia_quali</title>
+<meta name="description" content="Manual de labiia_quali, programa libre de análisis cualitativo en español, portugués e inglés. Documentos y fuentes.">
+<meta name="theme-color" content="#fbfaf7">
+<link rel="canonical" href="https://cardososampaio.github.io/labiia_quali/manual/es/fontes.html">
+<link rel="alternate" hreflang="pt-BR" href="https://cardososampaio.github.io/labiia_quali/manual/fontes.html">
+<link rel="alternate" hreflang="es" href="https://cardososampaio.github.io/labiia_quali/manual/es/fontes.html">
+<link rel="alternate" hreflang="en" href="https://cardososampaio.github.io/labiia_quali/manual/en/fontes.html">
+<link rel="alternate" hreflang="x-default" href="https://cardososampaio.github.io/labiia_quali/manual/en/fontes.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23fbfaf7'/%3E%3Crect x='10' y='14' width='38' height='9' fill='%23ffe873'/%3E%3Crect x='10' y='28' width='30' height='9' fill='%23bfe3c0'/%3E%3Crect x='10' y='42' width='34' height='9' fill='%23c3dcf7'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../manual.css">
+</head>
+<body>
+<a class="pular" href="#conteudo">Ir al contenido</a>
+<header class="topo">
+  <div class="wrap topo-linha">
+    <a class="nome" href="../../es/" translate="no">labiia<span class="sublinhado">_</span>quali</a>
+    <div class="topo-menus">
+      <nav class="principal" aria-label="Navegación principal">
+        <a href="../../es/#baixar">Descargar</a>
+        <a href="index.html" class="atual" aria-current="true">Manual</a>
+        <a href="https://github.com/cardososampaio/labiia_quali_magnolia">Código fuente</a>
+      </nav>
+      <nav class="idiomas" aria-label="Idioma del manual">
+        <a href="../fontes.html" lang="pt-BR" hreflang="pt-BR">Português</a>
+        <a href="../en/fontes.html" lang="en" hreflang="en">English</a>
+      </nav>
+    </div>
+  </div>
+</header>
+<div class="grade">
+  <aside class="sumario">
+    <details open>
+      <summary>Índice del manual</summary>
+      <div class="busca">
+        <label for="busca-manual">Buscar en el manual</label>
+        <input id="busca-manual" type="search" placeholder="Ej.: codificar, Zotero, CHD" autocomplete="off" data-nada="No hay resultados para esa búsqueda.">
+        <ul id="resultados-busca" aria-live="polite"></ul>
+      </div>
+      <p class="rotulo">manual</p>
+      <nav aria-label="Páginas del manual">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="instalacao.html">Instalación y R</a></li>
+          <li><a href="interface.html">Conocer la pantalla</a></li>
+          <li><a href="projetos.html">Proyectos</a></li>
+          <li><a href="fontes.html" class="atual" aria-current="page">Documentos y fuentes</a></li>
+          <li><a href="codificacao.html">Codificación</a></li>
+          <li><a href="casos.html">Casos y hablantes</a></li>
+          <li><a href="fichas.html">Fichas</a></li>
+          <li><a href="livro-de-codigos.html">Libro de códigos</a></li>
+          <li><a href="analises.html">Consultas, análisis e informes</a></li>
+          <li><a href="analises-lexicas.html">Análisis léxicos</a></li>
+          <li><a href="analises-ia.html">Análisis con IA</a></li>
+          <li><a href="equipe.html">Equipo y proceso</a></li>
+          <li><a href="protecao.html">Protección de datos y transparencia</a></li>
+          <li><a href="problemas.html">Problemas comunes</a></li>
+          <li><a href="glossario.html">Glosario</a></li>
+          <li><a href="sobre.html">Acerca del programa y créditos</a></li>
+        </ul>
+      </nav>
+      <p class="rotulo" style="color:var(--codigo-azul)">en esta página</p>
+      <nav class="nesta-pagina" aria-label="Secciones de esta página">
+        <ul>
+          <li><a href="#que-es-una-fuente">Qué es una fuente</a></li>
+          <li><a href="#tipos-de-archivo-aceptados">Tipos de archivo aceptados</a></li>
+          <li><a href="#importar-fuentes">Importar fuentes</a></li>
+          <li><a href="#organizar-el-panel-documentos">Organizar el panel Documentos</a></li>
+          <li><a href="#leer-cada-tipo">Leer cada tipo</a></li>
+          <li><a href="#reconhecer-texto">Reconocer texto en páginas escaneadas</a></li>
+          <li><a href="#transcricao">Transcribir audio y video</a></li>
+          <li><a href="#planilhas">Hojas de cálculo y encuestas</a></li>
+          <li><a href="#atributos-y-caracteristicas">Atributos y características</a></li>
+          <li><a href="#notas">Notas y memos</a></li>
+          <li><a href="#si-el-antivirus-bloquea-los-archivos">Si el antivirus bloquea los archivos</a></li>
+        </ul>
+      </nav>
+    </details>
+  </aside>
+  <main class="artigo" id="conteudo">
+      <p class="aviso-versao">Este manual describe la versión 0.5.2, que aún no se ha publicado. En la 0.4.2, la que se puede descargar, algunas pantallas y funciones son distintas, y la pantalla no está en español.</p>
+      <h1>Documentos y fuentes</h1>
+      <p class="lead">Una fuente es cualquier material que traes a la investigación: el texto de una entrevista, un PDF, una foto, un audio, un video o una hoja de cálculo con las respuestas de una encuesta. Esta página explica qué archivos se aceptan, cómo importarlos, cómo organizarlos en el panel <strong>Documentos</strong> y cómo leer cada tipo.</p>
+
+      <h2 id="que-es-una-fuente">Qué es una fuente</h2>
+      <p>Cuando importas un archivo, labiia_quali guarda una copia dentro del proyecto. Por eso, una vez importado, el documento forma parte de tu proyecto (archivo <code>.qdpx</code>) y ya no depende de la carpeta de origen. Puedes modificar o borrar el archivo original sin perder la fuente.</p>
+      <p>Cada fuente aparece en el panel <strong>Documentos</strong>, a un lado de la pantalla. Ahí organizas, abres y lees el material. La codificación, es decir, marcar fragmentos con códigos, se explica en <a href="codificacao.html">Codificación</a>.</p>
+
+      <h2 id="tipos-de-archivo-aceptados">Tipos de archivo aceptados</h2>
+      <p>El programa acepta los tipos de la tabla. Cuando un tipo se convierte al importarlo, la tabla dice qué verás después.</p>
+
+      <div class="tabela">
+        <table>
+          <caption>Tipos de fuente aceptados y qué ocurre con cada uno</caption>
+          <thead>
+            <tr>
+              <th scope="col">Tipo</th>
+              <th scope="col">Extensiones</th>
+              <th scope="col">Qué ves en el programa</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Texto simple</td>
+              <td><code>.txt</code></td>
+              <td>El texto, para leerlo y seleccionar fragmentos.</td>
+            </tr>
+            <tr>
+              <td>Markdown</td>
+              <td><code>.md</code>, <code>.markdown</code></td>
+              <td>El texto con su formato, para leerlo y seleccionar fragmentos.</td>
+            </tr>
+            <tr>
+              <td>PDF</td>
+              <td><code>.pdf</code></td>
+              <td>Páginas con desplazamiento, zoom y dos modos de selección.</td>
+            </tr>
+            <tr>
+              <td>Word</td>
+              <td><code>.docx</code></td>
+              <td>El propio programa lo convierte en PDF al importarlo, con títulos, listas, tablas e imágenes, y se lee como PDF.</td>
+            </tr>
+            <tr>
+              <td>RTF</td>
+              <td><code>.rtf</code></td>
+              <td>El propio programa lo convierte en PDF al importarlo, con títulos, listas, tablas e imágenes, y se lee como PDF.</td>
+            </tr>
+            <tr>
+              <td>OpenDocument (LibreOffice, OpenOffice)</td>
+              <td><code>.odt</code></td>
+              <td>El propio programa lo convierte en PDF al importarlo, con títulos, listas, tablas e imágenes, y se lee como PDF.</td>
+            </tr>
+            <tr>
+              <td>Hoja de cálculo</td>
+              <td><code>.csv</code>, <code>.tsv</code>, <code>.xlsx</code>, <code>.xls</code>, <code>.ods</code></td>
+              <td>Pasa por el <a href="#planilhas">asistente de importación</a> y se convierte en una tabla, como una encuesta, o en un documento por fila.</td>
+            </tr>
+            <tr>
+              <td>Corpus de IRaMuTeQ</td>
+              <td><code>.txt</code> que comienza con <code>****</code></td>
+              <td>Pasa por el mismo asistente. Consulta <a href="#iramuteq">Corpus de IRaMuTeQ</a>.</td>
+            </tr>
+            <tr>
+              <td>Imagen</td>
+              <td><code>.jpg</code>, <code>.jpeg</code>, <code>.png</code>, <code>.gif</code>, <code>.webp</code></td>
+              <td>La imagen, con zoom y selección de región.</td>
+            </tr>
+            <tr>
+              <td>Imagen convertida</td>
+              <td><code>.tif</code>, <code>.tiff</code>, <code>.heic</code>, <code>.heif</code></td>
+              <td>Se convierte a PNG al importarla. Lo que ves después es la versión PNG.</td>
+            </tr>
+            <tr>
+              <td>Audio</td>
+              <td><code>.wav</code>, <code>.mp3</code>, <code>.ogg</code>, <code>.flac</code>, <code>.m4a</code>, <code>.aac</code></td>
+              <td>Un reproductor con controles y un área de transcripción.</td>
+            </tr>
+            <tr>
+              <td>Video</td>
+              <td><code>.mp4</code>, <code>.mov</code>, <code>.avi</code></td>
+              <td>Un reproductor con el video encima del área de transcripción.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="cuidado">
+        <strong>El Word antiguo (.doc) no se acepta</strong>
+        <p>Los archivos <code>.doc</code> de versiones antiguas de Word no se pueden importar. El programa avisa que el formato no es compatible y pide que lo guardes como <code>.docx</code>. Abre el archivo en Word o en LibreOffice, usa <strong>Guardar como</strong> y elige el formato <code>.docx</code>. Después importa la versión nueva.</p>
+      </div>
+
+      <div class="dica">
+        <strong>Carpetas y archivos sin extensión</strong>
+        <p>No puedes importar una carpeta entera. Abre la carpeta y arrastra los archivos que contiene. Los archivos sin extensión también se rechazan. Si el tipo no se acepta, el programa avisa con la frase <em>labiia_quali no puede importar archivos .ext</em>, con la extensión del archivo en lugar de <em>ext</em>.</p>
+      </div>
+
+      <h2 id="importar-fuentes">Importar fuentes</h2>
+      <p>Puedes importar todos los archivos que quieras a la vez. Hay tres caminos, con el mismo resultado:</p>
+      <ul>
+        <li>El botón <span class="botao-ui f-fontes">+</span> del encabezado del panel <strong>Documentos</strong> (al pasar el mouse por encima dice <em>Importar documentos</em>).</li>
+        <li>La pestaña <strong>Inicio</strong>, botón <span class="botao-ui f-fontes">Importar</span>.</li>
+        <li>El menú <strong>Iniciar</strong>, opción <strong>Importar fuentes…</strong>.</li>
+      </ul>
+
+      <ol class="passos">
+        <li>
+          <strong>Abre un proyecto</strong>
+          <p>Solo se puede importar con un proyecto abierto. Si todavía no tienes ninguno, consulta <a href="projetos.html">Proyectos</a>.</p>
+        </li>
+        <li>
+          <strong>Elige la forma de importar</strong>
+          <p>Haz clic en <span class="botao-ui f-fontes">+</span> en el panel <strong>Documentos</strong> o usa uno de los otros caminos de la lista.</p>
+        </li>
+        <li>
+          <strong>Selecciona los archivos</strong>
+          <p>En la ventana <strong>Importar documento</strong>, usa <kbd>Ctrl</kbd> + clic para elegir archivos sueltos o <kbd>Mayús</kbd> + clic para elegir un intervalo. Después haz clic en <strong>Abrir</strong>.</p>
+        </li>
+        <li>
+          <strong>Revisa la lista</strong>
+          <p>Durante la importación, una ventana muestra cada documento y qué está pasando con él (en espera, leyendo, convirtiendo a PDF, leyendo el texto). Se cierra sola cuando entran todos. Si algún archivo no entra, la ventana queda abierta y explica el motivo y qué puedes intentar. Los archivos importados aparecen en el panel <strong>Documentos</strong>, cada uno con el color de su tipo.</p>
+        </li>
+      </ol>
+
+      <div class="dica">
+        <strong>Entrevistas y grupos focales</strong>
+        <p>Cuando el texto es una conversación con el nombre de quien habla, el programa ofrece reconocer a los hablantes justo después de importar. Consulta <a href="casos.html">Casos y hablantes</a>.</p>
+      </div>
+
+      <h3 id="zotero">Importar de Zotero</h3>
+      <p>Si organizas tu bibliografía en Zotero (versión 7 o posterior), puedes traer los archivos directamente de tu biblioteca.</p>
+      <ol class="passos">
+        <li>
+          <strong>Abre Zotero y déjalo abierto</strong>
+          <p>labiia_quali se comunica con el Zotero que esté abierto en esta computadora.</p>
+        </li>
+        <li>
+          <strong>Haz clic en Importar de Zotero</strong>
+          <p>Está en la pestaña <strong>Inicio</strong>, junto a <span class="botao-ui f-fontes">Importar</span>. Aparecen las colecciones y los elementos de la biblioteca. Los que ya importaste vienen señalados.</p>
+        </li>
+        <li>
+          <strong>Elige los elementos e impórtalos</strong>
+          <p>Los archivos entran en una carpeta <strong>Zotero</strong>, cada uno con el título del elemento. Los autores, el año, la publicación, las etiquetas y las colecciones de Zotero se convierten en <strong>características</strong> del documento; el resumen y las notas, en <strong>memos</strong>.</p>
+        </li>
+      </ol>
+
+      <h4 id="zotero-grifos">Resaltados y comentarios de Zotero</h4>
+      <p>La casilla <strong>Importar resaltados y comentarios</strong>, debajo de la lista de elementos, viene marcada: la importación trae también lo que marcaste en los PDF dentro de Zotero. Desmárcala para traer solo los archivos.</p>
+      <ul>
+        <li>Cada <strong>resaltado</strong> (también los subrayados) se convierte en una <strong>cita</strong>, en Citas guardadas.</li>
+        <li>El <strong>comentario</strong> de un resaltado se convierte en un <strong>código</strong> con el texto del comentario, aplicado al fragmento, dentro del código <strong>Comentarios de Zotero</strong>. Los comentarios iguales forman un solo código. Después puedes cambiar el nombre de esos códigos, combinarlos o moverlos como cualquier otro.</li>
+        <li>Un resaltado sin comentario se convierte solo en cita.</li>
+        <li>Las <strong>notas sueltas</strong> del PDF (el globo de nota, sin texto resaltado) se convierten en memos del documento, con el número de página.</li>
+      </ul>
+      <p>El programa busca cada fragmento resaltado en el texto del PDF, sin tener en cuenta las diferencias de espacios, saltos de línea y guiones de división de palabras. Al final, un aviso dice cuántos resaltados entraron. Si uno no se encuentra, no se importa, para no marcar un fragmento equivocado. Esto ocurre con los PDF escaneados sin texto y con los resaltados que atraviesan una tabla. Todavía no se traen los resaltados en EPUB ni en páginas web guardadas, ni las marcas sobre imágenes.</p>
+
+      <h3 id="arrastrar-archivos-desde-el-explorador">Arrastrar archivos desde el Explorador</h3>
+      <p>También puedes arrastrar archivos desde una carpeta de Windows (Explorador de archivos) directamente al panel <strong>Documentos</strong>:</p>
+      <ul>
+        <li>Si los sueltas sobre una <strong>carpeta</strong> de la lista, entran en ella.</li>
+        <li>Si los sueltas sobre el <strong>área vacía</strong> del panel, entran en la raíz (el nivel más alto de la lista).</li>
+      </ul>
+
+      <h2 id="organizar-el-panel-documentos">Organizar el panel Documentos</h2>
+      <p>El panel es una lista con carpetas y documentos. Puedes organizarla como quieras, por ejemplo con una carpeta para cada grupo de entrevistas.</p>
+
+      <h3 id="carpetas-y-cuadernos">Carpetas y cuadernos</h3>
+      <ul>
+        <li><span class="botao-ui f-fontes">Crear una carpeta</span> (ícono de carpeta con +) crea una carpeta. Usa el menú de la carpeta para crear una subcarpeta.</li>
+        <li><span class="botao-ui f-fontes">Crear un cuaderno</span> (ícono de cuaderno con lápiz) crea un cuaderno. El cuaderno contiene solo <strong>notas</strong> escritas en el programa. Consulta <a href="#notas">Notas y memos</a>.</li>
+        <li>Haz clic en una carpeta para abrirla o cerrarla. La flecha de la izquierda indica si está abierta.</li>
+      </ul>
+
+      <h3 id="buscar">Buscar</h3>
+      <p>Haz clic en la lupa <span class="botao-ui f-fontes">Filtrar documentos</span> para abrir el campo de búsqueda. Busca por el <strong>nombre</strong> de documentos y carpetas, sin distinguir mayúsculas de minúsculas. Las carpetas que contienen un resultado siguen visibles, con un tono más claro. La búsqueda no revisa el texto de los documentos ni las características. Para cerrarla, presiona <kbd>Esc</kbd> o haz clic en la X.</p>
+
+      <h3 id="cambiar-nombres-mover-y-reordenar">Cambiar nombres, mover y reordenar</h3>
+      <ol class="passos">
+        <li>
+          <strong>Cambiar el nombre</strong>
+          <p>Haz clic con el botón derecho en el elemento y elige <strong>Cambiar nombre</strong>. El nombre se vuelve editable en la misma línea. Presiona <kbd>Enter</kbd> para guardar o <kbd>Esc</kbd> para cancelar. Un nombre vacío no se guarda.</p>
+        </li>
+        <li>
+          <strong>Mover a una carpeta</strong>
+          <p>Arrastra el documento sobre la carpeta de destino. También puedes hacer clic con el botón derecho y elegir <strong>Mover a la carpeta</strong>. Para devolver algo a la raíz, usa <strong>Mover a la raíz</strong>.</p>
+        </li>
+        <li>
+          <strong>Mover varias fuentes a la vez</strong>
+          <p>Selecciona varias con <kbd>Ctrl</kbd> + clic (añade o quita una) o <kbd>Mayús</kbd> + clic (elige un intervalo). Después arrastra el grupo a la carpeta.</p>
+        </li>
+        <li>
+          <strong>Reordenar</strong>
+          <p>Arrastra el documento hacia arriba o hacia abajo, hasta la línea que aparece entre los elementos. Las carpetas también se pueden arrastrar dentro de otra carpeta.</p>
+        </li>
+      </ol>
+
+      <h3 id="quitar-fuentes-y-carpetas">Quitar fuentes y carpetas</h3>
+      <p>Haz clic con el botón derecho en uno o más documentos y elige <strong>Quitar documento</strong> (o <strong>Quitar N documentos</strong>). Para borrar una carpeta, elige <strong>Eliminar carpeta</strong>.</p>
+
+      <div class="atencao">
+        <strong>Quitar documento no pide confirmación</strong>
+        <p>Cuando eliges <strong>Quitar documento</strong>, el documento sale del proyecto de inmediato, sin ventana de confirmación. Si fue sin querer, presiona <kbd>Ctrl</kbd> + <kbd>Z</kbd> enseguida: el documento vuelve con el texto, las codificaciones y las citas. Los <strong>memos</strong> vinculados a él no vuelven. Antes de quitar un documento con memos, revisa la selección.</p>
+      </div>
+
+      <div class="dica">
+        <strong>Eliminar una carpeta no borra los documentos</strong>
+        <p>Cuando eliminas una carpeta, los documentos que contenía vuelven a la raíz. Solo desaparece la carpeta. Las carpetas con notas (cuadernos) piden confirmación antes de borrar las notas.</p>
+      </div>
+
+      <h3 id="indicar-de-donde-viene-un-documento">Indicar de dónde viene un documento</h3>
+      <p>Haz clic con el botón derecho en el documento y elige <strong>Editar ubicación…</strong>. Busca una dirección o un lugar, o haz clic en el mapa. Después puedes elegir documentos por su lugar en la <a href="analises.html">Consulta</a> y ver los resultados en un mapa. El mapa y la búsqueda de lugares necesitan internet. El lugar que buscas o en el que haces clic se consulta en OpenStreetMap, un servicio externo.</p>
+
+      <h3 id="leitura">Marcar lo que ya leíste</h3>
+      <ul>
+        <li>Haz clic derecho en el documento y elige <strong>Marcar como leído</strong>. Con varios documentos seleccionados, la marca vale para todos. <strong>Desmarcar como leído</strong> la quita.</li>
+        <li>En el encabezado del panel, el botón <span class="botao-ui f-fontes">Lectura</span> (ícono de libro abierto) muestra cuántos documentos ya leíste y tiene la opción <strong>Abrir un documento no leído al azar</strong>. Si ya se leyeron todos, el programa avisa.</li>
+        <li>La marca es el atributo <em>Lectura</em>, con el valor <em>Leído</em>, que se crea la primera vez que marcas un documento. Aparece en Características y sirve para filtrar y agrupar; puedes cambiarle el nombre. Las notas de los cuadernos no cuentan.</li>
+      </ul>
+
+      <h3 id="iconos-de-colores-por-tipo">Íconos de colores por tipo</h3>
+      <p>El color de cada elemento indica su tipo. Así lo reconoces sin abrir el documento.</p>
+
+      <div class="tabela">
+        <table>
+          <caption>Colores de los íconos del panel Documentos</caption>
+          <thead>
+            <tr>
+              <th scope="col">Color</th>
+              <th scope="col">Tipo</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Rojo</td><td>PDF</td></tr>
+            <tr><td>Azul</td><td>Word, RTF y OpenDocument</td></tr>
+            <tr><td>Gris pizarra</td><td>Texto simple y Markdown</td></tr>
+            <tr><td>Verde</td><td>Imagen</td></tr>
+            <tr><td>Naranja</td><td>Audio</td></tr>
+            <tr><td>Rosa</td><td>Video</td></tr>
+            <tr><td>Violeta</td><td>Encuesta</td></tr>
+            <tr><td>Ámbar</td><td>Nota</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p>Un documento con características muestra una pequeña etiqueta con la cantidad. Pasa el mouse por encima para ver los nombres. Haz clic en ella para abrir el menú de características del documento.</p>
+
+      <h2 id="leer-cada-tipo">Leer cada tipo</h2>
+      <p>Para abrir un documento, haz <strong>doble clic</strong> en él. Se abre en una pestaña del área principal. También puedes hacer clic con el botón derecho y elegir <strong>Ver</strong>. Las pestañas se cierran con la X.</p>
+
+      <h3 id="texto-y-markdown">Texto y Markdown</h3>
+      <p>El texto se muestra para lectura. Para marcar un fragmento, selecciónalo con el mouse. Al final de la selección aparece una flecha azul que abre el menú para aplicar un código, guardar una cita o escribir un memo. Al hacer clic con el botón derecho en la selección se abre el mismo menú.</p>
+
+      <h3 id="editar-texto">Corregir el texto</h3>
+      <p>Para corregir un error en un documento de texto o Markdown, haz clic en <strong>Editar texto</strong>, en la barra del documento, haz el cambio y haz clic en <strong>Terminar</strong> (o <kbd>Ctrl</kbd> + <kbd>S</kbd>, que termina y guarda). Mientras editas, la codificación queda suspendida, y lo ya codificado acompaña los cambios.</p>
+      <p>Cuando la corrección toca algo que ya marcaste, el programa muestra antes lo que se borrará o cambiará (fragmentos por código, intervenciones de casos, fichas, relaciones, citas y memos) y ofrece <strong>Seguir editando</strong>, <strong>Cancelar edición</strong> o <strong>Terminar así</strong>. Puedes anotar el motivo del cambio, que queda en el <a href="equipe.html#historico">historial</a>. Un <kbd>Ctrl</kbd> + <kbd>Z</kbd> deshace toda la edición y, si se van a borrar fragmentos codificados, el programa crea antes un <a href="equipe.html#pontos-de-restauracao">punto de restauración</a>.</p>
+      <figure class="tela">
+        <img src="imagens/editar-texto.png" alt="Documento en edición, con los botones Terminar y Cancelar y el aviso de que la codificación está suspendida." loading="lazy">
+        <figcaption>Durante la edición, el texto se puede escribir.</figcaption>
+      </figure>
+      <ul>
+        <li>Los PDF y los archivos convertidos a PDF (Word, RTF, ODT), las imágenes, el audio, el video, las transcripciones y las encuestas no se editan aquí. Corrige el archivo original e impórtalo de nuevo. Las notas, que escribes en el programa, se editan como siempre.</li>
+        <li>Solo se edita un documento a la vez. No se puede editar mientras corre un análisis con IA.</li>
+      </ul>
+
+      <h3 id="pdf-word-rtf-y-opendocument">PDF, Word, RTF y OpenDocument</h3>
+      <p>Ves las páginas del documento y puedes desplazarte por ellas. Los archivos de Word, RTF y OpenDocument se abren igual, porque el programa los convierte a PDF al importarlos. En la barra superior hay dos modos de selección:</p>
+      <ul>
+        <li><strong>Selección de texto</strong> (el predeterminado): seleccionas palabras y frases con el mouse, como en cualquier texto.</li>
+        <li><strong>Selección de recuadro</strong>: dibujas un rectángulo sobre la página. Úsala cuando el fragmento es una tabla, una figura o una zona de la página.</li>
+      </ul>
+      <p>Para ampliar o reducir, usa los botones <strong>Acercar</strong>, <strong>Alejar</strong>, <strong>Restablecer al 100 %</strong> y <strong>Ajustar a la ventana</strong>. Mientras el archivo se carga, aparece el mensaje <em>Cargando el PDF...</em>. Si el archivo original ya no está en el proyecto, aparece <em>El archivo PDF no está disponible</em>.</p>
+
+      <h3 id="imagenes">Imágenes</h3>
+      <p>La imagen se abre con el mismo zoom que el PDF. Para marcar una parte, haz clic y arrastra el mouse para dibujar un rectángulo sobre ella. Ese rectángulo es la región seleccionada, y puede recibir códigos y memos. Si el archivo ya no está, aparece <em>El archivo de imagen no está disponible</em>.</p>
+
+      <h3 id="audio-y-video">Audio y video</h3>
+      <p>El audio muestra una forma de onda y un reproductor con estos controles:</p>
+      <ul>
+        <li><strong>Reproducir</strong> y <strong>Pausa</strong>.</li>
+        <li><strong>Retroceder</strong> y <strong>Avanzar</strong>. Mantén presionado el botón para repetir el movimiento.</li>
+        <li>Control de volumen y botón <strong>Silenciar</strong>.</li>
+      </ul>
+      <p>El video tiene los mismos controles, con la imagen encima del área de texto de la transcripción. Si un video <code>.mov</code> o <code>.avi</code> no se reproduce, conviértelo a <code>.mp4</code> e impórtalo de nuevo.</p>
+
+      <h2 id="reconhecer-texto">Reconocer texto en páginas escaneadas</h2>
+      <p>Un PDF escaneado y la foto de un documento son imágenes: no se puede seleccionar ni buscar el texto. <strong>Reconocer texto…</strong> lee las páginas y crea un documento de texto. La orden está en el botón derecho del PDF o de la imagen, en un botón encima de ellos y en el aviso junto a los PDF con poco o ningún texto legible.</p>
+      <ol class="passos">
+        <li>
+          <strong>Indica qué leer</strong>
+          <p>Elige hasta dos idiomas (portugués, español o inglés) y qué leer: la imagen completa, todas las páginas, solo las páginas sin texto, un intervalo como <em>1-3, 5</em> o un área dibujada en la página. Para letra pequeña, marca <strong>Letra pequeña (300 ppp, más lento)</strong>.</p>
+        </li>
+        <li>
+          <strong>Descarga los datos la primera vez</strong>
+          <p>Cada idioma necesita un archivo de datos (de 2 a 4 MB), que se descarga de GitHub la primera vez que lo usas; el botón dice <strong>Descargar y reconocer</strong>. La lectura se hace en esta computadora: <strong>no se envía ninguna página a nadie</strong>.</p>
+        </li>
+        <li>
+          <strong>Compara con la imagen</strong>
+          <p>La imagen de la página y el texto aparecen lado a lado, y puedes corregir. <strong>Siguiente palabra dudosa</strong> lleva a los puntos en que el reconocimiento tuvo poca seguridad. Marca <strong>Revisé esta página con la imagen</strong> en cada página revisada. Pueden faltar partes del texto aunque todo parezca correcto.</p>
+        </li>
+        <li>
+          <strong>Crea el documento</strong>
+          <p><strong>Crear documento de texto</strong> hace un documento nuevo, con <em>(texto reconocido)</em> en el nombre, en la misma carpeta. Cada página empieza con <em>[Página N]</em>, y las no revisadas quedan señaladas. El original no cambia, y sus <a href="protecao.html#codigo-sensivel">marcas de contenido sensible</a> no pasan al nuevo.</p>
+        </li>
+      </ol>
+
+      <h2 id="transcricao">Transcribir audio y video</h2>
+
+      <div class="atencao">
+        <strong>La transcripción es manual</strong>
+        <p>labiia_quali <strong>no</strong> transcribe el habla por su cuenta ni reconoce las palabras del audio. Quien escribe el texto eres tú (u otra persona del equipo). El programa ayuda a escribir: registra el momento del audio en que empieza cada línea.</p>
+      </div>
+
+      <p>Transcribir es pasar el habla a texto escrito, para poder leerla, codificarla y buscar en ella. Si ya hiciste la transcripción en otro programa, también puedes importarla.</p>
+
+      <h3 id="escribir-la-transcripcion">Escribir la transcripción</h3>
+      <ol class="passos">
+        <li>
+          <strong>Abre el audio o el video</strong>
+          <p>Haz doble clic en el documento en el panel <strong>Documentos</strong>.</p>
+        </li>
+        <li>
+          <strong>Cambia al modo de transcripción</strong>
+          <p>Haz clic en la pestaña <strong>Modo de transcripción</strong> (o en <em>Cambiar al modo de transcripción</em>). Aparece el área de texto.</p>
+        </li>
+        <li>
+          <strong>Escribe lo que oyes</strong>
+          <p>Haz clic en el área de texto y escribe. Cada vez que presionas <kbd>Enter</kbd>, la línea nueva queda marcada automáticamente con el momento del audio que se está reproduciendo. Por eso, reproduce el audio, haz una pausa cuando lo necesites y sigue escribiendo.</p>
+        </li>
+        <li>
+          <strong>Vuelve atrás y escucha de nuevo</strong>
+          <p>Usa <strong>Retroceder</strong>, <strong>Avanzar</strong> y <strong>Reproducir</strong> para volver a escuchar un pasaje difícil.</p>
+        </li>
+        <li>
+          <strong>Pasa a la codificación</strong>
+          <p>Cuando termines, haz clic en la pestaña <strong>Modo de codificación</strong>. Ahí aparece una pista de tiempo encima del texto. Al hacer clic en una línea, el reproductor va hasta ese momento.</p>
+        </li>
+      </ol>
+
+      <div class="cuidado">
+        <strong>En el modo de transcripción no se puede codificar</strong>
+        <p>Mientras transcribes, aparece el mensaje <em>Escribe para transcribir. La codificación está bloqueada.</em> Para codificar, cambia al <strong>Modo de codificación</strong>.</p>
+      </div>
+
+      <h3 id="importar-una-transcripcion-ya-hecha">Importar una transcripción ya hecha</h3>
+      <p>Si ya tienes la transcripción en un archivo, puedes importarla en el modo de transcripción, con el botón <strong>Importar</strong>. Formatos aceptados:</p>
+
+      <div class="tabela">
+        <table>
+          <caption>Formatos de transcripción que se pueden importar</caption>
+          <thead>
+            <tr>
+              <th scope="col">Formato</th>
+              <th scope="col">Qué se importa</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>.txt</code></td>
+              <td>El texto, sin tiempos.</td>
+            </tr>
+            <tr>
+              <td><code>.md</code></td>
+              <td>El texto en Markdown, sin tiempos.</td>
+            </tr>
+            <tr>
+              <td><code>.srt</code> y <code>.vtt</code></td>
+              <td>Subtítulos: el texto limpio, con el tiempo de cada línea.</td>
+            </tr>
+            <tr>
+              <td><code>.html</code></td>
+              <td>Transcripción exportada por noScribe: el texto con el tiempo de cada línea. La información del encabezado se convierte en un memo del documento, titulado <em>Notas de la transcripción importada</em>.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p>Si la transcripción dice quién habla, la ventana <strong>Quién habla en este texto</strong> se abre después de importar, y cada hablante puede volverse un caso. Los hablantes no se convierten en códigos. Consulta <a href="casos.html">Casos y hablantes</a>.</p>
+
+      <h3 id="exportar-la-transcripcion">Exportar la transcripción</h3>
+      <p>Para llevar el texto a otro programa, usa el botón <strong>Exportar</strong> y elige <strong>Exportar como TXT</strong>, <strong>Exportar como Markdown</strong> o <strong>Exportar como PDF</strong>.</p>
+
+      <h2 id="planilhas">Hojas de cálculo y encuestas</h2>
+      <p>Una hoja de cálculo entra por un asistente de cuatro pasos. En él decides en qué se convierte cada fila: un registro en una tabla, como en una encuesta, o un documento.</p>
+
+      <h3 id="importar-una-hoja-de-calculo">Importar una hoja de cálculo</h3>
+      <ol class="passos">
+        <li>
+          <strong>Elige el archivo</strong>
+          <p>Usa el botón <span class="botao-ui f-fontes">+</span> del panel Documentos o arrastra el archivo al panel. Con varios archivos, el asistente se abre uno por uno.</p>
+        </li>
+        <li>
+          <strong>Paso Archivo</strong>
+          <p>Revisa la muestra. Si no se ve bien, ajusta la <strong>Hoja</strong> de Excel, el <strong>Separador de columnas</strong> (coma, punto y coma, tabulación o barra vertical), la <strong>Codificación de caracteres</strong>, el <strong>Tipo de archivo</strong> (hoja de cálculo o base de datos, encuesta de otro programa, SurveyMonkey o Microsoft Forms) y las <strong>Filas de encabezado</strong>.</p>
+        </li>
+        <li>
+          <strong>Paso Filas</strong>
+          <p>Responde <strong>¿Qué es cada fila?</strong> Con <strong>Un registro en una tabla</strong>, cada fila es un encuestado, y las columnas de texto se pueden codificar. Con <strong>Un documento</strong>, cada fila se convierte en un documento, en una carpeta con el nombre del archivo. Si hay más de 2.000 filas, usa la tabla: el programa funciona más rápido. Si el proyecto ya tiene una tabla, puedes agregarle las filas.</p>
+        </li>
+        <li>
+          <strong>Paso Columnas</strong>
+          <p>Para cada columna, el programa ya sugiere <strong>Qué es</strong>. Cambia lo que haga falta (consulta la tabla de abajo).</p>
+        </li>
+        <li>
+          <strong>Paso Revisión</strong>
+          <p>Lee lo que va a entrar: cuántos registros o documentos, las celdas vacías, los valores que no son fecha ni número y los atributos que se crearán o se reutilizarán. Haz clic en <strong>Importar</strong>. Toda la importación se deshace con un <kbd>Ctrl</kbd> + <kbd>Z</kbd>.</p>
+        </li>
+      </ol>
+
+      <div class="tabela">
+        <table>
+          <caption>Qué puede ser una columna</caption>
+          <thead>
+            <tr>
+              <th scope="col">Qué es</th>
+              <th scope="col">Qué pasa con la columna</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Identificador</strong></td>
+              <td>Distingue las filas, como un número de registro. Sirve para encontrar filas repetidas. En los documentos, se convierte en el atributo <em>ID</em>.</td>
+            </tr>
+            <tr>
+              <td><strong>Nombre</strong></td>
+              <td>El nombre del encuestado o del documento.</td>
+            </tr>
+            <tr>
+              <td><strong>Texto para analizar</strong></td>
+              <td>En la tabla, es una pregunta abierta, que puede recibir códigos. En un documento, es su texto. Si hay varias columnas de texto, cada una entra bajo su título. Para importar documentos, elige al menos una; las filas sin texto quedan fuera.</td>
+            </tr>
+            <tr>
+              <td><strong>Característica</strong></td>
+              <td>Se convierte en un atributo del encuestado o del documento. Elige el nombre y el tipo: <strong>Texto</strong>, <strong>Lista</strong>, <strong>Número</strong>, <strong>Fecha</strong> o <strong>Sí o no</strong>. Si una celda trae más de un valor, separados por <code>;</code>, marca <strong>Varios valores, separados por «;»</strong>.</td>
+            </tr>
+            <tr>
+              <td><strong>Pregunta cerrada</strong></td>
+              <td>Solo en la tabla: una pregunta de opción única o numérica de la encuesta.</td>
+            </tr>
+            <tr>
+              <td><strong>Solo dato del registro</strong></td>
+              <td>Solo en la tabla: se guarda con el encuestado, sin convertirse en característica.</td>
+            </tr>
+            <tr>
+              <td><strong>Ignorar</strong></td>
+              <td>No entra en el proyecto.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="dica">
+        <strong>Fechas, coma decimal y columnas con un valor por fila</strong>
+        <p>Si las fechas se pueden leer como día/mes o mes/día, elige el <strong>Orden de la fecha</strong> para continuar. En los números, revisa el <strong>Separador decimal</strong>: <em>3,14</em> debe entrar como tres coma catorce. Cuando casi cada fila tiene un valor distinto (una hora, un correo), el programa avisa: es mejor elegir <strong>Identificador</strong> o <strong>Ignorar</strong> que crear miles de características.</p>
+      </div>
+
+      <figure class="tela">
+        <img src="imagens/importar-planilha-colunas.png" alt="Paso Columnas del asistente: cada columna de la hoja recibe un papel, como identificador, característica o texto para analizar." loading="lazy">
+        <figcaption>El paso <strong>Columnas</strong>: el programa sugiere qué es cada columna y tú lo revisas.</figcaption>
+      </figure>
+
+      <h3 id="la-pregunta-sobre-los-analisis-lexicos">La pregunta sobre los análisis léxicos</h3>
+      <p>Al importar una tabla con texto, el paso Revisión pregunta cómo deben leerla los análisis léxicos: <strong>cada fila es un texto</strong> o <strong>la hoja completa es un texto</strong>. Ninguna opción viene marcada, y la importación solo sigue después de que elijas. Si cada fila es un texto, las variables de cada encuestado acompañan su texto. Cuando cada fila se convierte en un documento, la pregunta no aparece.</p>
+
+      <h3 id="agregar-filas-a-una-tabla">Agregar filas a una tabla</h3>
+      <p>En el paso <strong>Filas</strong>, en <strong>Dónde van las filas</strong>, elige la tabla. Las columnas se reconocen por su título. Si un identificador ya existe, elige <strong>Omitir</strong>, <strong>Reemplazar</strong> o <strong>Agregar</strong>. Una fila con fragmentos codificados no se reemplaza, y el programa dice cuántas quedaron como estaban.</p>
+
+      <h3 id="iramuteq">Corpus de IRaMuTeQ</h3>
+      <p>Un archivo <code>.txt</code> que comienza con una línea <code>****</code> abre el mismo asistente. Cada texto del corpus es una fila, y cada variable (<code>*nombre_valor</code>) es una columna, que puede convertirse en característica. Las líneas temáticas (<code>-*tema</code>) separan el texto y generan una columna con el tema. Si prefieres dejar el archivo como está, haz clic en <strong>Importar como un solo documento</strong>.</p>
+
+      <h3 id="pergunta-em-atributo">Convertir una pregunta cerrada en atributo</h3>
+      <p>En una encuesta ya importada, haz clic derecho en la pregunta, en el panel Documentos, y elige <strong>Convertir en atributo</strong>. La respuesta de cada encuestado se convierte en una característica suya, que sirve para filtrar y agrupar. La pregunta sigue en la encuesta, y un <kbd>Ctrl</kbd> + <kbd>Z</kbd> lo deshace.</p>
+
+      <div class="dica">
+        <strong>Solo las respuestas abiertas reciben códigos</strong>
+        <p>La codificación se hace en las respuestas abiertas. Las respuestas de opción, las numéricas y los datos de identificación no reciben códigos. Para ver el resultado de las opciones, usa el <strong>Resumen de la encuesta</strong>, que se explica más abajo.</p>
+      </div>
+
+      <h3 id="recorrer-la-encuesta">Recorrer la encuesta</h3>
+      <ul>
+        <li>En el panel <strong>Documentos</strong>, la encuesta tiene un ícono violeta y dos grupos: <strong>Encuestados (N)</strong> y <strong>Preguntas (M)</strong>.</li>
+        <li><strong>Haz clic en la encuesta</strong> para abrir el <strong>Resumen de la encuesta</strong>. Muestra la distribución de las respuestas y, en las preguntas numéricas, valores como la mediana. El botón <strong>Exportar PDF</strong> genera un archivo con el resumen.</li>
+        <li><strong>Haz clic en un encuestado</strong> para ver sus respuestas. Haz clic en <strong>Mostrar respuestas →</strong> para abrir la lista completa.</li>
+        <li><strong>Haz clic en una pregunta</strong> para ver la distribución de sus respuestas.</li>
+        <li>Para elegir varios encuestados o preguntas, usa <kbd>Ctrl</kbd> + clic. Así les aplicas una característica a todos a la vez.</li>
+      </ul>
+
+      <h2 id="atributos-y-caracteristicas">Atributos y características</h2>
+      <p>Los atributos y las características son formas de clasificar las fuentes, las personas de la encuesta y los <a href="casos.html">casos</a>. No cambian el texto. Sirven para separar y comparar grupos después.</p>
+
+      <ul>
+        <li><strong>Atributo</strong> es el tipo de información que quieres registrar sobre cada documento o persona. Ejemplos: Género, País, Ciudad.</li>
+        <li><strong>Característica</strong> es el <em>valor</em> que aplicas. Ejemplos: Femenino, Masculino, México.</li>
+      </ul>
+
+      <h3 id="ejemplo">Ejemplo</h3>
+      <p>Tienes 20 entrevistas y quieres separar a las mujeres de los hombres en los análisis:</p>
+      <ol class="passos">
+        <li>
+          <strong>Crea el atributo <em>Género</em></strong>
+          <p>En la pestaña Inicio, haz clic en <strong>Características</strong> y después en <strong>Añadir atributo</strong>. Escribe el nombre, elige el tipo <strong>Lista</strong>, que ofrece opciones fijas, y escribe las opciones separadas por comas, por ejemplo <em>Femenino, Masculino</em>. Haz clic en <strong>Añadir</strong>.</p>
+        </li>
+        <li>
+          <strong>Comprueba las características del atributo</strong>
+          <p>Las características <em>Femenino</em> y <em>Masculino</em> quedan dentro del atributo <em>Género</em>. Así tienes la característica <strong>Género: Femenino</strong>.</p>
+        </li>
+        <li>
+          <strong>Aplica la característica a la entrevista</strong>
+          <p>Haz clic con el botón derecho en la entrevista y elige <strong>Editar características…</strong>. O arrastra la característica <em>Femenino</em> sobre la entrevista. Puedes hacer lo mismo con una persona encuestada.</p>
+        </li>
+      </ol>
+
+      <p>Para crear y organizar atributos y características, usa el botón <strong>Características</strong>, en la pestaña Inicio. Ahí, el botón <strong>Añadir atributo</strong> crea un atributo nuevo.</p>
+
+      <h3 id="tipos-de-atributo">Tipos de atributo</h3>
+      <div class="tabela">
+        <table>
+          <caption>Tipos de atributo</caption>
+          <thead>
+            <tr>
+              <th scope="col">Tipo</th>
+              <th scope="col">Uso</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Texto</td><td>Cualquier texto corto, como el nombre de una ciudad.</td></tr>
+            <tr><td>Fecha</td><td>Fechas, que se usan en las líneas de tiempo del análisis. Formatos aceptados: dd/mm/aaaa, mm/aaaa y aaaa.</td></tr>
+            <tr><td>Numérico</td><td>Números, como la edad.</td></tr>
+            <tr><td>Lista</td><td>Opciones fijas, como Femenino y Masculino.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="dica">
+        <strong>Característica sin atributo</strong>
+        <p>Puedes crear una característica sin ponerla en ningún atributo, como <em>Entrevistado</em>. Aparece en el grupo <em>General</em>, con la indicación <em>sin atributo</em>.</p>
+      </div>
+
+      <h3 id="grade-de-atributos">Cuadrícula de atributos</h3>
+      <p>Para completar muchos atributos de una vez, abre la <strong>Cuadrícula de atributos</strong>: el botón está en la pestaña Inicio, en el grupo Codificación, y en el encabezado del panel Documentos. Cada fila es un documento, un encuestado (en <strong>Encuestados</strong>) o un <a href="casos.html">caso</a> (en <strong>Casos</strong>), y cada columna es un atributo.</p>
+      <ul>
+        <li><strong>Crear o cambiar un atributo:</strong> usa <strong>Nuevo atributo…</strong>. Para cambiar uno que ya existe, haz clic en la flecha del título de la columna y elige <strong>Propiedades del atributo…</strong>. El ícono del título muestra el tipo. Los tipos son <strong>Texto</strong>, <strong>Lista cerrada</strong>, <strong>Número</strong>, <strong>Fecha</strong> y <strong>Sí o no</strong>. Tú decides cuántos valores puede tener cada elemento y escribes una descripción de cómo completarlo.</li>
+        <li><strong>Completar:</strong> escribe en la celda o pega un bloque copiado de una hoja de cálculo. Para dar el mismo valor a varias filas, selecciónalas por el número de fila. Los campos aparecen abajo: elige el atributo y el valor y haz clic en <strong>Completar seleccionados</strong>.</li>
+        <li><strong>Lo que no corresponde al tipo</strong> no se guarda, y el programa dice en qué celda fue. En una lista cerrada, un valor nuevo solo entra si lo confirmas con <strong>Agregar a la lista y aplicar</strong>.</li>
+        <li><strong>No informado</strong> y <strong>No aplica</strong> se pueden escribir en cualquier atributo, para no confundirlos con una celda que falta completar.</li>
+        <li><strong>Organizar las columnas:</strong> la flecha del título (o el clic derecho) también ordena, filtra y oculta la columna. El nombre queda a la vista cuando desplazas la cuadrícula hacia un lado, y cada valor de una lista cerrada tiene siempre el mismo color.</li>
+        <li><strong>Exportar:</strong> el botón <strong>Exportar</strong> guarda la cuadrícula en Excel, Word o CSV.</li>
+        <li><strong>Completar con IA…:</strong> la IA lee el texto y propone valores para las filas elegidas (o para las que están a la vista). Nada cambia antes de que lo apruebes. Consulta <a href="fichas.html#preencher-com-ia">Completar con IA</a>.</li>
+      </ul>
+      <p>Cada cambio, incluso de varias celdas, se deshace con un <kbd>Ctrl</kbd> + <kbd>Z</kbd>.</p>
+
+      <figure class="tela">
+        <img src="imagens/grade-de-atributos.png" alt="Cuadrícula de atributos: una fila por encuestado y una columna por atributo, con el campo para rellenar varios a la vez abajo." loading="lazy">
+        <figcaption>La <strong>Cuadrícula de atributos</strong> con los encuestados de una hoja de cálculo.</figcaption>
+      </figure>
+
+      <h3 id="atualizar-por-planilha">Actualizar los atributos con una hoja de cálculo</h3>
+      <ol class="passos">
+        <li>
+          <strong>Exporta la cuadrícula</strong>
+          <p>Expórtala a Excel y complétala fuera del programa. No cambies la columna <code>labiia_id</code>: es la que dice de quién es cada fila. También sirve otra hoja, con una fila por elemento.</p>
+        </li>
+        <li>
+          <strong>Elige el archivo</strong>
+          <p>En la cuadrícula, haz clic en <strong>Actualizar con una hoja de cálculo…</strong> y en <strong>Elegir archivo…</strong>. Revisa la <strong>Columna que identifica la fila</strong>, la opción de <strong>Relacionar por</strong> y las <strong>Columnas a actualizar</strong>. Una columna desconocida puede convertirse en un atributo nuevo.</p>
+        </li>
+        <li>
+          <strong>Revisa las diferencias y aplica</strong>
+          <p>El programa muestra el <strong>Valor actual</strong> y el <strong>Valor nuevo</strong> de cada cambio, además de las filas sin correspondencia y los valores no válidos. Nada cambia hasta que hagas clic en el botón <strong>Aplicar</strong>. Las celdas vacías solo borran un valor si marcas <strong>Las celdas vacías borran el valor</strong>.</p>
+        </li>
+      </ol>
+
+      <p>Para saber cómo usar las características al codificar fragmentos, consulta <a href="codificacao.html">Codificación</a>.</p>
+
+      <h2 id="notas">Notas y memos</h2>
+      <p>Además de las fuentes importadas, el programa admite dos tipos de texto escritos por ti:</p>
+      <ul>
+        <li><strong>Las notas</strong> son textos que escribes en el programa. Se guardan en un <strong>cuaderno</strong>. Haz clic en el <span class="botao-ui f-fontes">+</span> del cuaderno (o haz clic con el botón derecho y elige <strong>Nota nueva</strong>) para crear una. La nota tiene título y se puede editar. Si le cambias el nombre, el prefijo con la fecha y la hora se conserva.</li>
+        <li><strong>Los memos</strong> son anotaciones que vinculas a una fuente o a un fragmento. Para el documento entero, usa el botón <strong>Añadir memo</strong> del encabezado del documento. Para un fragmento, selecciona el texto, haz clic con el botón derecho y elige <strong>Añadir memo de la selección</strong>. Los memos aparecen en el panel <strong>Memos</strong>.</li>
+      </ul>
+      <div class="cuidado">
+        <strong>Los documentos no van dentro de cuadernos</strong>
+        <p>El cuaderno solo acepta notas. Para organizar las fuentes importadas, usa carpetas.</p>
+      </div>
+
+      <h2 id="si-el-antivirus-bloquea-los-archivos">Si el antivirus bloquea los archivos</h2>
+      <div class="atencao">
+        <strong>El antivirus (Avast y otros) puede bloquear la importación</strong>
+        <p>Algunos antivirus protegen los archivos de carpetas como el <strong>Escritorio</strong> y <strong>Documentos</strong>. Cuando eso ocurre, Windows no deja que labiia_quali lea los archivos y aparece este mensaje:</p>
+        <p><em>Windows no dejó que labiia_quali abriera estos archivos. Suele ser el antivirus, que protege los documentos de carpetas como Escritorio o Documentos (en Avast: Protección → Escudo de datos confidenciales o Escudo contra ransomware). Permite labiia_quali en el antivirus, o copia los archivos a otra carpeta, y vuelve a importarlos.</em></p>
+        <p>Tienes dos salidas:</p>
+        <ol>
+          <li><strong>Autorizar el programa en el antivirus.</strong> En Avast, abre <strong>Protección</strong> y busca el escudo que menciona el mensaje (los nombres de las opciones pueden cambiar según la versión). Permite labiia_quali en ese escudo. Después, importa los archivos de nuevo.</li>
+          <li><strong>Copiar los archivos a otra carpeta.</strong> Cópialos a una carpeta que no esté en el Escritorio ni en Documentos, por ejemplo una carpeta de trabajo como <code>C:\Investigacion</code>. Importa desde esa carpeta.</li>
+        </ol>
+      </div>
+    <nav class="anterior-proxima" aria-label="Navegación entre páginas">
+      <a class="anterior" href="projetos.html" rel="prev"><small>Anterior</small><span>Proyectos</span></a>
+      <a class="proxima" href="codificacao.html" rel="next"><small>Siguiente</small><span>Codificación</span></a>
+    </nav>
+  </main>
+</div>
+<footer>
+  <div class="wrap">
+    <p class="nome-rodape" translate="no">labiia_quali</p>
+    <p>Manual de la versión 0.5.2. <a href="../../es/">Página de inicio</a> · <a href="../../es/#baixar">Descargar el programa</a> · <a href="sobre.html">Acerca del programa y créditos</a></p>
+    <p>Proyecto de Rafael Cardoso Sampaio en el <a href="https://labiialab.com.br">Labiia Lab</a>. Es un fork de Magnolia, creado por Cale Davis.</p>
+  </div>
+</footer>
+<script src="indice.js"></script>
+<script src="../busca.js"></script>
+</body>
+</html>

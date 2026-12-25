@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Proyecto de ejemplo — Manual de labiia_quali</title>
+<meta name="description" content="Manual de labiia_quali, programa libre de análisis cualitativo en español, portugués e inglés. Proyecto de ejemplo.">
+<meta name="theme-color" content="#fbfaf7">
+<link rel="canonical" href="https://cardososampaio.github.io/labiia_quali/manual/es/exemplo.html">
+<link rel="alternate" hreflang="pt-BR" href="https://cardososampaio.github.io/labiia_quali/manual/exemplo.html">
+<link rel="alternate" hreflang="es" href="https://cardososampaio.github.io/labiia_quali/manual/es/exemplo.html">
+<link rel="alternate" hreflang="en" href="https://cardososampaio.github.io/labiia_quali/manual/en/exemplo.html">
+<link rel="alternate" hreflang="x-default" href="https://cardososampaio.github.io/labiia_quali/manual/en/exemplo.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23fbfaf7'/%3E%3Crect x='10' y='14' width='38' height='9' fill='%23ffe873'/%3E%3Crect x='10' y='28' width='30' height='9' fill='%23bfe3c0'/%3E%3Crect x='10' y='42' width='34' height='9' fill='%23c3dcf7'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../manual.css">
+</head>
+<body>
+<a class="pular" href="#conteudo">Ir al contenido</a>
+<header class="topo">
+  <div class="wrap topo-linha">
+    <a class="nome" href="../../es/" translate="no">labiia<span class="sublinhado">_</span>quali</a>
+    <div class="topo-menus">
+      <nav class="principal" aria-label="Navegación principal">
+        <a href="../../es/#baixar">Descargar</a>
+        <a href="index.html" class="atual" aria-current="true">Manual</a>
+        <a href="https://github.com/cardososampaio/labiia_quali_magnolia">Código fuente</a>
+      </nav>
+      <nav class="idiomas" aria-label="Idioma del manual">
+        <a href="../exemplo.html" lang="pt-BR" hreflang="pt-BR">Português</a>
+        <a href="../en/exemplo.html" lang="en" hreflang="en">English</a>
+      </nav>
+    </div>
+  </div>
+</header>
+<div class="grade">
+  <aside class="sumario">
+    <details open>
+      <summary>Índice del manual</summary>
+      <div class="busca">
+        <label for="busca-manual">Buscar en el manual</label>
+        <input id="busca-manual" type="search" placeholder="Ej.: codificar, Zotero, CHD" autocomplete="off" data-nada="No hay resultados para esa búsqueda.">
+        <ul id="resultados-busca" aria-live="polite"></ul>
+      </div>
+      <p class="rotulo">manual</p>
+      <nav aria-label="Páginas del manual">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="instalacao.html">Instalación y R</a></li>
+          <li><a href="interface.html">Conocer la pantalla</a></li>
+          <li><a href="exemplo.html" class="atual" aria-current="page">Proyecto de ejemplo</a></li>
+          <li><a href="projetos.html">Proyectos</a></li>
+          <li><a href="fontes.html">Documentos y fuentes</a></li>
+          <li><a href="codificacao.html">Codificación</a></li>
+          <li><a href="casos.html">Casos y hablantes</a></li>
+          <li><a href="fichas.html">Fichas</a></li>
+          <li><a href="livro-de-codigos.html">Libro de códigos</a></li>
+          <li><a href="analises.html">Consultas, análisis e informes</a></li>
+          <li><a href="analises-lexicas.html">Análisis léxicos</a></li>
+          <li><a href="analises-ia.html">Análisis con IA</a></li>
+          <li><a href="equipe.html">Equipo y proceso</a></li>
+          <li><a href="protecao.html">Protección de datos y transparencia</a></li>
+          <li><a href="problemas.html">Problemas comunes</a></li>
+          <li><a href="glossario.html">Glosario</a></li>
+          <li><a href="sobre.html">Acerca del programa y créditos</a></li>
+        </ul>
+      </nav>
+      <p class="rotulo" style="color:var(--codigo-azul)">en esta página</p>
+      <nav class="nesta-pagina" aria-label="Secciones de esta página">
+        <ul>
+          <li><a href="#abrir">Abrir el proyecto</a></li>
+          <li><a href="#o-que-ha">Qué hay en el proyecto</a></li>
+          <li><a href="#niveis">De lo básico a lo avanzado</a></li>
+          <li><a href="#em-equipe">Practicar en equipo</a></li>
+          <li><a href="#nao-traz">Lo que el proyecto no trae listo</a></li>
+          <li><a href="#videos-e-audios">Versión con videos y audios</a></li>
+          <li><a href="#em-aula">En clase</a></li>
+          <li><a href="#creditos-das-fontes">Créditos de las fuentes</a></li>
+        </ul>
+      </nav>
+    </details>
+  </aside>
+  <main class="artigo" id="conteudo">
+      <p class="aviso-versao">Este manual describe la versión 0.5.3, que aún no se ha publicado. En la 0.5.2, la que se puede descargar, algunas pantallas y funciones son distintas, y la pantalla no está en español.</p>
+      <h1>Proyecto de ejemplo</h1>
+      <p class="lead">Una investigación completa, con material real y público, codificada y analizada, para que veas cada función con un resultado listo y practiques sin miedo a estropear nada.</p>
+
+      <div class="atencao">
+        <strong>Codificado por IA, sin revisión humana</strong>
+        <p>Los textos son reales y públicos. La codificación, las fichas, los resúmenes y los memos los hizo una inteligencia artificial. Usa el proyecto para conocer el programa, enseñar y discutir método. No cites los resultados como hallazgos de investigación.</p>
+      </div>
+
+      <h2 id="abrir">Abrir el proyecto</h2>
+      <ol class="passos">
+        <li>
+          <strong>Haz clic en Proyecto de ejemplo</strong>
+          <p>El botón está en la pantalla de inicio y en el menú <strong>Iniciar</strong>.</p>
+        </li>
+        <li>
+          <strong>Haz clic en Abrir proyecto de ejemplo</strong>
+          <p>El programa guarda una copia en la carpeta Documentos y abre esa copia. El original nunca cambia.</p>
+        </li>
+        <li>
+          <strong>Lee el cuaderno <em>Comece por aqui</em></strong>
+          <p>Trae la pregunta, un recorrido de 15 minutos, el método, los límites y el origen de cada fuente.</p>
+        </li>
+      </ol>
+      <p>La próxima vez, el programa pregunta si quieres <strong>Seguir en mi copia</strong> o <strong>Empezar otra copia</strong>. La copia anterior no se borra.</p>
+
+      <h2 id="o-que-ha">Qué hay en el proyecto</h2>
+      <p><em>Viver e governar o risco</em> (Vivir y gobernar el riesgo) pregunta cómo los habitantes de las periferias viven y recuerdan las inundaciones, y cómo responde el poder público. El proyecto está en portugués, con algunas fuentes en español y en inglés.</p>
+      <div class="tabela">
+        <table>
+          <caption>Qué ver y dónde aprender más</caption>
+          <thead>
+            <tr>
+              <th scope="col">En el proyecto</th>
+              <th scope="col">Para aprender</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Audiencias públicas, conversaciones con habitantes, entrevistas, informes en PDF, una hoja de cálculo, fotos, mapas y transcripciones</td><td><a href="fontes.html">Documentos y fuentes</a></td></tr>
+            <tr><td>58 códigos con definición, cuándo usarlos, cuándo no y un ejemplo</td><td><a href="livro-de-codigos.html">Libro de códigos</a></td></tr>
+            <tr><td>Unos 80 casos, con el papel de quien habla</td><td><a href="casos.html">Casos y hablantes</a></td></tr>
+            <tr><td>Fichas de eventos, de medidas públicas y de reivindicaciones, con el fragmento que sostiene cada una</td><td><a href="fichas.html">Fichas</a></td></tr>
+            <tr><td>Consultas, tablas, matriz de estructura, mapa de relaciones y un informe</td><td><a href="analises.html">Consultas, análisis e informes</a></td></tr>
+            <tr><td>Los análisis léxicos y cuatro diccionarios, cada uno con un memo que dice qué se lee y cuál es el límite</td><td><a href="analises-lexicas.html">Análisis léxicos</a></td></tr>
+            <tr><td>Análisis de contenido y análisis temático hechos con IA, y propuestas que esperan tu decisión</td><td><a href="analises-ia.html">Análisis con IA</a></td></tr>
+            <tr><td>Acuerdo entre tres codificaciones y discrepancias resueltas</td><td><a href="equipe.html">Equipo y proceso</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 id="niveis">De lo básico a lo avanzado</h2>
+      <p>La nota <em>Mapa de recursos</em>, en el cuaderno <em>Comece por aqui</em>, dice dónde ver cada función con el resultado listo y propone un ejercicio corto. Está en portugués y tiene tres niveles.</p>
+      <ol>
+        <li><strong>Leer y codificar:</strong> fuentes, libro de códigos, codificación, memos, citas y consultas.</li>
+        <li><strong>Organizar y comparar:</strong> atributos, casos, fichas, tablas de códigos, mapas de relaciones, primeros análisis léxicos e informe.</li>
+        <li><strong>Profundizar y comprobar:</strong> agrupamiento, clases y redes de palabras, diccionario, acuerdo, análisis con IA y protección de lo que sale del programa.</li>
+      </ol>
+
+      <h2 id="em-equipe">Practicar en equipo</h2>
+      <p>Junto a tu copia vienen dos archivos, <strong>Codificadora B</strong> y <strong>Codificadora C</strong>, con otras dos lecturas de parte de los mismos textos. También las hizo una IA. Con ellos puedes rehacer el <a href="equipe.html">acuerdo entre codificadores</a>, usar <strong>Resolver discrepancias</strong> y combinar el trabajo de otra persona. Si los archivos ya están en la carpeta, el programa no los reemplaza.</p>
+
+      <h2 id="nao-traz">Lo que el proyecto no trae listo</h2>
+      <p>Los puntos de restauración quedan en tu computadora, no en el archivo del proyecto. <strong>Completar con IA</strong> y <strong>Redactar definiciones con la IA</strong> piden una conexión de IA. La importación de Zotero usa tu biblioteca. El mapa de recursos explica cómo probar cada uno.</p>
+
+      <h2 id="videos-e-audios">Versión con videos y audios</h2>
+      <p>Las grabaciones pesan, por eso no vienen en la instalación. En la misma pantalla, la parte <strong>Versión con videos y audios</strong> descarga un segundo proyecto, con las grabaciones junto a las transcripciones. El botón dice el tamaño. Si se corta la conexión, lo que ya llegó se conserva. La copia en la que trabajas no cambia.</p>
+
+      <h2 id="em-aula">En clase</h2>
+      <ul>
+        <li>Pide que cada persona codifique el mismo texto y usa el <a href="equipe.html">acuerdo entre codificadores</a> para discutir las diferencias.</li>
+        <li>Elige un código y busca el fragmento que contradice su memo.</li>
+        <li>Compara el análisis léxico de un grupo de textos con lo que dicen los códigos del mismo grupo.</li>
+      </ul>
+
+      <h2 id="creditos-das-fontes">Créditos de las fuentes</h2>
+      <p>Cada fuente tiene una licencia que permite redistribuirla. La nota <em>De onde vêm os dados</em>, dentro del proyecto, trae autoría, dirección, licencia y qué se modificó. Si reutilizas un texto o una foto, cita la autoría original.</p>
+    <nav class="anterior-proxima" aria-label="Navegación entre páginas">
+      <a class="anterior" href="interface.html" rel="prev"><small>Anterior</small><span>Conocer la pantalla</span></a>
+      <a class="proxima" href="projetos.html" rel="next"><small>Siguiente</small><span>Proyectos</span></a>
+    </nav>
+  </main>
+</div>
+<footer>
+  <div class="wrap">
+    <p class="nome-rodape" translate="no">labiia_quali</p>
+    <p>Manual de la versión 0.5.3. <a href="../../es/">Página de inicio</a> · <a href="../../es/#baixar">Descargar el programa</a> · <a href="sobre.html">Acerca del programa y créditos</a></p>
+    <p>Proyecto de Rafael Cardoso Sampaio en el <a href="https://labiialab.com.br">Labiia Lab</a>. Es un fork de Magnolia, creado por Cale Davis.</p>
+  </div>
+</footer>
+<script src="indice.js"></script>
+<script src="../busca.js"></script>
+</body>
+</html>

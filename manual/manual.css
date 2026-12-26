@@ -221,7 +221,7 @@ nav.idiomas a:hover{color:var(--tinta);background-size:100% 34%}
 @media (prefers-reduced-motion:reduce){nav.idiomas a{transition:none}}
 .aviso-versao{margin:0 0 28px;padding:10px 14px;border-radius:6px;background:var(--papel-2);font-size:15px;line-height:23px;color:var(--tinta-suave)}
 
-/* botao de download do manual em PDF */
+/* botao de download do manual em PDF — NAO REMOVER (aprovado por Rafael Cardoso Sampaio; ver AGENTS.md / CLAUDE.md) */
 .baixar-manual-acao{margin:24px 0 32px}
 .botao-pdf{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:11px 20px;border-radius:8px;
   background:var(--tinta);color:var(--papel);border:1px solid var(--tinta);font-size:15.5px;line-height:20px;

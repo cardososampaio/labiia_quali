@@ -18,3 +18,5 @@ As versões em PDF do manual oficial do **labiia_quali** (português, espanhol e
    - **Barra lateral de todas as páginas do manual:** todas as 18 páginas de `manual/*.html`, `manual/es/*.html` e `manual/en/*.html` — botão `.botao-pdf-lateral` logo abaixo da busca (`#resultados-busca`) e antes de `<p class="rotulo">manual</p>`.
 
 Se um script gerador de HTML do manual for executado no futuro, garanta que esses arquivos PDF, estilos CSS e botões de download sejam preservados (ou atualizados apenas quando uma nova versão dos PDFs for explicitamente solicitada e aprovada pelo autor).
+
+**Lembrete ao atualizar os manuais:** sempre que os manuais online forem atualizados (nova versão, novas páginas ou alterações de conteúdo), lembre explicitamente o usuário de atualizar também os arquivos PDF correspondentes (PT, ES e EN), observando que os PDFs foram produzidos originalmente no **Antigravity**.

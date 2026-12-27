@@ -70,7 +70,8 @@
         <ul>
           <li><a href="#el-programa-en-uso">El programa en uso</a></li>
           <li><a href="#que-es-labiia-quali">Qué es labiia_quali</a></li>
-          <li><a href="#novidades">Qué cambió en la versión 0.5.3</a></li>
+          <li><a href="#novidades">Qué cambió en la versión 1.0.0</a></li>
+          <li><a href="#que-cambio-en-la-version-0-5-3">Qué cambió en la versión 0.5.3</a></li>
           <li><a href="#que-cambio-en-la-version-0-5-2">Qué cambió en la versión 0.5.2</a></li>
           <li><a href="#que-cambio-en-la-version-0-5-1">Qué cambió en la versión 0.5.1</a></li>
           <li><a href="#que-cambio-en-la-version-0-5-0">Qué cambió en la versión 0.5.0</a></li>
@@ -86,8 +87,6 @@
   <main class="artigo" id="conteudo">
       <h1>Manual de <mark>labiia_quali</mark></h1>
       <p class="lead">Este manual enseña a usar labiia_quali para organizar y analizar materiales de investigación cualitativa: entrevistas, grupos focales, documentos, imágenes y grabaciones. Si es la primera vez que usas el programa, empieza por aquí.</p>
-
-      <!-- AVISO PARA AGENTES DE IA: Botões e arquivos PDF do manual (PT/ES/EN) foram criados com o autor e aprovados por Rafael Cardoso Sampaio. NUNCA remover ou apagar (ver AGENTS.md / CLAUDE.md). -->
       <p class="baixar-manual-acao"><a class="botao-pdf" href="manual-labiia-quali-0.5.3-es.pdf" download="Manual_labiia_quali_v0.5.3_ES.pdf"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0 0-4-4m4 4 4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg><span>Descargar manual en PDF (v0.5.3)</span></a></p>
 
       <h2 id="el-programa-en-uso">El programa en uso</h2>
@@ -106,7 +105,17 @@
       <p>El programa trae además <strong>análisis léxicos</strong>, que tratan las palabras del texto como datos: nubes de palabras, clasificaciones de segmentos, redes de coocurrencia, tópicos y análisis de emociones. Estos análisis vienen de labiia_lex, un programa de análisis léxico de textos.</p>
       <p>labiia_quali se basa en Magnolia, el programa de Cale Davis. labiia_quali, con los análisis léxicos y los análisis con IA, fue desarrollado por Rafael Sampaio en la UFPE (Universidad Federal de Pernambuco, Brasil). Los créditos completos están en la página <a href="sobre.html">Acerca del programa y créditos</a>.</p>
 
-      <h2 id="novidades">Qué cambió en la versión 0.5.3</h2>
+      <h2 id="novidades">Qué cambió en la versión 1.0.0</h2>
+      <p>El programa ahora transcribe grabaciones por sí solo, en la propia computadora.</p>
+      <ul>
+        <li><strong>Transcripción automática</strong> de audio y video, en portugués, español e inglés, con el momento de cada línea y las voces separadas. Ninguna grabación se envía a nadie. Consulta <a href="fontes.html#transcrever-sozinho">Transcripción automática</a>.</li>
+        <li><strong>Subtítulos y texto que sigue el habla</strong>, también para transcripciones escritas a mano o importadas, con exportación en SRT y WebVTT. Consulta <a href="fontes.html#legendas">Subtítulos</a>.</li>
+        <li><strong>Dos análisis nuevos con IA.</strong> La <strong>Teoría fundamentada</strong> construye, a partir del material, una explicación de un proceso. El <strong>Análisis del discurso</strong>, en la línea de Norman Fairclough, muestra cómo las elecciones de lenguaje hacen que algo parezca justo, obligatorio o discutible. Consulta <a href="analises-ia.html#teoria-fundamentada">Teoría fundamentada</a> y <a href="analises-ia.html#discurso">Análisis del discurso</a>.</li>
+        <li><strong>Análisis temático rápido.</strong> La opción Rápida, en Profundidad, hace una primera lectura del material con un método más corto y entrega un solo informe. Consulta <a href="analises-ia.html#tematica-rapida">La versión rápida</a>.</li>
+        <li><strong>Matriz de marco por casos corregida.</strong> Cada participante vuelve a ser una fila, solo con lo que dijo. Si abriste una matriz por casos en una versión anterior, ábrela de nuevo desde la tabla y revisa las síntesis. Consulta <a href="casos.html">Casos y hablantes</a>.</li>
+      </ul>
+
+      <h2 id="que-cambio-en-la-version-0-5-3">Qué cambió en la versión 0.5.3</h2>
       <ul>
         <li><strong>Tutorial guiado.</strong> En la pestaña Ayuda, un recorrido de cuatro minutos por las partes del programa, con escenas animadas. Consulta <a href="interface.html">La interfaz</a>, en Pestaña Ayuda.</li>
         <li><strong>Proyecto de ejemplo.</strong> Una investigación completa, con material real y público, codificada y analizada, para ver cada función con un resultado listo. Consulta <a href="exemplo.html">Proyecto de ejemplo</a>.</li>
@@ -261,7 +270,7 @@
         </a>
         <a class="cartao f-analises" href="analises-ia.html">
           <strong>Análisis con IA</strong>
-          <span>Análisis temático y análisis de contenido hechos por un servicio de IA, con propuestas que tú apruebas.</span>
+          <span>Análisis temático, análisis de contenido, teoría fundamentada y análisis del discurso hechos por un servicio de IA, con propuestas que tú apruebas.</span>
         </a>
         <a class="cartao f-codificacao" href="equipe.html">
           <strong>Equipo y proceso</strong>
@@ -349,7 +358,7 @@
 
       <div class="cuidado">
         <strong>Cuidado</strong>
-        <p>Los nombres de este manual son los de la versión 0.5.3. Si en tu pantalla aparecen otros, revisa en Preferencias que el idioma sea Español.</p>
+        <p>Los nombres de este manual son los de la versión 1.0.0. Si en tu pantalla aparecen otros, revisa en Preferencias que el idioma sea Español.</p>
       </div>
 
       <div class="atencao">
@@ -365,7 +374,7 @@
 <footer>
   <div class="wrap">
     <p class="nome-rodape" translate="no">labiia_quali</p>
-    <p>Manual de la versión 0.5.3. <a href="../../es/">Página de inicio</a> · <a href="../../es/#baixar">Descargar el programa</a> · <a href="sobre.html">Acerca del programa y créditos</a></p>
+    <p>Manual de la versión 1.0.0. <a href="../../es/">Página de inicio</a> · <a href="../../es/#baixar">Descargar el programa</a> · <a href="sobre.html">Acerca del programa y créditos</a></p>
     <p>Proyecto de Rafael Cardoso Sampaio en el <a href="https://labiialab.com.br">Labiia Lab</a>. Es un fork de Magnolia, creado por Cale Davis.</p>
   </div>
 </footer>

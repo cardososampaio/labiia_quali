@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>labiia_quali, análise qualitativa livre em português</title>
-<meta name="description" content="Programa livre e gratuito de análise qualitativa em português. Codificação com códigos coloridos, análises lexicais e análises com inteligência artificial verificadas pelo próprio programa.">
+<meta name="description" content="Programa livre e gratuito de análise qualitativa em português. Codificação com códigos coloridos, transcrição de áudio e vídeo no seu computador, análises lexicais e análises com inteligência artificial verificadas pelo próprio programa.">
 <meta name="theme-color" content="#fbfaf7">
 <link rel="canonical" href="https://cardososampaio.github.io/labiia_quali/">
 <link rel="alternate" hreflang="pt-BR" href="https://cardososampaio.github.io/labiia_quali/">
@@ -459,11 +459,32 @@ nav.idiomas a:hover{color:var(--tinta);background-size:100% 34%}
     </div>
   </section>
 
+  <section id="transcricao">
+    <div class="wrap">
+      <div class="cols">
+        <div>
+          <h2>Transcrição por inteligência artificial no seu computador</h2>
+          <p><strong>Novidade da versão 0.5.4, que está em teste e sai em breve.</strong></p>
+          <p>O labiia_quali transcreve áudios e vídeos de entrevistas em português, espanhol e inglês. A inteligência artificial roda no próprio computador, e <mark class="azul">nenhuma gravação é enviada a ninguém</mark>. Só o modelo de fala é baixado, na primeira vez.</p>
+          <p>O texto sai com o tempo de cada linha e com as vozes separadas, e você escreve quem é cada pessoa. Depois a transcrição acompanha a gravação e pode virar legenda.</p>
+          <p>A transcrição automática erra, inclusive em nomes, números e no “não”. Confira com a gravação antes de analisar ou citar.</p>
+        </div>
+        <div class="margem" aria-hidden="true">
+          <p class="codigo azul">gravações</p>
+        </div>
+      </div>
+      <figure>
+        <img src="imagens/transcricao.webp" width="1760" height="1157" loading="lazy" alt="Janela de transcrição do labiia_quali, com duas vozes identificadas, Entrevistadora e Teresa, e o tempo ao lado de cada linha da fala.">
+      </figure>
+    </div>
+  </section>
+
   <section>
     <div class="wrap cols">
       <div>
         <h2>Análises com inteligência artificial</h2>
         <p>Desde a versão 0.4.0, o programa faz duas análises completas com inteligência artificial. A primeira é a análise temática reflexiva, nos moldes de Braun e Clarke. A segunda é a análise de conteúdo, usando as categorias do próprio livro de códigos do projeto.</p>
+        <p>A versão 0.5.4, que está em teste e sai em breve, acrescenta mais duas. A <strong>teoria fundamentada</strong> constrói, a partir das falas, uma explicação de como as pessoas lidam com um problema, na vertente construtivista, clássica ou straussiana. A <strong>análise do discurso</strong>, na orientação crítica de Norman Fairclough, liga escolhas de linguagem a práticas e relações de poder. Nas duas, um leitor independente procura no material o que contradiz as conclusões, e um caderno de análise mostra o caminho até cada trecho.</p>
         <p>O desenho é o ponto central. O modelo interpreta, e o programa verifica o que pode ser verificado. Cada citação do relatório é conferida literalmente no documento e na linha indicada. Um segundo analista, trabalhando em separado, produz uma leitura rival para comparação. No fim, nada entra no projeto sozinho. O resultado chega como proposta, e quem pesquisa aprova ou recusa item a item.</p>
         <p>Cada pessoa conecta do seu jeito. Dá para entrar com o plano do ChatGPT, sem chave. Dá para usar chave de API dos principais provedores, guardada no cofre de senhas do sistema. E dá para rodar um modelo local com o Ollama, sem enviar o corpus para empresa nenhuma.</p>
         <p>Convém dizer o resto com a mesma clareza. O programa roda no seu computador, e os dados do projeto ficam nele. Quando a análise usa um serviço de inteligência artificial na nuvem, o material analisado vai para esse serviço, porque é assim que ele funciona. Uma análise completa pode demorar e consumir o limite ou o custo do serviço escolhido. O resultado é um ponto de partida documentado, não a análise pronta. A interpretação e a responsabilidade continuam humanas.</p>

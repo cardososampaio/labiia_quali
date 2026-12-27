@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>labiia_quali, análisis cualitativo libre y gratuito</title>
-<meta name="description" content="Programa libre y gratuito de análisis cualitativo. Codificación con códigos de colores, análisis léxicos y análisis con inteligencia artificial verificados por el propio programa.">
+<meta name="description" content="Programa libre y gratuito de análisis cualitativo. Codificación con códigos de colores, transcripción de audio y video en tu computadora, análisis léxicos y análisis con inteligencia artificial verificados por el propio programa.">
 <meta name="theme-color" content="#fbfaf7">
 <link rel="canonical" href="https://cardososampaio.github.io/labiia_quali/es/">
 <link rel="alternate" hreflang="pt-BR" href="https://cardososampaio.github.io/labiia_quali/">
@@ -459,11 +459,32 @@ nav.idiomas a:hover{color:var(--tinta);background-size:100% 34%}
     </div>
   </section>
 
+  <section id="transcricao">
+    <div class="wrap">
+      <div class="cols">
+        <div>
+          <h2>Transcripción con inteligencia artificial en tu computadora</h2>
+          <p><strong>Novedad de la versión 0.5.4, que está en prueba y saldrá pronto.</strong></p>
+          <p>labiia_quali transcribe audios y videos de entrevistas en español, portugués e inglés. La inteligencia artificial funciona en tu propia computadora, y <mark class="azul">ninguna grabación se envía a nadie</mark>. Solo se descarga el modelo de voz, la primera vez.</p>
+          <p>El texto sale con el tiempo de cada línea y con las voces separadas, y tú escribes quién es cada persona. Después, la transcripción sigue la grabación y puede convertirse en subtítulos.</p>
+          <p>La transcripción automática se equivoca, incluso en nombres, números y en el «no». Revísala con la grabación antes de analizar o citar.</p>
+        </div>
+        <div class="margem" aria-hidden="true">
+          <p class="codigo azul">grabaciones</p>
+        </div>
+      </div>
+      <figure>
+        <img src="imagens/transcricao.webp" width="1760" height="1157" loading="lazy" alt="Ventana de transcripción de labiia_quali, con dos voces identificadas y el tiempo junto a cada línea.">
+      </figure>
+    </div>
+  </section>
+
   <section>
     <div class="wrap cols">
       <div>
         <h2>Análisis con inteligencia artificial</h2>
         <p>Desde la versión 0.4.0, el programa hace dos análisis completos con inteligencia artificial. El primero es el análisis temático reflexivo, según Braun y Clarke. El segundo es el análisis de contenido, con las categorías del propio libro de códigos del proyecto. Los informes salen en español, portugués o inglés, según el idioma de la pantalla al crear el análisis.</p>
+        <p>La versión 0.5.4, que está en prueba y saldrá pronto, agrega dos más. La <strong>teoría fundamentada</strong> construye, a partir de lo que dicen las personas, una explicación de cómo enfrentan un problema, en la vertiente constructivista, clásica o straussiana. El <strong>análisis del discurso</strong>, en la orientación crítica de Norman Fairclough, vincula las elecciones de lenguaje con prácticas y relaciones de poder. En los dos, un lector independiente busca en el material lo que contradice las conclusiones, y un cuaderno de análisis muestra el camino hasta cada fragmento.</p>
         <p>El diseño es el punto central. El modelo interpreta, y el programa verifica lo que se puede verificar. Cada cita del informe se comprueba palabra por palabra en el documento y en la línea indicada. Un segundo analista, que trabaja por separado, produce una lectura rival para comparar. Al final, nada entra solo en el proyecto. El resultado llega como propuesta, y quien investiga aprueba o rechaza cada elemento.</p>
         <p>Cada persona se conecta a su manera. Se puede entrar con el plan de ChatGPT, sin clave. Se puede usar una clave de API de los principales proveedores, guardada en el almacén de contraseñas del sistema. Y se puede ejecutar un modelo local con Ollama, sin enviar el corpus a ninguna empresa.</p>
         <p>Conviene decir el resto con la misma claridad. El programa funciona en tu computadora, y los datos del proyecto se quedan en ella. Cuando el análisis usa un servicio de inteligencia artificial en la nube, el material analizado va a ese servicio, porque así funciona. Un análisis completo puede tardar y consumir el límite o el saldo del servicio elegido. El resultado es un punto de partida documentado, no el análisis terminado. La interpretación y la responsabilidad siguen siendo humanas.</p>

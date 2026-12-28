@@ -9,9 +9,9 @@ As versões em PDF do manual oficial do **labiia_quali** (português, espanhol e
 **Regra permanente:** nunca apague, remova ou sobrescreva sem preservar os seguintes arquivos, estilos e links ao atualizar ou regenerar o site/manual:
 
 1. **Arquivos PDF oficiais:**
-   - `manual/manual-labiia-quali-0.5.3.pdf` (Português)
-   - `manual/es/manual-labiia-quali-0.5.3-es.pdf` (Espanhol)
-   - `manual/en/manual-labiia-quali-0.5.3-en.pdf` (Inglês)
+   - `manual/manual-labiia-quali-1.0.0.pdf` (Português)
+   - `manual/es/manual-labiia-quali-1.0.0-es.pdf` (Espanhol)
+   - `manual/en/manual-labiia-quali-1.0.0-en.pdf` (Inglês)
 2. **Estilos CSS dos botões de PDF:**
    - Em `manual/manual.css`: classes `.baixar-manual-acao`, `.botao-pdf` e `.botao-pdf-lateral` (e suas regras `@media`).
 3. **Botões e links de download nas páginas HTML:**

@@ -322,12 +322,12 @@ nav.idiomas a:hover{color:var(--tinta);background-size:100% 34%}
         </div>
       </div>
       <div class="acoes">
-        <a class="botao primario" href="https://github.com/cardososampaio/labiia_quali_magnolia/releases/download/v1.0.0/labiia_quali_1.0.0_x64-setup.exe">Descargar para Windows</a>
-        <a class="botao secundario" href="https://github.com/cardososampaio/labiia_quali_magnolia/releases/download/v1.0.0/labiia_quali_1.0.0_aarch64.dmg">Descargar para Mac Apple Silicon</a>
-        <a class="botao secundario" href="https://github.com/cardososampaio/labiia_quali_magnolia/releases/download/v1.0.0/labiia_quali_1.0.0_x64.dmg">Descargar para Mac Intel</a>
-        <a class="botao secundario" href="https://github.com/cardososampaio/labiia_quali_magnolia/releases/download/v1.0.0/labiia_quali_1.0.0_amd64.deb">Descargar para Linux</a>
+        <a class="botao primario" href="https://github.com/cardososampaio/labiia_quali_magnolia/releases/download/v1.0.1/labiia_quali_1.0.1_x64-setup.exe">Descargar para Windows</a>
+        <a class="botao secundario" href="https://github.com/cardososampaio/labiia_quali_magnolia/releases/download/v1.0.1/labiia_quali_1.0.1_aarch64.dmg">Descargar para Mac Apple Silicon</a>
+        <a class="botao secundario" href="https://github.com/cardososampaio/labiia_quali_magnolia/releases/download/v1.0.1/labiia_quali_1.0.1_x64.dmg">Descargar para Mac Intel</a>
+        <a class="botao secundario" href="https://github.com/cardososampaio/labiia_quali_magnolia/releases/download/v1.0.1/labiia_quali_1.0.1_amd64.deb">Descargar para Linux</a>
       </div>
-      <p class="fatos"><span class="versao">Versión 1.0.0 para Windows, Mac y Linux</span>, de diciembre de 2026. Gratuito, de código abierto y en español, portugués e inglés. Funciona en tu computadora, donde se guardan los datos del proyecto.</p>
+      <p class="fatos"><span class="versao">Versión 1.0.1 para Windows, Mac y Linux</span>, de diciembre de 2026. Gratuito, de código abierto y en español, portugués e inglés. Funciona en tu computadora, donde se guardan los datos del proyecto.</p>
       <figure>
         <img src="imagens/documento-codificado.webp" width="1760" height="1157" fetchpriority="high" alt="Pantalla de labiia_quali con una entrevista codificada. Los fragmentos marcados en distintos colores tienen los nombres de los códigos en el margen derecho.">
       </figure>
@@ -376,7 +376,9 @@ nav.idiomas a:hover{color:var(--tinta);background-size:100% 34%}
         <h2>El trabajo de todos los días</h2>
         <p>El programa acompaña la investigación desde el material en bruto hasta la escritura. Lo que hace en el uso diario cabe en pocas líneas.</p>
         <ul class="lista-trabalho">
+          <li><p><strong>Primeros pasos.</strong> La pantalla de bienvenida ocupa toda la pantalla. De un lado están los proyectos recientes y el proyecto de ejemplo. Del otro, unos accesos directos llevan a los temas del manual, desde la importación de documentos hasta el trabajo en equipo.</p></li>
           <li><p><strong>Fuentes.</strong> Textos, PDF, documentos de Word, imágenes, audios, videos y cuestionarios en hoja de cálculo entran en el mismo proyecto. Los subrayados hechos en Zotero llegan como citas, y sus comentarios se convierten en códigos.</p></li>
+          <li><p><strong>Páginas escaneadas.</strong> El programa reconoce el texto de páginas escaneadas y fotos. Para fotos, papel manchado, letra borrosa y páginas torcidas o giradas, hay un segundo lector opcional, PaddleOCR. No viene en el instalador. Son 13 MB, que solo descarga quien quiera, al elegir Páginas difíciles o en Ayuda → Lector de OCR. Ninguna página se envía a nadie. Revisa el texto con la imagen, porque la lectura se equivoca y la letra manuscrita solo se lee en parte.</p></li>
           <li><p><strong>Codificación.</strong> Códigos y subcódigos de colores marcan los fragmentos importantes. Los memos guardan las anotaciones del camino, y el diario de campo registra el trabajo de cada día.</p></li>
           <li><p><strong>Consultas.</strong> Combinaciones de códigos y palabras recuperan los fragmentos buscados en segundos. Las matrices muestran dónde aparece cada código y qué códigos van juntos.</p></li>
           <li><p><strong>Equipo.</strong> Varias personas pueden codificar el mismo material en paralelo. El programa calcula el acuerdo entre codificadores y luego combina los proyectos.</p></li>
@@ -400,6 +402,7 @@ nav.idiomas a:hover{color:var(--tinta);background-size:100% 34%}
         <div>
           <h2>Análisis léxicos</h2>
           <p>labiia_quali incluye trece análisis léxicos que vienen de Labiia Lex, para textos en español, portugués e inglés (el de sentimiento, en español y portugués). Se ejecutan en todo el corpus o solo en los fragmentos de un código, lo que permite comparar el vocabulario de un tema con el de todo el material. Entre ellos están la clasificación jerárquica descendente, la similitud, la nube de palabras, la red textual, el mapa temático y las asociaciones de palabras clave.</p>
+          <p>Cinco de ellos usan R, un programa estadístico gratuito, y algunos de sus paquetes. labiia_quali aprovecha los paquetes que ya instalaste en el propio R. Si alguno está dañado, el programa vuelve a descargarlo por su cuenta cuando le pides instalar los que faltan.</p>
         </div>
         <div class="margem" aria-hidden="true">
           <p class="codigo verde">vocabulario</p>
@@ -464,8 +467,8 @@ nav.idiomas a:hover{color:var(--tinta);background-size:100% 34%}
       <div class="cols">
         <div>
           <h2>Transcripción con inteligencia artificial en tu computadora</h2>
-          <p><strong>Novedad de la versión 1.0.0.</strong></p>
           <p>labiia_quali transcribe audios y videos de entrevistas en español, portugués e inglés. La inteligencia artificial funciona en tu propia computadora, y <mark class="azul">ninguna grabación se envía a nadie</mark>. Solo se descarga el modelo de voz, la primera vez.</p>
+          <p>El modelo pequeño es un solo archivo, de 32 MB, para los tres idiomas. Se equivoca menos que el anterior y también se puede usar en trabajos comerciales.</p>
           <p>El texto sale con el tiempo de cada línea y con las voces separadas, y tú escribes quién es cada persona. Después, la transcripción sigue la grabación y puede convertirse en subtítulos.</p>
           <p>La transcripción automática se equivoca, incluso en nombres, números y en el «no». Revísala con la grabación antes de analizar o citar.</p>
         </div>
@@ -484,7 +487,7 @@ nav.idiomas a:hover{color:var(--tinta);background-size:100% 34%}
       <div>
         <h2>Análisis con inteligencia artificial</h2>
         <p>Desde la versión 0.4.0, el programa hace dos análisis completos con inteligencia artificial. El primero es el análisis temático reflexivo, según Braun y Clarke. El segundo es el análisis de contenido, con las categorías del propio libro de códigos del proyecto. Los informes salen en español, portugués o inglés, según el idioma de la pantalla al crear el análisis.</p>
-        <p>La versión 1.0.0 agrega dos más. La <strong>teoría fundamentada</strong> construye, a partir de lo que dicen las personas, una explicación de cómo enfrentan un problema, en la vertiente constructivista, clásica o straussiana. El <strong>análisis del discurso</strong>, en la orientación crítica de Norman Fairclough, vincula las elecciones de lenguaje con prácticas y relaciones de poder. En los dos, un lector independiente busca en el material lo que contradice las conclusiones, y un cuaderno de análisis muestra el camino hasta cada fragmento.</p>
+        <p>Después llegaron dos más. La <strong>teoría fundamentada</strong> construye, a partir de lo que dicen las personas, una explicación de cómo enfrentan un problema, en la vertiente constructivista, clásica o straussiana. El <strong>análisis del discurso</strong>, en la orientación crítica de Norman Fairclough, vincula las elecciones de lenguaje con prácticas y relaciones de poder. En los dos, un lector independiente busca en el material lo que contradice las conclusiones, y un cuaderno de análisis muestra el camino hasta cada fragmento.</p>
         <p>El diseño es el punto central. El modelo interpreta, y el programa verifica lo que se puede verificar. Cada cita del informe se comprueba palabra por palabra en el documento y en la línea indicada. Un segundo analista, que trabaja por separado, produce una lectura rival para comparar. Al final, nada entra solo en el proyecto. El resultado llega como propuesta, y quien investiga aprueba o rechaza cada elemento.</p>
         <p>Cada persona se conecta a su manera. Se puede entrar con el plan de ChatGPT, sin clave. Se puede usar una clave de API de los principales proveedores, guardada en el almacén de contraseñas del sistema. Y se puede ejecutar un modelo local con Ollama, sin enviar el corpus a ninguna empresa.</p>
         <p>Conviene decir el resto con la misma claridad. El programa funciona en tu computadora, y los datos del proyecto se quedan en ella. Cuando el análisis usa un servicio de inteligencia artificial en la nube, el material analizado va a ese servicio, porque así funciona. Un análisis completo puede tardar y consumir el límite o el saldo del servicio elegido. El resultado es un punto de partida documentado, no el análisis terminado. La interpretación y la responsabilidad siguen siendo humanas.</p>
@@ -501,7 +504,7 @@ nav.idiomas a:hover{color:var(--tinta);background-size:100% 34%}
     <div class="wrap cols">
       <div>
         <h2>Manual del programa</h2>
-        <p>El manual completo está en este sitio y en español, desde la instalación hasta los análisis con inteligencia artificial. Empieza por el <a href="../manual/es/index.html">inicio del manual</a> o ve directo al tema que necesitas. Describe la versión 1.0.0.</p>
+        <p>El manual completo está en este sitio y en español, desde la instalación hasta los análisis con inteligencia artificial. Empieza por el <a href="../manual/es/index.html">inicio del manual</a> o ve directo al tema que necesitas. Describe la versión 1.0.1.</p>
         <!-- AVISO PARA AGENTES DE IA: Botões e arquivos PDF do manual (PT/ES/EN) foram criados com o autor e aprovados por Rafael Cardoso Sampaio. NUNCA remover ou apagar (ver AGENTS.md / CLAUDE.md). -->
         <div class="acoes" style="margin-top:24px;margin-bottom:28px">
           <a class="botao primario" href="../manual/es/index.html">Leer el manual en línea</a>
@@ -568,13 +571,14 @@ nav.idiomas a:hover{color:var(--tinta);background-size:100% 34%}
         <h2>Descargar labiia_quali</h2>
         <p>Instálalo y abre un proyecto. No hay que crear una cuenta ni hay un período de prueba que venza.</p>
         <div class="acoes">
-          <a class="botao primario" href="https://github.com/cardososampaio/labiia_quali_magnolia/releases/download/v1.0.0/labiia_quali_1.0.0_x64-setup.exe">Descargar para Windows</a>
-          <a class="botao secundario" href="https://github.com/cardososampaio/labiia_quali_magnolia/releases/download/v1.0.0/labiia_quali_1.0.0_aarch64.dmg">Descargar para Mac Apple Silicon</a>
-        <a class="botao secundario" href="https://github.com/cardososampaio/labiia_quali_magnolia/releases/download/v1.0.0/labiia_quali_1.0.0_x64.dmg">Descargar para Mac Intel</a>
-        <a class="botao secundario" href="https://github.com/cardososampaio/labiia_quali_magnolia/releases/download/v1.0.0/labiia_quali_1.0.0_amd64.deb">Descargar para Linux</a>
+          <a class="botao primario" href="https://github.com/cardososampaio/labiia_quali_magnolia/releases/download/v1.0.1/labiia_quali_1.0.1_x64-setup.exe">Descargar para Windows</a>
+          <a class="botao secundario" href="https://github.com/cardososampaio/labiia_quali_magnolia/releases/download/v1.0.1/labiia_quali_1.0.1_aarch64.dmg">Descargar para Mac Apple Silicon</a>
+        <a class="botao secundario" href="https://github.com/cardososampaio/labiia_quali_magnolia/releases/download/v1.0.1/labiia_quali_1.0.1_x64.dmg">Descargar para Mac Intel</a>
+        <a class="botao secundario" href="https://github.com/cardososampaio/labiia_quali_magnolia/releases/download/v1.0.1/labiia_quali_1.0.1_amd64.deb">Descargar para Linux</a>
         </div>
+        <p>En Windows, el desinstalador pregunta si también quieres eliminar los paquetes de R que instaló labiia_quali. R, los paquetes instalados en él y tus proyectos siguen en la computadora.</p>
         <p>En Mac, con macOS 13.5 o posterior, abre el menú Apple y entra en Acerca de esta Mac para elegir el instalador que corresponde al chip Apple o al procesador Intel. La firma es local, sin la certificación de Apple, por eso la primera vez puede ser necesario autorizar el programa a mano en Configuración del Sistema, en la parte de Privacidad y seguridad.</p>
-        <p>En Linux, con procesador Intel o AMD de 64 bits, el botón descarga el archivo para Ubuntu, Linux Mint y Debian. También hay un <a href="https://github.com/cardososampaio/labiia_quali_magnolia/releases/download/v1.0.0/labiia_quali_1.0.0_x86_64.rpm">archivo para Fedora</a> y un <a href="https://github.com/cardososampaio/labiia_quali_magnolia/releases/download/v1.0.0/labiia_quali_1.0.0_x86_64.AppImage">AppImage</a>, que funciona sin instalar. El <a href="../manual/es/instalacao.html#linux">manual explica cómo instalarlo</a>.</p>
+        <p>En Linux, con procesador Intel o AMD de 64 bits, el botón descarga el archivo para Ubuntu, Linux Mint y Debian. También hay un <a href="https://github.com/cardososampaio/labiia_quali_magnolia/releases/download/v1.0.1/labiia_quali_1.0.1_x86_64.rpm">archivo para Fedora</a> y un <a href="https://github.com/cardososampaio/labiia_quali_magnolia/releases/download/v1.0.1/labiia_quali_1.0.1_x86_64.AppImage">AppImage</a>, que funciona sin instalar. El <a href="../manual/es/instalacao.html#linux">manual explica cómo instalarlo</a>.</p>
         <p class="downloads-linha"><a class="botao secundario downloads" href="https://github.com/cardososampaio/labiia_quali_magnolia/releases"><mark data-downloads-total>956</mark> descargas de los instaladores</a></p>
         <ul class="lista-links">
           <li><a href="../manual/es/index.html">Manual del programa <span class="seta" aria-hidden="true">→</span></a></li>
@@ -596,7 +600,7 @@ nav.idiomas a:hover{color:var(--tinta);background-size:100% 34%}
     <p class="nome-rodape" translate="no">labiia_quali</p>
     <p>Proyecto de Rafael Cardoso Sampaio en el <a href="https://labiialab.com.br">Labiia Lab</a>. Es un fork de Magnolia, creado por Cale Davis. El análisis de contenido se adaptó de acR, de Anderson Henrique.</p>
     <p>El programa se hizo con agentes de inteligencia artificial y puede contener errores. Si encuentras un problema, abre un issue en el <a href="https://github.com/cardososampaio/labiia_quali_magnolia">repositorio</a>.</p>
-    <p>Versión 1.0.0 para Windows, Mac y Linux, diciembre de 2026.</p>
+    <p>Versión 1.0.1 para Windows, Mac y Linux, diciembre de 2026.</p>
     <p><a href="privacidade.html">Política de privacidad</a></p>
   </div>
 </footer>

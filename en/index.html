@@ -322,12 +322,12 @@ nav.idiomas a:hover{color:var(--tinta);background-size:100% 34%}
         </div>
       </div>
       <div class="acoes">
-        <a class="botao primario" href="https://github.com/cardososampaio/labiia_quali_magnolia/releases/download/v1.0.0/labiia_quali_1.0.0_x64-setup.exe">Download for Windows</a>
-        <a class="botao secundario" href="https://github.com/cardososampaio/labiia_quali_magnolia/releases/download/v1.0.0/labiia_quali_1.0.0_aarch64.dmg">Download for Mac (Apple silicon)</a>
-        <a class="botao secundario" href="https://github.com/cardososampaio/labiia_quali_magnolia/releases/download/v1.0.0/labiia_quali_1.0.0_x64.dmg">Download for Mac (Intel)</a>
-        <a class="botao secundario" href="https://github.com/cardososampaio/labiia_quali_magnolia/releases/download/v1.0.0/labiia_quali_1.0.0_amd64.deb">Download for Linux</a>
+        <a class="botao primario" href="https://github.com/cardososampaio/labiia_quali_magnolia/releases/download/v1.0.1/labiia_quali_1.0.1_x64-setup.exe">Download for Windows</a>
+        <a class="botao secundario" href="https://github.com/cardososampaio/labiia_quali_magnolia/releases/download/v1.0.1/labiia_quali_1.0.1_aarch64.dmg">Download for Mac (Apple silicon)</a>
+        <a class="botao secundario" href="https://github.com/cardososampaio/labiia_quali_magnolia/releases/download/v1.0.1/labiia_quali_1.0.1_x64.dmg">Download for Mac (Intel)</a>
+        <a class="botao secundario" href="https://github.com/cardososampaio/labiia_quali_magnolia/releases/download/v1.0.1/labiia_quali_1.0.1_amd64.deb">Download for Linux</a>
       </div>
-      <p class="fatos"><span class="versao">Version 1.0.0 for Windows, Mac, and Linux</span>, December 2026. Free, open source, and in English, Spanish, and Portuguese. It runs on your computer, where the project’s data stays.</p>
+      <p class="fatos"><span class="versao">Version 1.0.1 for Windows, Mac, and Linux</span>, December 2026. Free, open source, and in English, Spanish, and Portuguese. It runs on your computer, where the project’s data stays.</p>
       <p class="fatos" style="margin-top:14px"><strong>About the language.</strong> The program opens in Portuguese the first time. To switch it to English, open Ajuda (Help), then Preferências (Preferences), and choose English.</p>
       <figure>
         <img src="imagens/documento-codificado.webp" width="1760" height="1157" fetchpriority="high" alt="labiia_quali screen with a coded interview. Passages marked in different colors have the names of their codes in the right margin.">
@@ -377,7 +377,9 @@ nav.idiomas a:hover{color:var(--tinta);background-size:100% 34%}
         <h2>Everyday work</h2>
         <p>The program follows your research from the raw material to the writing. What it does day to day fits in a few lines.</p>
         <ul class="lista-trabalho">
+          <li><p><strong>First steps.</strong> The welcome screen fills the whole screen. On one side are your recent projects and the example project. On the other, shortcuts lead to subjects in the manual, from importing documents to working as a team.</p></li>
           <li><p><strong>Sources.</strong> Texts, PDFs, Word documents, images, audio, video and questionnaires in spreadsheets go into the same project. Highlights made in Zotero arrive as quotes, and the comments on them become codes.</p></li>
+          <li><p><strong>Scanned pages.</strong> The program recognizes the text in scanned pages and photos. For photos, stained paper, faded print, and crooked or turned pages, there is an optional second reader, PaddleOCR. It is not in the installer. It is 13 MB, downloaded only by those who want it, when choosing Difficult pages or in Help → OCR reader. No page is sent to anyone. Check the text against the image, because the reading makes mistakes and handwriting is read only in part.</p></li>
           <li><p><strong>Coding.</strong> Colored codes and subcodes mark the important passages. Memos keep your notes along the way, and the field journal records the work day by day.</p></li>
           <li><p><strong>Queries.</strong> Combinations of codes and words bring back the right passages in seconds. Matrices show where each code appears and which codes go together.</p></li>
           <li><p><strong>Team.</strong> Several people can code the same material in parallel. The program calculates intercoder agreement and merges the projects afterwards.</p></li>
@@ -401,6 +403,7 @@ nav.idiomas a:hover{color:var(--tinta);background-size:100% 34%}
         <div>
           <h2>Lexical analyses</h2>
           <p>labiia_quali includes thirteen lexical analyses from Labiia Lex, for texts in English, Spanish and Portuguese (except sentiment, which does not cover English; the emotions analysis does). They run on the whole corpus or only on the passages of one code, so you can compare the vocabulary of a theme with that of all the material. They include descending hierarchical classification, similarity analysis, the word cloud, the text network, the thematic map and keyword associations.</p>
+          <p>Five of them use R, a free statistics program, and some of its packages. labiia_quali uses the packages you have already installed in R itself. If one is damaged, the program downloads it again on its own when you ask it to install the missing ones.</p>
         </div>
         <div class="margem" aria-hidden="true">
           <p class="codigo verde">vocabulary</p>
@@ -465,8 +468,8 @@ nav.idiomas a:hover{color:var(--tinta);background-size:100% 34%}
       <div class="cols">
         <div>
           <h2>Transcription by artificial intelligence, on your computer</h2>
-          <p><strong>New in version 1.0.0.</strong></p>
           <p>labiia_quali transcribes audio and video interviews in English, Spanish, and Portuguese. The artificial intelligence runs on your own computer, and <mark class="azul">no recording is sent to anyone</mark>. Only the speech model is downloaded, the first time.</p>
+          <p>The Small model is a single 32 MB file for all three languages. It makes fewer mistakes than the earlier one and can also be used in commercial work.</p>
           <p>The text comes with the time of each line and the voices told apart, and you write who each person is. After that, the transcript follows the recording and can become captions.</p>
           <p>Automatic transcription makes mistakes, even in names, numbers, and “no.” Check it against the recording before analyzing or quoting.</p>
         </div>
@@ -485,7 +488,7 @@ nav.idiomas a:hover{color:var(--tinta);background-size:100% 34%}
       <div>
         <h2>Analyses with artificial intelligence</h2>
         <p>Since version 0.4.0, the program runs two complete analyses with artificial intelligence. The first is reflexive thematic analysis, following Braun and Clarke. The second is content analysis, using the categories of the project’s own codebook. The reports are written in English, Spanish, or Portuguese, following the language of the interface when you create the analysis.</p>
-        <p>Version 1.0.0 adds two more. <strong>Grounded theory</strong> builds, from what people say, an explanation of how they deal with a problem, in the constructivist, classic, or Straussian strand. <strong>Discourse analysis</strong>, in Norman Fairclough’s critical approach, links language choices to practices and power relations. In both, an independent reader searches the material for what contradicts the conclusions, and an analysis notebook shows the path to each excerpt.</p>
+        <p>Two more came later. <strong>Grounded theory</strong> builds, from what people say, an explanation of how they deal with a problem, in the constructivist, classic, or Straussian strand. <strong>Discourse analysis</strong>, in Norman Fairclough’s critical approach, links language choices to practices and power relations. In both, an independent reader searches the material for what contradicts the conclusions, and an analysis notebook shows the path to each excerpt.</p>
         <p>The design is what matters most. The model interprets, and the program checks what can be checked. Every quote in the report is checked word for word against the document and the line it points to. A second analyst, working separately, produces a rival reading for comparison. In the end, nothing enters the project by itself. The result arrives as a proposal, and the researcher approves or rejects it item by item.</p>
         <p>You connect in the way that suits you. You can sign in with your ChatGPT plan, with no key. You can use an API key from the main providers, kept in the system’s password vault. And you can run a local model with Ollama, without sending the corpus to any company.</p>
         <p>The rest should be said just as clearly. The program runs on your computer, and the project’s data stays there. When an analysis uses an artificial intelligence service in the cloud, the material analyzed goes to that service, because that is how it works. A complete analysis can take a while and use up the limit or the credit of the service you chose. The result is a documented starting point, not the finished analysis. Interpretation and responsibility remain human.</p>
@@ -502,7 +505,7 @@ nav.idiomas a:hover{color:var(--tinta);background-size:100% 34%}
     <div class="wrap cols">
       <div>
         <h2>The manual</h2>
-        <p>The whole manual is on this site, in English, from installation to the analyses with artificial intelligence. Begin at the <a href="../manual/en/index.html">start of the manual</a> or go straight to the subject you need. It describes version 1.0.0.</p>
+        <p>The whole manual is on this site, in English, from installation to the analyses with artificial intelligence. Begin at the <a href="../manual/en/index.html">start of the manual</a> or go straight to the subject you need. It describes version 1.0.1.</p>
         <!-- AVISO PARA AGENTES DE IA: Botões e arquivos PDF do manual (PT/ES/EN) foram criados com o autor e aprovados por Rafael Cardoso Sampaio. NUNCA remover ou apagar (ver AGENTS.md / CLAUDE.md). -->
         <div class="acoes" style="margin-top:24px;margin-bottom:28px">
           <a class="botao primario" href="../manual/en/index.html">Read the manual online</a>
@@ -569,13 +572,14 @@ nav.idiomas a:hover{color:var(--tinta);background-size:100% 34%}
         <h2>Download labiia_quali</h2>
         <p>Install it and open a project. There is no account to create and no trial period to run out.</p>
         <div class="acoes">
-          <a class="botao primario" href="https://github.com/cardososampaio/labiia_quali_magnolia/releases/download/v1.0.0/labiia_quali_1.0.0_x64-setup.exe">Download for Windows</a>
-          <a class="botao secundario" href="https://github.com/cardososampaio/labiia_quali_magnolia/releases/download/v1.0.0/labiia_quali_1.0.0_aarch64.dmg">Download for Mac (Apple silicon)</a>
-        <a class="botao secundario" href="https://github.com/cardososampaio/labiia_quali_magnolia/releases/download/v1.0.0/labiia_quali_1.0.0_x64.dmg">Download for Mac (Intel)</a>
-        <a class="botao secundario" href="https://github.com/cardososampaio/labiia_quali_magnolia/releases/download/v1.0.0/labiia_quali_1.0.0_amd64.deb">Download for Linux</a>
+          <a class="botao primario" href="https://github.com/cardososampaio/labiia_quali_magnolia/releases/download/v1.0.1/labiia_quali_1.0.1_x64-setup.exe">Download for Windows</a>
+          <a class="botao secundario" href="https://github.com/cardososampaio/labiia_quali_magnolia/releases/download/v1.0.1/labiia_quali_1.0.1_aarch64.dmg">Download for Mac (Apple silicon)</a>
+        <a class="botao secundario" href="https://github.com/cardososampaio/labiia_quali_magnolia/releases/download/v1.0.1/labiia_quali_1.0.1_x64.dmg">Download for Mac (Intel)</a>
+        <a class="botao secundario" href="https://github.com/cardososampaio/labiia_quali_magnolia/releases/download/v1.0.1/labiia_quali_1.0.1_amd64.deb">Download for Linux</a>
         </div>
+        <p>On Windows, the uninstaller asks whether you also want to delete the R packages that labiia_quali installed. R, the packages installed in it, and your projects stay on the computer.</p>
         <p>On a Mac, with macOS 13.5 or later, open the Apple menu and choose About This Mac to pick the installer that matches the Apple chip or the Intel processor. The program is signed locally, without Apple’s notarization, so the first time you may need to allow it by hand in System Settings, under Privacy & Security.</p>
-        <p>On Linux, with a 64-bit Intel or AMD processor, the button downloads the file for Ubuntu, Linux Mint, and Debian. There is also a <a href="https://github.com/cardososampaio/labiia_quali_magnolia/releases/download/v1.0.0/labiia_quali_1.0.0_x86_64.rpm">file for Fedora</a> and an <a href="https://github.com/cardososampaio/labiia_quali_magnolia/releases/download/v1.0.0/labiia_quali_1.0.0_x86_64.AppImage">AppImage</a>, which runs without installing. The <a href="../manual/en/instalacao.html#linux">manual explains how to install it</a>.</p>
+        <p>On Linux, with a 64-bit Intel or AMD processor, the button downloads the file for Ubuntu, Linux Mint, and Debian. There is also a <a href="https://github.com/cardososampaio/labiia_quali_magnolia/releases/download/v1.0.1/labiia_quali_1.0.1_x86_64.rpm">file for Fedora</a> and an <a href="https://github.com/cardososampaio/labiia_quali_magnolia/releases/download/v1.0.1/labiia_quali_1.0.1_x86_64.AppImage">AppImage</a>, which runs without installing. The <a href="../manual/en/instalacao.html#linux">manual explains how to install it</a>.</p>
         <p class="downloads-linha"><a class="botao secundario downloads" href="https://github.com/cardososampaio/labiia_quali_magnolia/releases"><mark data-downloads-total>956</mark> installer downloads</a></p>
         <ul class="lista-links">
           <li><a href="../manual/en/index.html">Program manual <span class="seta" aria-hidden="true">→</span></a></li>
@@ -597,7 +601,7 @@ nav.idiomas a:hover{color:var(--tinta);background-size:100% 34%}
     <p class="nome-rodape" translate="no">labiia_quali</p>
     <p>A project by Rafael Cardoso Sampaio at <a href="https://labiialab.com.br">Labiia Lab</a>. It is a fork of Magnolia, created by Cale Davis. The content analysis was adapted from acR, by Anderson Henrique.</p>
     <p>The program was made with artificial intelligence agents and may contain errors. If you find a problem, open an issue in the <a href="https://github.com/cardososampaio/labiia_quali_magnolia">repository</a>.</p>
-    <p>Version 1.0.0 for Windows, Mac, and Linux, December 2026.</p>
+    <p>Version 1.0.1 for Windows, Mac, and Linux, December 2026.</p>
     <p><a href="privacidade.html">Privacy policy</a></p>
   </div>
 </footer>
